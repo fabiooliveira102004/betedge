@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-03T12:58:28.366Z",
+  "updatedAt": "2026-12-04T19:29:32.481Z",
   "count": 250,
   "accuracy": {
     "n": 250,
     "hits": 135,
     "rate": 0.54,
-    "homeBaseline": 0.488,
+    "homeBaseline": 0.484,
     "byStrength": {
       "claro": {
         "n": 28,
@@ -13,18 +13,97 @@
         "rate": 0.8214
       },
       "ligeiro": {
-        "n": 134,
+        "n": 133,
         "hits": 73,
-        "rate": 0.5448
+        "rate": 0.5489
       },
       "aberto": {
-        "n": 88,
+        "n": 89,
         "hits": 39,
-        "rate": 0.4432
+        "rate": 0.4382
       }
     }
   },
   "results": [
+    {
+      "id": "0c1ccc010b185ada698661a21316696c",
+      "league": "Premier League",
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "kickoff": "2026-12-03T20:00:00Z",
+      "demo": false,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "outcome": "draw",
+      "totalGoals": 2,
+      "bothScored": true,
+      "verdict": {
+        "outcome": "home",
+        "label": "Tottenham Hotspur vence",
+        "probability": 0.3863,
+        "runnerUp": {
+          "label": "Empate",
+          "probability": 0.3247
+        },
+        "strength": "aberto",
+        "likelyScore": "1-1",
+        "likelyScoreProb": 0.1504,
+        "confidence": 0.7,
+        "summary": "Jogo em aberto: nenhum resultado se destaca. Espera-se um jogo fechado (2.2 no total)."
+      },
+      "verdictHit": false,
+      "lambdas": {
+        "home": 1.19,
+        "away": 1
+      },
+      "odds": {
+        "away": 4.6,
+        "home": 1.68,
+        "draw": 3.75
+      },
+      "modelProbs": {
+        "away": 0.2891,
+        "home": 0.3863,
+        "draw": 0.3247
+      },
+      "over25": {
+        "odds": 1.97,
+        "modelProb": 0.3755,
+        "hit": false
+      },
+      "valueSelections": [
+        {
+          "label": "Fulham vence",
+          "odds": 4.6,
+          "modelProb": 0.2891,
+          "edge": 0.0874,
+          "market": "h2h",
+          "selection": "away",
+          "line": null
+        },
+        {
+          "label": "Empate",
+          "odds": 3.75,
+          "modelProb": 0.3247,
+          "edge": 0.0744,
+          "market": "h2h",
+          "selection": "draw",
+          "line": null
+        },
+        {
+          "label": "Menos de 2.5 golos",
+          "odds": 2.04,
+          "modelProb": 0.6245,
+          "edge": 0.1301,
+          "market": "totals",
+          "selection": "under",
+          "line": 2.5
+        }
+      ],
+      "settledAt": "2026-12-04T19:29:32.835Z"
+    },
     {
       "id": "b8a455b28ca30fd95640228161c7c5c5",
       "league": "La Liga",
@@ -18079,76 +18158,6 @@
           "edge": 0.2041,
           "market": "totals",
           "selection": "under",
-          "line": 2.5
-        }
-      ],
-      "settledAt": "2026-09-15T15:19:08.756Z"
-    },
-    {
-      "id": "2d95f953f3621286c703edce21afcefc",
-      "league": "Liga Portugal",
-      "home": "Moreirense FC",
-      "away": "CS Maritimo",
-      "kickoff": "2026-09-14T19:15:00Z",
-      "demo": false,
-      "score": {
-        "home": 3,
-        "away": 1
-      },
-      "outcome": "home",
-      "totalGoals": 4,
-      "bothScored": true,
-      "verdict": {
-        "outcome": "away",
-        "label": "CS Maritimo vence",
-        "probability": 0.4714,
-        "runnerUp": {
-          "label": "Moreirense FC vence",
-          "probability": 0.2665
-        },
-        "strength": "ligeiro",
-        "likelyScore": "1-1",
-        "likelyScoreProb": 0.1219,
-        "confidence": 0.7,
-        "summary": "CS Maritimo vence e o resultado mais provavel, com 47%. Espera-se um jogo equilibrado em golos (3.0 no total)."
-      },
-      "verdictHit": false,
-      "lambdas": {
-        "home": 1.28,
-        "away": 1.76
-      },
-      "odds": {
-        "away": 2.48,
-        "home": 2.67,
-        "draw": 3.12
-      },
-      "modelProbs": {
-        "away": 0.4714,
-        "home": 0.2665,
-        "draw": 0.2621
-      },
-      "over25": {
-        "odds": 2.46,
-        "modelProb": 0.5856,
-        "hit": true
-      },
-      "valueSelections": [
-        {
-          "label": "CS Maritimo vence",
-          "odds": 2.48,
-          "modelProb": 0.4714,
-          "edge": 0.1196,
-          "market": "h2h",
-          "selection": "away",
-          "line": null
-        },
-        {
-          "label": "Mais de 2.5 golos",
-          "odds": 2.46,
-          "modelProb": 0.5856,
-          "edge": 0.1749,
-          "market": "totals",
-          "selection": "over",
           "line": 2.5
         }
       ],
