@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T03:57:51.482Z",
+  "updatedAt": "2026-12-12T03:49:02.485Z",
   "count": 250,
   "accuracy": {
     "n": 250,
-    "hits": 132,
-    "rate": 0.528,
-    "homeBaseline": 0.48,
+    "hits": 130,
+    "rate": 0.52,
+    "homeBaseline": 0.464,
     "byStrength": {
       "claro": {
         "n": 36,
@@ -13,18 +13,340 @@
         "rate": 0.75
       },
       "ligeiro": {
-        "n": 131,
-        "hits": 67,
-        "rate": 0.5115
+        "n": 130,
+        "hits": 66,
+        "rate": 0.5077
       },
       "aberto": {
-        "n": 83,
-        "hits": 38,
-        "rate": 0.4578
+        "n": 84,
+        "hits": 37,
+        "rate": 0.4405
       }
     }
   },
   "results": [
+    {
+      "id": "e9f3105b7b980e7b800be78818cfd37b",
+      "league": "Liga Portugal",
+      "home": "Académico de Viseu",
+      "away": "Arouca",
+      "kickoff": "2026-12-11T20:15:00Z",
+      "demo": false,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "outcome": "draw",
+      "totalGoals": 2,
+      "bothScored": true,
+      "verdict": {
+        "outcome": "home",
+        "label": "Académico de Viseu vence",
+        "probability": 0.3737,
+        "runnerUp": {
+          "label": "Arouca vence",
+          "probability": 0.3273
+        },
+        "strength": "aberto",
+        "likelyScore": "1-1",
+        "likelyScoreProb": 0.143,
+        "confidence": 0.7,
+        "summary": "Jogo em aberto: nenhum resultado se destaca. Espera-se um jogo equilibrado em golos (2.6 no total)."
+      },
+      "verdictHit": false,
+      "lambdas": {
+        "home": 1.33,
+        "away": 1.23
+      },
+      "odds": {
+        "home": 2.6,
+        "away": 2.48,
+        "draw": 3.2
+      },
+      "modelProbs": {
+        "home": 0.3737,
+        "away": 0.3273,
+        "draw": 0.299
+      },
+      "over25": {
+        "odds": 2.06,
+        "modelProb": 0.4709,
+        "hit": false
+      },
+      "valueSelections": [],
+      "settledAt": "2026-12-12T03:49:03.955Z"
+    },
+    {
+      "id": "47bfe91f9fbf172b58a05ba2416f2f32",
+      "league": "La Liga",
+      "home": "Elche CF",
+      "away": "Sevilla",
+      "kickoff": "2026-12-11T20:00:00Z",
+      "demo": false,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "outcome": "draw",
+      "totalGoals": 0,
+      "bothScored": false,
+      "verdict": {
+        "outcome": "away",
+        "label": "Sevilla vence",
+        "probability": 0.3961,
+        "runnerUp": {
+          "label": "Elche CF vence",
+          "probability": 0.325
+        },
+        "strength": "aberto",
+        "likelyScore": "1-1",
+        "likelyScoreProb": 0.1317,
+        "confidence": 0.85,
+        "summary": "Jogo em aberto: nenhum resultado se destaca. Espera-se um jogo equilibrado em golos (2.9 no total)."
+      },
+      "verdictHit": false,
+      "lambdas": {
+        "home": 1.35,
+        "away": 1.51
+      },
+      "odds": {
+        "home": 3.75,
+        "away": 1.87,
+        "draw": 3.45
+      },
+      "modelProbs": {
+        "home": 0.325,
+        "away": 0.3961,
+        "draw": 0.2789
+      },
+      "over25": {
+        "odds": 2,
+        "modelProb": 0.5458,
+        "hit": false
+      },
+      "valueSelections": [
+        {
+          "label": "Elche CF vence",
+          "odds": 3.75,
+          "modelProb": 0.325,
+          "edge": 0.0892,
+          "market": "h2h",
+          "selection": "home",
+          "line": null
+        },
+        {
+          "label": "Mais de 2.5 golos",
+          "odds": 2,
+          "modelProb": 0.5458,
+          "edge": 0.0521,
+          "market": "totals",
+          "selection": "over",
+          "line": 2.5
+        }
+      ],
+      "settledAt": "2026-12-12T03:49:03.955Z"
+    },
+    {
+      "id": "1b63a3566be0565c98f62582f98a34e3",
+      "league": "Serie A",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "kickoff": "2026-12-11T19:45:00Z",
+      "demo": false,
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "outcome": "away",
+      "totalGoals": 5,
+      "bothScored": true,
+      "verdict": {
+        "outcome": "away",
+        "label": "Frosinone vence",
+        "probability": 0.4316,
+        "runnerUp": {
+          "label": "Udinese vence",
+          "probability": 0.3378
+        },
+        "strength": "aberto",
+        "likelyScore": "1-1",
+        "likelyScoreProb": 0.0889,
+        "confidence": 0.7,
+        "summary": "Jogo em aberto: nenhum resultado se destaca. Espera-se um jogo com golos (3.8 no total)."
+      },
+      "verdictHit": true,
+      "lambdas": {
+        "home": 1.8,
+        "away": 2.04
+      },
+      "odds": {
+        "away": 2.08,
+        "home": 2.98,
+        "draw": 3.65
+      },
+      "modelProbs": {
+        "away": 0.4316,
+        "home": 0.3378,
+        "draw": 0.2306
+      },
+      "over25": {
+        "odds": 1.55,
+        "modelProb": 0.7385,
+        "hit": true
+      },
+      "valueSelections": [
+        {
+          "label": "Mais de 2.5 golos",
+          "odds": 1.55,
+          "modelProb": 0.7385,
+          "edge": 0.1172,
+          "market": "totals",
+          "selection": "over",
+          "line": 2.5
+        },
+        {
+          "label": "Mais de 3.5 golos",
+          "odds": 2.38,
+          "modelProb": 0.536,
+          "edge": 0.1322,
+          "market": "totals",
+          "selection": "over",
+          "line": 3.5
+        }
+      ],
+      "settledAt": "2026-12-12T03:49:03.955Z"
+    },
+    {
+      "id": "04006bf5491b1c28063fcc8f2dfeda90",
+      "league": "Ligue 1",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "kickoff": "2026-12-11T19:45:00Z",
+      "demo": false,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "outcome": "draw",
+      "totalGoals": 2,
+      "bothScored": true,
+      "verdict": {
+        "outcome": "away",
+        "label": "Toulouse vence",
+        "probability": 0.3728,
+        "runnerUp": {
+          "label": "Auxerre vence",
+          "probability": 0.3679
+        },
+        "strength": "aberto",
+        "likelyScore": "1-1",
+        "likelyScoreProb": 0.1161,
+        "confidence": 0.7,
+        "summary": "Jogo em aberto: nenhum resultado se destaca. Espera-se um jogo com golos (3.2 no total)."
+      },
+      "verdictHit": false,
+      "lambdas": {
+        "home": 1.61,
+        "away": 1.63
+      },
+      "odds": {
+        "home": 3.85,
+        "away": 1.81,
+        "draw": 3.6
+      },
+      "modelProbs": {
+        "home": 0.3679,
+        "away": 0.3728,
+        "draw": 0.2593
+      },
+      "over25": {
+        "odds": 1.84,
+        "modelProb": 0.6287,
+        "hit": false
+      },
+      "valueSelections": [
+        {
+          "label": "Auxerre vence",
+          "odds": 3.85,
+          "modelProb": 0.3679,
+          "edge": 0.1355,
+          "market": "h2h",
+          "selection": "home",
+          "line": null
+        },
+        {
+          "label": "Mais de 2.5 golos",
+          "odds": 1.84,
+          "modelProb": 0.6287,
+          "edge": 0.0824,
+          "market": "totals",
+          "selection": "over",
+          "line": 2.5
+        }
+      ],
+      "settledAt": "2026-12-12T03:49:03.955Z"
+    },
+    {
+      "id": "dd58d91fd38ea068041fc37be366c5eb",
+      "league": "Bundesliga",
+      "home": "Hamburger SV",
+      "away": "FC Schalke 04",
+      "kickoff": "2026-12-11T19:30:00Z",
+      "demo": false,
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "outcome": "away",
+      "totalGoals": 4,
+      "bothScored": true,
+      "verdict": {
+        "outcome": "home",
+        "label": "Hamburger SV vence",
+        "probability": 0.5201,
+        "runnerUp": {
+          "label": "Empate",
+          "probability": 0.2682
+        },
+        "strength": "ligeiro",
+        "likelyScore": "1-1",
+        "likelyScoreProb": 0.1282,
+        "confidence": 0.7,
+        "summary": "Hamburger SV vence e o resultado mais provavel, com 52%. Espera-se um jogo equilibrado em golos (2.7 no total)."
+      },
+      "verdictHit": false,
+      "lambdas": {
+        "home": 1.72,
+        "away": 1.03
+      },
+      "odds": {
+        "away": 2.93,
+        "home": 2.2,
+        "draw": 3.4
+      },
+      "modelProbs": {
+        "away": 0.2117,
+        "home": 0.5201,
+        "draw": 0.2682
+      },
+      "over25": {
+        "odds": 1.84,
+        "modelProb": 0.5176,
+        "hit": true
+      },
+      "valueSelections": [
+        {
+          "label": "Hamburger SV vence",
+          "odds": 2.2,
+          "modelProb": 0.5201,
+          "edge": 0.1001,
+          "market": "h2h",
+          "selection": "home",
+          "line": null
+        }
+      ],
+      "settledAt": "2026-12-12T03:49:03.955Z"
+    },
     {
       "id": "90941f0ac4b961cf3e119d5dce65ccfa",
       "league": "Champions League",
@@ -17883,410 +18205,6 @@
           "market": "h2h",
           "selection": "draw",
           "line": null
-        }
-      ],
-      "settledAt": "2026-10-11T16:26:25.985Z"
-    },
-    {
-      "id": "40c1bd70fee927f9bfa8901edab02b48",
-      "league": "Serie A",
-      "home": "Napoli",
-      "away": "Frosinone",
-      "kickoff": "2026-10-10T18:45:00Z",
-      "demo": false,
-      "score": {
-        "home": 3,
-        "away": 0
-      },
-      "outcome": "home",
-      "totalGoals": 3,
-      "bothScored": false,
-      "verdict": {
-        "outcome": "home",
-        "label": "Napoli vence",
-        "probability": 0.3701,
-        "runnerUp": {
-          "label": "Frosinone vence",
-          "probability": 0.3297
-        },
-        "strength": "aberto",
-        "likelyScore": "1-1",
-        "likelyScoreProb": 0.1435,
-        "confidence": 0.7,
-        "summary": "Jogo em aberto: nenhum resultado se destaca. Espera-se um jogo equilibrado em golos (2.5 no total)."
-      },
-      "verdictHit": true,
-      "lambdas": {
-        "home": 1.31,
-        "away": 1.23
-      },
-      "odds": {
-        "away": 5.25,
-        "home": 1.51,
-        "draw": 4.6
-      },
-      "modelProbs": {
-        "away": 0.3297,
-        "home": 0.3701,
-        "draw": 0.3002
-      },
-      "over25": {
-        "odds": 1.46,
-        "modelProb": 0.4667,
-        "hit": true
-      },
-      "valueSelections": [
-        {
-          "label": "Frosinone vence",
-          "odds": 5.25,
-          "modelProb": 0.3297,
-          "edge": 0.1718,
-          "market": "h2h",
-          "selection": "away",
-          "line": null
-        },
-        {
-          "label": "Empate",
-          "odds": 4.6,
-          "modelProb": 0.3002,
-          "edge": 0.1014,
-          "market": "h2h",
-          "selection": "draw",
-          "line": null
-        },
-        {
-          "label": "Menos de 2.5 golos",
-          "odds": 2.76,
-          "modelProb": 0.5333,
-          "edge": 0.1943,
-          "market": "totals",
-          "selection": "under",
-          "line": 2.5
-        },
-        {
-          "label": "Menos de 3.5 golos",
-          "odds": 1.78,
-          "modelProb": 0.7487,
-          "edge": 0.1819,
-          "market": "totals",
-          "selection": "under",
-          "line": 3.5
-        }
-      ],
-      "settledAt": "2026-10-11T16:26:25.985Z"
-    },
-    {
-      "id": "c2c64ebfc5810226f807c1920d580392",
-      "league": "Ligue 1",
-      "home": "AS Monaco",
-      "away": "Toulouse",
-      "kickoff": "2026-10-10T18:45:00Z",
-      "demo": false,
-      "score": {
-        "home": 2,
-        "away": 2
-      },
-      "outcome": "draw",
-      "totalGoals": 4,
-      "bothScored": true,
-      "verdict": {
-        "outcome": "home",
-        "label": "AS Monaco vence",
-        "probability": 0.5275,
-        "runnerUp": {
-          "label": "Empate",
-          "probability": 0.2643
-        },
-        "strength": "ligeiro",
-        "likelyScore": "1-1",
-        "likelyScoreProb": 0.1262,
-        "confidence": 0.7,
-        "summary": "AS Monaco vence e o resultado mais provavel, com 53%. Espera-se um jogo equilibrado em golos (2.8 no total)."
-      },
-      "verdictHit": false,
-      "lambdas": {
-        "home": 1.75,
-        "away": 1.04
-      },
-      "odds": {
-        "home": 1.6,
-        "away": 4.75,
-        "draw": 4.2
-      },
-      "modelProbs": {
-        "home": 0.5275,
-        "away": 0.2082,
-        "draw": 0.2643
-      },
-      "over25": {
-        "odds": 1.65,
-        "modelProb": 0.5279,
-        "hit": true
-      },
-      "valueSelections": [
-        {
-          "label": "Empate",
-          "odds": 4.2,
-          "modelProb": 0.2643,
-          "edge": 0.0438,
-          "market": "h2h",
-          "selection": "draw",
-          "line": null
-        },
-        {
-          "label": "Menos de 2.5 golos",
-          "odds": 2.45,
-          "modelProb": 0.4721,
-          "edge": 0.0843,
-          "market": "totals",
-          "selection": "under",
-          "line": 2.5
-        },
-        {
-          "label": "Menos de 3.5 golos",
-          "odds": 1.55,
-          "modelProb": 0.6944,
-          "edge": 0.0881,
-          "market": "totals",
-          "selection": "under",
-          "line": 3.5
-        }
-      ],
-      "settledAt": "2026-10-11T16:26:25.985Z"
-    },
-    {
-      "id": "007dc2ff845c33e3e18f2bd2bc126304",
-      "league": "Ligue 1",
-      "home": "Brest",
-      "away": "Angers",
-      "kickoff": "2026-10-10T18:45:00Z",
-      "demo": false,
-      "score": {
-        "home": 5,
-        "away": 1
-      },
-      "outcome": "home",
-      "totalGoals": 6,
-      "bothScored": true,
-      "verdict": {
-        "outcome": "home",
-        "label": "Brest vence",
-        "probability": 0.3992,
-        "runnerUp": {
-          "label": "Angers vence",
-          "probability": 0.3046
-        },
-        "strength": "aberto",
-        "likelyScore": "1-1",
-        "likelyScoreProb": 0.1417,
-        "confidence": 0.7,
-        "summary": "Jogo em aberto: nenhum resultado se destaca. Espera-se um jogo equilibrado em golos (2.6 no total)."
-      },
-      "verdictHit": true,
-      "lambdas": {
-        "home": 1.39,
-        "away": 1.19
-      },
-      "odds": {
-        "away": 3.7,
-        "home": 1.89,
-        "draw": 3.68
-      },
-      "modelProbs": {
-        "away": 0.3046,
-        "home": 0.3992,
-        "draw": 0.2962
-      },
-      "over25": {
-        "odds": 1.74,
-        "modelProb": 0.4761,
-        "hit": true
-      },
-      "valueSelections": [
-        {
-          "label": "Angers vence",
-          "odds": 3.7,
-          "modelProb": 0.3046,
-          "edge": 0.0549,
-          "market": "h2h",
-          "selection": "away",
-          "line": null
-        },
-        {
-          "label": "Empate",
-          "odds": 3.68,
-          "modelProb": 0.2962,
-          "edge": 0.0465,
-          "market": "h2h",
-          "selection": "draw",
-          "line": null
-        },
-        {
-          "label": "Menos de 2.5 golos",
-          "odds": 2.27,
-          "modelProb": 0.5239,
-          "edge": 0.0936,
-          "market": "totals",
-          "selection": "under",
-          "line": 2.5
-        }
-      ],
-      "settledAt": "2026-10-11T16:26:25.985Z"
-    },
-    {
-      "id": "2849460eb4d15adbb20ec15927a0fd4a",
-      "league": "Ligue 1",
-      "home": "Paris Saint Germain",
-      "away": "Le Mans FC",
-      "kickoff": "2026-10-10T18:45:00Z",
-      "demo": false,
-      "score": {
-        "home": 3,
-        "away": 1
-      },
-      "outcome": "home",
-      "totalGoals": 4,
-      "bothScored": true,
-      "verdict": {
-        "outcome": "home",
-        "label": "Paris Saint Germain vence",
-        "probability": 0.4549,
-        "runnerUp": {
-          "label": "Le Mans FC vence",
-          "probability": 0.2924
-        },
-        "strength": "ligeiro",
-        "likelyScore": "1-1",
-        "likelyScoreProb": 0.1129,
-        "confidence": 0.7,
-        "summary": "Paris Saint Germain vence e o resultado mais provavel, com 45%. Espera-se um jogo com golos (3.3 no total)."
-      },
-      "verdictHit": true,
-      "lambdas": {
-        "home": 1.83,
-        "away": 1.45
-      },
-      "odds": {
-        "away": 17,
-        "home": 1.11,
-        "draw": 10
-      },
-      "modelProbs": {
-        "away": 0.2924,
-        "home": 0.4549,
-        "draw": 0.2528
-      },
-      "over25": {
-        "odds": 1.29,
-        "modelProb": 0.6361,
-        "hit": true
-      },
-      "valueSelections": [
-        {
-          "label": "Empate",
-          "odds": 10,
-          "modelProb": 0.2528,
-          "edge": 0.1669,
-          "market": "h2h",
-          "selection": "draw",
-          "line": null
-        },
-        {
-          "label": "Menos de 2.5 golos",
-          "odds": 3.66,
-          "modelProb": 0.3639,
-          "edge": 0.1126,
-          "market": "totals",
-          "selection": "under",
-          "line": 2.5
-        },
-        {
-          "label": "Menos de 3.5 golos",
-          "odds": 2.25,
-          "modelProb": 0.5853,
-          "edge": 0.1553,
-          "market": "totals",
-          "selection": "under",
-          "line": 3.5
-        }
-      ],
-      "settledAt": "2026-10-11T16:26:25.985Z"
-    },
-    {
-      "id": "3aa72885e0aa107c62843749f7930a9a",
-      "league": "Ligue 1",
-      "home": "Lorient",
-      "away": "Paris FC",
-      "kickoff": "2026-10-10T18:45:00Z",
-      "demo": false,
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "outcome": "home",
-      "totalGoals": 1,
-      "bothScored": false,
-      "verdict": {
-        "outcome": "away",
-        "label": "Paris FC vence",
-        "probability": 0.3622,
-        "runnerUp": {
-          "label": "Empate",
-          "probability": 0.3233
-        },
-        "strength": "aberto",
-        "likelyScore": "1-1",
-        "likelyScoreProb": 0.1508,
-        "confidence": 0.7,
-        "summary": "Jogo em aberto: nenhum resultado se destaca. Espera-se um jogo equilibrado em golos (2.2 no total)."
-      },
-      "verdictHit": false,
-      "lambdas": {
-        "home": 1.07,
-        "away": 1.16
-      },
-      "odds": {
-        "home": 3.47,
-        "away": 2.05,
-        "draw": 3.38
-      },
-      "modelProbs": {
-        "home": 0.3146,
-        "away": 0.3622,
-        "draw": 0.3233
-      },
-      "over25": {
-        "odds": 2.03,
-        "modelProb": 0.3852,
-        "hit": false
-      },
-      "valueSelections": [
-        {
-          "label": "Lorient vence",
-          "odds": 3.47,
-          "modelProb": 0.3146,
-          "edge": 0.0519,
-          "market": "h2h",
-          "selection": "home",
-          "line": null
-        },
-        {
-          "label": "Empate",
-          "odds": 3.38,
-          "modelProb": 0.3233,
-          "edge": 0.0436,
-          "market": "h2h",
-          "selection": "draw",
-          "line": null
-        },
-        {
-          "label": "Menos de 2.5 golos",
-          "odds": 1.91,
-          "modelProb": 0.6148,
-          "edge": 0.1009,
-          "market": "totals",
-          "selection": "under",
-          "line": 2.5
         }
       ],
       "settledAt": "2026-10-11T16:26:25.985Z"
