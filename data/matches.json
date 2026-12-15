@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-14T02:14:14.146Z",
+  "generatedAt": "2026-12-15T08:05:34.495Z",
   "demo": false,
-  "count": 5,
+  "count": 3,
   "matches": [
     {
-      "id": "782e788027c3b83404872cc28710d661",
+      "id": "a59c135ff20f24b122d68dc19653f8b5",
       "league": "Serie A",
-      "home": "Atalanta BC",
-      "away": "Genoa",
-      "kickoff": "2026-12-14T17:30:00Z",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "kickoff": "2026-12-18T17:30:00Z",
       "demo": false,
       "verdict": {
-        "outcome": "home",
-        "label": "Atalanta BC vence",
-        "probability": 0.4972,
+        "outcome": "away",
+        "label": "Lazio vence",
+        "probability": 0.4168,
         "runnerUp": {
-          "label": "Empate",
-          "probability": 0.2641
+          "label": "Frosinone vence",
+          "probability": 0.3215
         },
-        "strength": "ligeiro",
+        "strength": "aberto",
         "likelyScore": "1-1",
-        "likelyScoreProb": 0.1248,
+        "likelyScoreProb": 0.119,
         "confidence": 0.7,
-        "summary": "Atalanta BC vence e o resultado mais provavel, com 50%. Espera-se um jogo equilibrado em golos (2.9 no total)."
+        "summary": "Jogo em aberto: nenhum resultado se destaca. Espera-se um jogo com golos (3.2 no total)."
       },
       "lambdas": {
-        "home": 1.75,
-        "away": 1.16
+        "home": 1.47,
+        "away": 1.69
       },
       "markets": [
         {
@@ -35,38 +35,38 @@
           "line": null,
           "label": "Resultado final",
           "hint": "Quem ganha o jogo no tempo regulamentar.",
-          "overround": 0.0606,
+          "overround": 0.0608,
           "selections": [
             {
               "selection": "home",
-              "label": "Atalanta BC vence",
-              "odds": 1.75,
+              "label": "Frosinone vence",
+              "odds": 2.77,
               "oddsBook": "betclic_fr",
-              "betclicOdds": 1.75,
-              "bestOdds": 1.88,
+              "betclicOdds": 2.77,
+              "bestOdds": 3.05,
               "bestBook": "betfair_ex_eu",
-              "bookCount": 24,
-              "impliedProb": 0.5714,
-              "fairProb": 0.5324,
-              "modelProb": 0.4972,
-              "edge": -0.0352,
-              "ev": -0.1299,
+              "bookCount": 25,
+              "impliedProb": 0.361,
+              "fairProb": 0.327,
+              "modelProb": 0.3215,
+              "edge": -0.0055,
+              "ev": -0.1095,
               "isValue": false
             },
             {
               "selection": "away",
-              "label": "Genoa vence",
-              "odds": 4.1,
+              "label": "Lazio vence",
+              "odds": 2.12,
               "oddsBook": "betclic_fr",
-              "betclicOdds": 4.1,
-              "bestOdds": 4.5,
-              "bestBook": "unibet_se",
-              "bookCount": 24,
-              "impliedProb": 0.2439,
-              "fairProb": 0.2233,
-              "modelProb": 0.2387,
-              "edge": 0.0154,
-              "ev": -0.0214,
+              "betclicOdds": 2.12,
+              "bestOdds": 2.33,
+              "bestBook": "onexbet",
+              "bookCount": 25,
+              "impliedProb": 0.4717,
+              "fairProb": 0.4287,
+              "modelProb": 0.4168,
+              "edge": -0.0119,
+              "ev": -0.1164,
               "isValue": false
             },
             {
@@ -75,14 +75,14 @@
               "odds": 3.78,
               "oddsBook": "betclic_fr",
               "betclicOdds": 3.78,
-              "bestOdds": 4,
+              "bestOdds": 4.1,
               "bestBook": "betfair_ex_eu",
-              "bookCount": 24,
+              "bookCount": 25,
               "impliedProb": 0.2646,
-              "fairProb": 0.2443,
-              "modelProb": 0.2641,
-              "edge": 0.0198,
-              "ev": -0.0016,
+              "fairProb": 0.2442,
+              "modelProb": 0.2617,
+              "edge": 0.0175,
+              "ev": -0.0106,
               "isValue": false
             }
           ]
@@ -93,785 +93,225 @@
           "line": 2.5,
           "label": "Total de golos 2.5",
           "hint": "Golos das duas equipas somados.",
-          "overround": 0.0555,
+          "overround": 0.053,
           "selections": [
             {
               "selection": "over",
               "label": "Mais de 2.5 golos",
-              "odds": 1.76,
-              "oddsBook": "onexbet",
+              "odds": 1.36,
+              "oddsBook": "betsson",
               "betclicOdds": null,
-              "bestOdds": 1.76,
-              "bestBook": "onexbet",
-              "bookCount": 13,
-              "impliedProb": 0.5682,
-              "fairProb": 0.5605,
-              "modelProb": 0.5576,
-              "edge": -0.0028,
-              "ev": -0.0185,
+              "bestOdds": 1.36,
+              "bestBook": "betsson",
+              "bookCount": 2,
+              "impliedProb": 0.7353,
+              "fairProb": 0.7115,
+              "modelProb": 0.6121,
+              "edge": -0.0995,
+              "ev": -0.1676,
               "isValue": false
             },
             {
               "selection": "under",
               "label": "Menos de 2.5 golos",
-              "odds": 2.24,
-              "oddsBook": "onexbet",
+              "odds": 3.2,
+              "oddsBook": "betsson",
               "betclicOdds": null,
-              "bestOdds": 2.24,
-              "bestBook": "onexbet",
-              "bookCount": 13,
-              "impliedProb": 0.4464,
-              "fairProb": 0.4395,
-              "modelProb": 0.4424,
-              "edge": 0.0028,
-              "ev": -0.0091,
-              "isValue": false
-            }
-          ]
-        },
-        {
-          "key": "totals:2.75",
-          "market": "totals",
-          "line": 2.75,
-          "label": "Total de golos 2.75",
-          "hint": "Golos das duas equipas somados.",
-          "overround": 0.0312,
-          "selections": [
-            {
-              "selection": "over",
-              "label": "Mais de 2.75 golos",
-              "odds": 1.91,
-              "oddsBook": "pinnacle",
-              "betclicOdds": null,
-              "bestOdds": 1.91,
-              "bestBook": "pinnacle",
-              "bookCount": 1,
-              "impliedProb": 0.5236,
-              "fairProb": 0.508,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
-              "isValue": false
-            },
-            {
-              "selection": "under",
-              "label": "Menos de 2.75 golos",
-              "odds": 1.97,
-              "oddsBook": "pinnacle",
-              "betclicOdds": null,
-              "bestOdds": 1.97,
-              "bestBook": "pinnacle",
-              "bookCount": 1,
-              "impliedProb": 0.5076,
-              "fairProb": 0.492,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
-              "isValue": false
-            }
-          ]
-        },
-        {
-          "key": "totals:3",
-          "market": "totals",
-          "line": 3,
-          "label": "Total de golos 3",
-          "hint": "Golos das duas equipas somados.",
-          "overround": 0.0499,
-          "selections": [
-            {
-              "selection": "over",
-              "label": "Mais de 3 golos",
-              "odds": 2.15,
-              "oddsBook": "coolbet",
-              "betclicOdds": null,
-              "bestOdds": 2.15,
-              "bestBook": "coolbet",
-              "bookCount": 1,
-              "impliedProb": 0.4651,
-              "fairProb": 0.4402,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
-              "isValue": false
-            },
-            {
-              "selection": "under",
-              "label": "Menos de 3 golos",
-              "odds": 1.71,
-              "oddsBook": "coolbet",
-              "betclicOdds": null,
-              "bestOdds": 1.71,
-              "bestBook": "coolbet",
-              "bookCount": 1,
-              "impliedProb": 0.5848,
-              "fairProb": 0.5598,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
-              "isValue": false
-            }
-          ]
-        }
-      ],
-      "marketAnchored": false,
-      "valueCount": 0,
-      "analysis": {
-        "scorelines": [
-          {
-            "score": "1-1",
-            "home": 1,
-            "away": 1,
-            "p": 0.1248
-          },
-          {
-            "score": "2-1",
-            "home": 2,
-            "away": 1,
-            "p": 0.0967
-          },
-          {
-            "score": "2-0",
-            "home": 2,
-            "away": 0,
-            "p": 0.0831
-          },
-          {
-            "score": "1-0",
-            "home": 1,
-            "away": 0,
-            "p": 0.0805
-          },
-          {
-            "score": "0-0",
-            "home": 0,
-            "away": 0,
-            "p": 0.0685
-          }
-        ],
-        "goalsDistribution": [
-          {
-            "goals": 0,
-            "label": "0",
-            "p": 0.0685
-          },
-          {
-            "goals": 1,
-            "label": "1",
-            "p": 0.1292
-          },
-          {
-            "goals": 2,
-            "label": "2",
-            "p": 0.2446
-          },
-          {
-            "goals": 3,
-            "label": "3",
-            "p": 0.2238
-          },
-          {
-            "goals": 4,
-            "label": "4",
-            "p": 0.1631
-          },
-          {
-            "goals": 5,
-            "label": "5",
-            "p": 0.0951
-          },
-          {
-            "goals": 6,
-            "label": "6+",
-            "p": 0.0756
-          }
-        ],
-        "teams": {
-          "home": {
-            "name": "Atalanta BC",
-            "elo": 1503,
-            "form": {
-              "games": [
-                {
-                  "opponent": "Lazio",
-                  "atHome": false,
-                  "scored": 2,
-                  "conceded": 2,
-                  "result": "D",
-                  "date": "2026-12-06T14:00:00Z"
-                },
-                {
-                  "opponent": "Monza",
-                  "atHome": false,
-                  "scored": 1,
-                  "conceded": 0,
-                  "result": "W",
-                  "date": "2026-11-08T14:00:00Z"
-                },
-                {
-                  "opponent": "AC Milan",
-                  "atHome": false,
-                  "scored": 2,
-                  "conceded": 3,
-                  "result": "L",
-                  "date": "2026-10-18T16:00:00Z"
-                },
-                {
-                  "opponent": "Venezia",
-                  "atHome": true,
-                  "scored": 3,
-                  "conceded": 1,
-                  "result": "W",
-                  "date": "2026-10-12T16:30:00Z"
-                },
-                {
-                  "opponent": "Juventus",
-                  "atHome": false,
-                  "scored": 0,
-                  "conceded": 2,
-                  "result": "L",
-                  "date": "2026-09-20T16:00:00Z"
-                },
-                {
-                  "opponent": "Cagliari",
-                  "atHome": true,
-                  "scored": 1,
-                  "conceded": 2,
-                  "result": "L",
-                  "date": "2026-09-12T18:45:00Z"
-                }
-              ],
-              "played": 6,
-              "wins": 2,
-              "draws": 1,
-              "losses": 3,
-              "scoredAvg": 1.5,
-              "concededAvg": 1.67,
-              "streak": "LLWLWD"
-            },
-            "split": {
-              "home": {
-                "played": 4,
-                "scoredAvg": 1.75,
-                "concededAvg": 1
-              },
-              "away": {
-                "played": 5,
-                "scoredAvg": 1.2,
-                "concededAvg": 1.8
-              }
-            },
-            "absences": []
-          },
-          "away": {
-            "name": "Genoa",
-            "elo": 1458,
-            "form": {
-              "games": [
-                {
-                  "opponent": "Torino",
-                  "atHome": true,
-                  "scored": 2,
-                  "conceded": 2,
-                  "result": "D",
-                  "date": "2026-12-06T11:30:00Z"
-                },
-                {
-                  "opponent": "AC Milan",
-                  "atHome": true,
-                  "scored": 1,
-                  "conceded": 2,
-                  "result": "L",
-                  "date": "2026-11-08T14:00:00Z"
-                },
-                {
-                  "opponent": "Lecce",
-                  "atHome": false,
-                  "scored": 2,
-                  "conceded": 1,
-                  "result": "W",
-                  "date": "2026-11-01T17:00:00Z"
-                },
-                {
-                  "opponent": "AS Roma",
-                  "atHome": false,
-                  "scored": 0,
-                  "conceded": 2,
-                  "result": "L",
-                  "date": "2026-10-17T18:45:00Z"
-                },
-                {
-                  "opponent": "Fiorentina",
-                  "atHome": true,
-                  "scored": 2,
-                  "conceded": 1,
-                  "result": "W",
-                  "date": "2026-10-10T13:00:00Z"
-                },
-                {
-                  "opponent": "Como",
-                  "atHome": true,
-                  "scored": 1,
-                  "conceded": 4,
-                  "result": "L",
-                  "date": "2026-09-04T18:45:00Z"
-                }
-              ],
-              "played": 6,
-              "wins": 2,
-              "draws": 1,
-              "losses": 3,
-              "scoredAvg": 1.33,
-              "concededAvg": 2,
-              "streak": "LWLWLD"
-            },
-            "split": {
-              "home": {
-                "played": 5,
-                "scoredAvg": 1.2,
-                "concededAvg": 2.2
-              },
-              "away": {
-                "played": 3,
-                "scoredAvg": 0.67,
-                "concededAvg": 1.33
-              }
-            },
-            "absences": []
-          }
-        },
-        "h2h": null,
-        "news": {
-          "home": [
-            {
-              "title": "Como comprar ingressos para a Atalanta em 2026/27: próximos jogos, preços na Serie A, informações sobre a New Balance Arena e mais - Goal.com",
-              "source": "Goal.com",
-              "publishedAt": "Fri, 11 Dec 2026 04:00:00 GMT"
-            }
-          ],
-          "away": [
-            {
-              "title": "Atalanta vs Genoa: antevisão, ausências e onzes prováveis (Serie A 14/12) - zerozero.pt",
-              "source": "zerozero.pt",
-              "publishedAt": "Sun, 13 Dec 2026 04:10:00 GMT"
-            },
-            {
-              "title": "Jogo 2638245 | Futebol Internacional | Liga Italiana | Desporto | RTP Notícias - RTP",
-              "source": "RTP",
-              "publishedAt": "Wed, 09 Dec 2026 05:05:56 GMT"
-            },
-            {
-              "title": "Bologna U19 x Genoa U19 ao vivo - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 01:07:12 GMT"
-            },
-            {
-              "title": "Atalanta x Genoa ao vivo hoje: onde assistir ao jogo na TV e por streaming? - Goal.com",
-              "source": "Goal.com",
-              "publishedAt": "Sun, 13 Dec 2026 17:38:20 GMT"
-            },
-            {
-              "title": "Diego Perillo, campeão mundial sub-17 pelo Atalanta - Tu Futbolero",
-              "source": "Tu Futbolero",
-              "publishedAt": "Sun, 13 Dec 2026 18:59:23 GMT"
-            },
-            {
-              "title": "Tempo Real | Atalanta x Genoa - LANCE!",
-              "source": "LANCE!",
-              "publishedAt": "Sun, 13 Dec 2026 18:26:06 GMT"
-            },
-            {
-              "title": "Atalanta é sexta na Conference League e vaga nas oitavas depende de vitória sobre o Mjällby - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Fri, 11 Dec 2026 10:22:00 GMT"
-            },
-            {
-              "title": "Como comprar ingressos para Cagliari x Genoa: preços, informações do jogo, vendas de última hora e mais - Goal.com",
-              "source": "Goal.com",
-              "publishedAt": "Sat, 12 Dec 2026 16:36:59 GMT"
-            },
-            {
-              "title": "Christian Comotto: Milan não decide e Genoa está na frente - Tu Futbolero",
-              "source": "Tu Futbolero",
-              "publishedAt": "Thu, 10 Dec 2026 20:43:26 GMT"
-            },
-            {
-              "title": "Jogos de futebol: segunda-feira, 14 de dezembro de 2026 - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sat, 12 Dec 2026 22:58:15 GMT"
-            },
-            {
-              "title": "Sudtirol x Verona (13 de dez, 2026) Ao vivo - ESPN Brasil",
-              "source": "ESPN Brasil",
-              "publishedAt": "Sun, 13 Dec 2026 14:36:20 GMT"
-            },
-            {
-              "title": "Simeone, do Torino, soma só dois gols e vê posto ameaçado antes de San Siro - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 02:33:16 GMT"
-            }
-          ]
-        },
-        "context": {
-          "home": [],
-          "away": []
-        },
-        "ai": null,
-        "dataQuality": 0.7,
-        "sampleMatches": 8
-      }
-    },
-    {
-      "id": "69e8360e54f526b39c6a48eb5082592d",
-      "league": "Serie A",
-      "home": "Juventus",
-      "away": "Monza",
-      "kickoff": "2026-12-14T19:45:00Z",
-      "demo": false,
-      "verdict": {
-        "outcome": "home",
-        "label": "Juventus vence",
-        "probability": 0.5524,
-        "runnerUp": {
-          "label": "Empate",
-          "probability": 0.2377
-        },
-        "strength": "claro",
-        "likelyScore": "1-1",
-        "likelyScoreProb": 0.1084,
-        "confidence": 0.7,
-        "summary": "Juventus vence e o resultado mais provavel, com 55%. Espera-se um jogo com golos (3.2 no total)."
-      },
-      "lambdas": {
-        "home": 2.04,
-        "away": 1.21
-      },
-      "markets": [
-        {
-          "key": "h2h",
-          "market": "h2h",
-          "line": null,
-          "label": "Resultado final",
-          "hint": "Quem ganha o jogo no tempo regulamentar.",
-          "overround": 0.0538,
-          "selections": [
-            {
-              "selection": "home",
-              "label": "Juventus vence",
-              "odds": 1.36,
-              "oddsBook": "betclic_fr",
-              "betclicOdds": 1.36,
-              "bestOdds": 1.44,
-              "bestBook": "gtbets",
-              "bookCount": 24,
-              "impliedProb": 0.7353,
-              "fairProb": 0.7018,
-              "modelProb": 0.5524,
-              "edge": -0.1494,
-              "ev": -0.2488,
-              "isValue": false
-            },
-            {
-              "selection": "away",
-              "label": "Monza vence",
-              "odds": 7.5,
-              "oddsBook": "betclic_fr",
-              "betclicOdds": 7.5,
-              "bestOdds": 9.2,
-              "bestBook": "betfair_ex_eu",
-              "bookCount": 24,
-              "impliedProb": 0.1333,
-              "fairProb": 0.1133,
-              "modelProb": 0.2099,
-              "edge": 0.0966,
-              "ev": 0.5743,
-              "isValue": true
-            },
-            {
-              "selection": "draw",
-              "label": "Empate",
-              "odds": 4.8,
-              "oddsBook": "betclic_fr",
-              "betclicOdds": 4.8,
-              "bestOdds": 5.3,
-              "bestBook": "betfair_ex_eu",
-              "bookCount": 24,
-              "impliedProb": 0.2083,
-              "fairProb": 0.1849,
-              "modelProb": 0.2377,
-              "edge": 0.0528,
-              "ev": 0.1411,
+              "bestOdds": 3.2,
+              "bestBook": "betsson",
+              "bookCount": 2,
+              "impliedProb": 0.3125,
+              "fairProb": 0.2885,
+              "modelProb": 0.3879,
+              "edge": 0.0995,
+              "ev": 0.2414,
               "isValue": true
             }
           ]
         },
         {
-          "key": "totals:2.5",
+          "key": "totals:3.5",
           "market": "totals",
-          "line": 2.5,
-          "label": "Total de golos 2.5",
+          "line": 3.5,
+          "label": "Total de golos 3.5",
           "hint": "Golos das duas equipas somados.",
           "overround": 0.0582,
           "selections": [
             {
               "selection": "over",
-              "label": "Mais de 2.5 golos",
-              "odds": 1.76,
+              "label": "Mais de 3.5 golos",
+              "odds": 1.97,
               "oddsBook": "onexbet",
               "betclicOdds": null,
-              "bestOdds": 1.76,
+              "bestOdds": 1.97,
               "bestBook": "onexbet",
-              "bookCount": 13,
-              "impliedProb": 0.5682,
-              "fairProb": 0.5661,
-              "modelProb": 0.6295,
-              "edge": 0.0633,
-              "ev": 0.1079,
-              "isValue": true
-            },
-            {
-              "selection": "under",
-              "label": "Menos de 2.5 golos",
-              "odds": 2.23,
-              "oddsBook": "onexbet",
-              "betclicOdds": null,
-              "bestOdds": 2.23,
-              "bestBook": "onexbet",
-              "bookCount": 13,
-              "impliedProb": 0.4484,
-              "fairProb": 0.4339,
-              "modelProb": 0.3705,
-              "edge": -0.0633,
-              "ev": -0.1737,
-              "isValue": false
-            }
-          ]
-        },
-        {
-          "key": "totals:2.75",
-          "market": "totals",
-          "line": 2.75,
-          "label": "Total de golos 2.75",
-          "hint": "Golos das duas equipas somados.",
-          "overround": 0.0286,
-          "selections": [
-            {
-              "selection": "over",
-              "label": "Mais de 2.75 golos",
-              "odds": 1.91,
-              "oddsBook": "pinnacle",
-              "betclicOdds": null,
-              "bestOdds": 1.91,
-              "bestBook": "pinnacle",
-              "bookCount": 1,
-              "impliedProb": 0.5236,
-              "fairProb": 0.5093,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
+              "bookCount": 15,
+              "impliedProb": 0.5076,
+              "fairProb": 0.5028,
+              "modelProb": 0.389,
+              "edge": -0.1138,
+              "ev": -0.2337,
               "isValue": false
             },
             {
               "selection": "under",
-              "label": "Menos de 2.75 golos",
+              "label": "Menos de 3.5 golos",
               "odds": 1.98,
-              "oddsBook": "pinnacle",
+              "oddsBook": "onexbet",
               "betclicOdds": null,
               "bestOdds": 1.98,
-              "bestBook": "pinnacle",
-              "bookCount": 1,
+              "bestBook": "onexbet",
+              "bookCount": 15,
               "impliedProb": 0.5051,
-              "fairProb": 0.4907,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
-              "isValue": false
-            }
-          ]
-        },
-        {
-          "key": "totals:3",
-          "market": "totals",
-          "line": 3,
-          "label": "Total de golos 3",
-          "hint": "Golos das duas equipas somados.",
-          "overround": 0.0555,
-          "selections": [
-            {
-              "selection": "over",
-              "label": "Mais de 3 golos",
-              "odds": 2.14,
-              "oddsBook": "betonlineag",
-              "betclicOdds": null,
-              "bestOdds": 2.14,
-              "bestBook": "betonlineag",
-              "bookCount": 1,
-              "impliedProb": 0.4673,
-              "fairProb": 0.4395,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
-              "isValue": false
-            },
-            {
-              "selection": "under",
-              "label": "Menos de 3 golos",
-              "odds": 1.7,
-              "oddsBook": "betonlineag",
-              "betclicOdds": null,
-              "bestOdds": 1.7,
-              "bestBook": "betonlineag",
-              "bookCount": 1,
-              "impliedProb": 0.5882,
-              "fairProb": 0.5605,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
-              "isValue": false
+              "fairProb": 0.4972,
+              "modelProb": 0.611,
+              "edge": 0.1138,
+              "ev": 0.2099,
+              "isValue": true
             }
           ]
         }
       ],
       "marketAnchored": false,
-      "valueCount": 3,
+      "valueCount": 2,
       "analysis": {
         "scorelines": [
           {
             "score": "1-1",
             "home": 1,
             "away": 1,
-            "p": 0.1084
+            "p": 0.119
+          },
+          {
+            "score": "1-2",
+            "home": 1,
+            "away": 2,
+            "p": 0.0891
           },
           {
             "score": "2-1",
             "home": 2,
             "away": 1,
-            "p": 0.0976
+            "p": 0.0774
           },
           {
-            "score": "2-0",
+            "score": "2-2",
             "home": 2,
-            "away": 0,
-            "p": 0.0808
+            "away": 2,
+            "p": 0.0655
           },
           {
-            "score": "1-0",
-            "home": 1,
-            "away": 0,
-            "p": 0.0669
-          },
-          {
-            "score": "3-1",
-            "home": 3,
-            "away": 1,
-            "p": 0.0663
+            "score": "0-2",
+            "home": 0,
+            "away": 2,
+            "p": 0.0606
           }
         ],
         "goalsDistribution": [
           {
             "goals": 0,
             "label": "0",
-            "p": 0.0514
+            "p": 0.056
           },
           {
             "goals": 1,
             "label": "1",
-            "p": 0.1015
+            "p": 0.1065
           },
           {
             "goals": 2,
             "label": "2",
-            "p": 0.2176
+            "p": 0.2254
           },
           {
             "goals": 3,
             "label": "3",
-            "p": 0.2219
+            "p": 0.2231
           },
           {
             "goals": 4,
             "label": "4",
-            "p": 0.1801
+            "p": 0.1763
           },
           {
             "goals": 5,
             "label": "5",
-            "p": 0.1169
+            "p": 0.1115
           },
           {
             "goals": 6,
             "label": "6+",
-            "p": 0.1106
+            "p": 0.1011
           }
         ],
         "teams": {
           "home": {
-            "name": "Juventus",
-            "elo": 1532,
+            "name": "Frosinone",
+            "elo": 1510,
             "form": {
               "games": [
                 {
                   "opponent": "Udinese",
+                  "atHome": false,
+                  "scored": 3,
+                  "conceded": 2,
+                  "result": "W",
+                  "date": "2026-12-11T19:45:00Z"
+                },
+                {
+                  "opponent": "Inter Milan",
                   "atHome": true,
                   "scored": 4,
-                  "conceded": 0,
-                  "result": "W",
-                  "date": "2026-12-06T17:00:00Z"
-                },
-                {
-                  "opponent": "Fiorentina",
-                  "atHome": false,
-                  "scored": 2,
-                  "conceded": 2,
+                  "conceded": 4,
                   "result": "D",
-                  "date": "2026-11-08T19:45:00Z"
-                },
-                {
-                  "opponent": "Napoli",
-                  "atHome": true,
-                  "scored": 2,
-                  "conceded": 0,
-                  "result": "W",
-                  "date": "2026-11-01T19:45:00Z"
-                },
-                {
-                  "opponent": "Lazio",
-                  "atHome": true,
-                  "scored": 0,
-                  "conceded": 3,
-                  "result": "L",
-                  "date": "2026-10-18T18:45:00Z"
+                  "date": "2026-12-05T17:00:00Z"
                 },
                 {
                   "opponent": "Cagliari",
                   "atHome": false,
-                  "scored": 1,
+                  "scored": 0,
                   "conceded": 1,
-                  "result": "D",
-                  "date": "2026-10-11T18:45:00Z"
+                  "result": "L",
+                  "date": "2026-11-07T14:00:00Z"
                 },
                 {
-                  "opponent": "Atalanta BC",
+                  "opponent": "Sassuolo",
                   "atHome": true,
-                  "scored": 2,
+                  "scored": 4,
+                  "conceded": 2,
+                  "result": "W",
+                  "date": "2026-10-16T18:45:00Z"
+                },
+                {
+                  "opponent": "Napoli",
+                  "atHome": false,
+                  "scored": 0,
+                  "conceded": 3,
+                  "result": "L",
+                  "date": "2026-10-10T18:45:00Z"
+                },
+                {
+                  "opponent": "Fiorentina",
+                  "atHome": false,
+                  "scored": 3,
                   "conceded": 0,
                   "result": "W",
-                  "date": "2026-09-20T16:00:00Z"
+                  "date": "2026-08-29T16:30:00Z"
                 }
               ],
               "played": 6,
               "wins": 3,
-              "draws": 2,
-              "losses": 1,
-              "scoredAvg": 1.83,
-              "concededAvg": 1,
-              "streak": "WDLWDW"
+              "draws": 1,
+              "losses": 2,
+              "scoredAvg": 2.33,
+              "concededAvg": 2,
+              "streak": "WLWLDW"
             },
             "split": {
               "home": {
-                "played": 6,
-                "scoredAvg": 1.83,
-                "concededAvg": 0.67
+                "played": 3,
+                "scoredAvg": 2.67,
+                "concededAvg": 2.33
               },
               "away": {
                 "played": 4,
@@ -882,77 +322,77 @@
             "absences": []
           },
           "away": {
-            "name": "Monza",
-            "elo": 1470,
+            "name": "Lazio",
+            "elo": 1576,
             "form": {
               "games": [
                 {
-                  "opponent": "Como",
+                  "opponent": "AS Roma",
                   "atHome": true,
                   "scored": 2,
-                  "conceded": 0,
+                  "conceded": 1,
                   "result": "W",
-                  "date": "2026-12-05T14:00:00Z"
+                  "date": "2026-12-13T11:30:00Z"
                 },
                 {
                   "opponent": "Atalanta BC",
                   "atHome": true,
-                  "scored": 0,
-                  "conceded": 1,
-                  "result": "L",
-                  "date": "2026-11-08T14:00:00Z"
-                },
-                {
-                  "opponent": "Torino",
-                  "atHome": false,
                   "scored": 2,
-                  "conceded": 3,
-                  "result": "L",
-                  "date": "2026-10-23T18:45:00Z"
+                  "conceded": 2,
+                  "result": "D",
+                  "date": "2026-12-06T14:00:00Z"
                 },
                 {
-                  "opponent": "Lazio",
+                  "opponent": "Napoli",
                   "atHome": false,
                   "scored": 1,
-                  "conceded": 3,
-                  "result": "L",
+                  "conceded": 1,
+                  "result": "D",
+                  "date": "2026-11-08T11:30:00Z"
+                },
+                {
+                  "opponent": "Juventus",
+                  "atHome": false,
+                  "scored": 3,
+                  "conceded": 0,
+                  "result": "W",
+                  "date": "2026-10-18T18:45:00Z"
+                },
+                {
+                  "opponent": "Monza",
+                  "atHome": true,
+                  "scored": 3,
+                  "conceded": 1,
+                  "result": "W",
                   "date": "2026-10-11T13:00:00Z"
                 },
                 {
-                  "opponent": "Sassuolo",
-                  "atHome": true,
+                  "opponent": "Venezia",
+                  "atHome": false,
                   "scored": 2,
-                  "conceded": 1,
+                  "conceded": 0,
                   "result": "W",
-                  "date": "2026-09-18T18:45:00Z"
-                },
-                {
-                  "opponent": "Udinese",
-                  "atHome": true,
-                  "scored": 2,
-                  "conceded": 3,
-                  "result": "L",
-                  "date": "2026-08-29T16:30:00Z"
+                  "date": "2026-09-19T18:45:00Z"
                 }
               ],
               "played": 6,
-              "wins": 2,
-              "draws": 0,
-              "losses": 4,
-              "scoredAvg": 1.5,
-              "concededAvg": 1.83,
-              "streak": "LWLLLW"
+              "wins": 4,
+              "draws": 2,
+              "losses": 0,
+              "scoredAvg": 2.17,
+              "concededAvg": 0.83,
+              "streak": "WWWDDW"
             },
             "split": {
               "home": {
-                "played": 4,
-                "scoredAvg": 1.5,
-                "concededAvg": 1.25
+                "played": 5,
+                "scoredAvg": 2,
+                "concededAvg": 1.2
               },
               "away": {
-                "played": 3,
-                "scoredAvg": 1.33,
-                "concededAvg": 3.33
+                "played": 5,
+                "scoredAvg": 1.8,
+                "concededAvg": 0.4
               }
             },
             "absences": []
@@ -962,126 +402,126 @@
         "news": {
           "home": [
             {
-              "title": "Juventus recebe Monza na segunda-feira e de olho na briga por vaga na Champions - 懂球帝",
+              "title": "Udinese x Frosinone (2-3): resultado, estatísticas, retrospecto e próximo jogo | All Football - 懂球帝",
               "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 19:51:25 GMT"
+              "publishedAt": "Fri, 11 Dec 2026 17:40:17 GMT"
             },
             {
-              "title": "OFICIAL: Sporting anuncia fim do empréstimo de Sturaro - CNN Portugal",
-              "source": "CNN Portugal",
-              "publishedAt": "Fri, 11 Dec 2026 08:00:00 GMT"
+              "title": "Udinese x Frosinone (11 de dez, 2026) Ao vivo - ESPN Brasil",
+              "source": "ESPN Brasil",
+              "publishedAt": "Fri, 11 Dec 2026 20:24:35 GMT"
             },
             {
-              "title": "Juventus pode adiar reforço e apontar ao avançado do Forest no verão - Flashscore.pt",
-              "source": "Flashscore.pt",
-              "publishedAt": "Sat, 12 Dec 2026 12:54:08 GMT"
+              "title": "Frosinone vence a Udinese e segue na briga por competições europeias - Revista PLACAR",
+              "source": "Revista PLACAR",
+              "publishedAt": "Fri, 11 Dec 2026 22:09:01 GMT"
             },
             {
-              "title": "Futebol feminino: jogo gratuito entre as jovens do PSG e da Juventus em Poissy - Sortir à Paris",
-              "source": "Sortir à Paris",
-              "publishedAt": "Fri, 11 Dec 2026 14:28:41 GMT"
+              "title": "Com gol no fim, Frosinone bate Udinese em jogo de cinco gols pelo Italiano - Gazeta Esportiva",
+              "source": "Gazeta Esportiva",
+              "publishedAt": "Fri, 11 Dec 2026 22:03:00 GMT"
             },
             {
-              "title": "Juventus SAF cria 1924, marca de produtos esportivos - Meio e Mensagem",
-              "source": "Meio e Mensagem",
-              "publishedAt": "Fri, 11 Dec 2026 12:11:00 GMT"
-            },
-            {
-              "title": "Juventus x Monza: prováveis escalações da 15ª rodada do Italiano - 懂球帝",
+              "title": "Udinese x Frosinone ao Vivo – Onde Assistir Online e Grátis em HD (Campeonato Italiano) | All Football - 懂球帝",
               "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 16:16:54 GMT"
+              "publishedAt": "Fri, 11 Dec 2026 14:44:59 GMT"
             },
             {
-              "title": "Juventus goleia o Hapoel Be'er Sheva por 5 a 1 e fica perto das oitavas da Europa League - VAVEL.com",
-              "source": "VAVEL.com",
-              "publishedAt": "Thu, 10 Dec 2026 21:28:12 GMT"
+              "title": "Udinese x Frosinone - tmc.com.br",
+              "source": "tmc.com.br",
+              "publishedAt": "Fri, 11 Dec 2026 12:50:16 GMT"
             },
             {
-              "title": "Varela volta a treinar com o grupo e pode reforçar o Monza contra a Juventus - 懂球帝",
+              "title": "Serie A 26/27: Udinese x Frosinone - Assista ao Vivo - band.com.br",
+              "source": "band.com.br",
+              "publishedAt": "Fri, 11 Dec 2026 04:00:32 GMT"
+            },
+            {
+              "title": "Udinese x Frosinone: onde assistir ao Italiano - Revista Oeste",
+              "source": "Revista Oeste",
+              "publishedAt": "Fri, 11 Dec 2026 12:54:00 GMT"
+            },
+            {
+              "title": "Frosinone 3-0 Parma (28 de nov, 2026) Estatísticas dos times - ESPN Brasil",
+              "source": "ESPN Brasil",
+              "publishedAt": "Sat, 12 Dec 2026 14:45:00 GMT"
+            },
+            {
+              "title": "Udinese x Frosinone: onde assistir e o que pesa - Real News",
+              "source": "Real News",
+              "publishedAt": "Fri, 11 Dec 2026 09:47:57 GMT"
+            },
+            {
+              "title": "Monterisi garante vitória do Frosinone por 3 a 2 sobre a Udinese - Sofascore",
+              "source": "Sofascore",
+              "publishedAt": "Fri, 11 Dec 2026 21:48:55 GMT"
+            },
+            {
+              "title": "Udinese x Frosinone: melhores momentos, gols e estatísticas (2-3) | All Football - 懂球帝",
               "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 19:49:03 GMT"
-            },
-            {
-              "title": "Odds e linhas Juventus Next Gen x Folgore Caratese - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 18:15:56 GMT"
-            },
-            {
-              "title": "Juventus mira Balde e Balogun para reforçar o elenco no mercado de janeiro - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 06:28:49 GMT"
-            },
-            {
-              "title": "Teixeira Falcetta marca e celebra vitória da Roma Primavera sobre a Juventus - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 05:07:28 GMT"
-            },
-            {
-              "title": "Juventus Women x Como ao vivo - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sat, 12 Dec 2026 14:34:33 GMT"
+              "publishedAt": "Sat, 12 Dec 2026 04:16:22 GMT"
             }
           ],
           "away": [
             {
-              "title": "Juventus vs Monza: antevisão, ausências e onzes prováveis (Serie A 14/12) - zerozero.pt",
-              "source": "zerozero.pt",
-              "publishedAt": "Sat, 12 Dec 2026 19:55:00 GMT"
+              "title": "Lazio vence derby com Roma e reforça liderança em Itália - Público",
+              "source": "Público",
+              "publishedAt": "Sun, 13 Dec 2026 16:09:39 GMT"
             },
             {
-              "title": "Arsenal quer Gustavo Varela, do Monza, e aceita pagar € 40 milhões em janeiro - 懂球帝",
+              "title": "Lazio vence dérbi 'capital' com Roma e reforça liderança da Serie A - RTP",
+              "source": "RTP",
+              "publishedAt": "Sun, 13 Dec 2026 15:18:57 GMT"
+            },
+            {
+              "title": "No dérbi de Roma, a Lazio foi mais forte e reforçou a liderança da Serie A - Tribuna Expresso",
+              "source": "Tribuna Expresso",
+              "publishedAt": "Sun, 13 Dec 2026 14:06:58 GMT"
+            },
+            {
+              "title": "Lazio vence dérbi 'capital' com Roma e reforça liderança da Serie A - Lusa",
+              "source": "Lusa",
+              "publishedAt": "Sun, 13 Dec 2026 13:40:00 GMT"
+            },
+            {
+              "title": "Lazio sonha com o scudetto após melhor arranque da sua história - SAPO",
+              "source": "SAPO",
+              "publishedAt": "Mon, 14 Dec 2026 16:51:00 GMT"
+            },
+            {
+              "title": "«É criminoso»: Gasperini revoltado após derrota da Roma com a Lazio - A Bola",
+              "source": "A Bola",
+              "publishedAt": "Sun, 13 Dec 2026 15:48:00 GMT"
+            },
+            {
+              "title": "Dirigentes e jogadores das equipas de futebol da Roma e da Lazio - The Holy See",
+              "source": "The Holy See",
+              "publishedAt": "Thu, 10 Dec 2026 16:09:24 GMT"
+            },
+            {
+              "title": "Papa aos jogadores de Roma e Lazio: sejam embaixadores de um esporte que une - Vatican News",
+              "source": "Vatican News",
+              "publishedAt": "Thu, 10 Dec 2026 11:05:03 GMT"
+            },
+            {
+              "title": "Papa Leão XIV recebe Roma e Lazio e fala do papel educativo do futebol - Notícias - Canção Nova",
+              "source": "Notícias - Canção Nova",
+              "publishedAt": "Thu, 10 Dec 2026 22:35:38 GMT"
+            },
+            {
+              "title": "Campeonato Italiano vive briga histórica pela liderança entre Lazio e Roma; entenda o cenário - ge",
+              "source": "ge",
+              "publishedAt": "Sat, 12 Dec 2026 07:00:00 GMT"
+            },
+            {
+              "title": "Dybala titular no dérbi: Lazio e Roma definem escalações para duelo pela liderança - 懂球帝",
               "source": "懂球帝",
-              "publishedAt": "Fri, 11 Dec 2026 16:59:28 GMT"
+              "publishedAt": "Mon, 14 Dec 2026 04:10:13 GMT"
             },
             {
-              "title": "Assista a Juventus x Monza ao vivo hoje: onde ver o jogo na TV e por streaming? - Goal.com",
-              "source": "Goal.com",
-              "publishedAt": "Sun, 13 Dec 2026 19:57:29 GMT"
-            },
-            {
-              "title": "Onde assistir nesta segunda Juventus x Monza, Benfica x Braga e muito mais - www.observo.com.br",
-              "source": "www.observo.com.br",
-              "publishedAt": "Mon, 14 Dec 2026 01:25:00 GMT"
-            },
-            {
-              "title": "Juventus-Monza: Varela convocado; Birindelli, Lucchesi e Ngonge fora - Tu Futbolero",
-              "source": "Tu Futbolero",
-              "publishedAt": "Sun, 13 Dec 2026 19:28:37 GMT"
-            },
-            {
-              "title": "Juventus treina com mudanças para enfrentar o Monza; Kolo Muani está suspenso - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 00:03:48 GMT"
-            },
-            {
-              "title": "MP de Roma investiga CEO do Monza por notas falsas na contratação de jogador - Terra",
-              "source": "Terra",
-              "publishedAt": "Wed, 09 Dec 2026 19:02:00 GMT"
-            },
-            {
-              "title": "Como comprar ingressos para Monza x AC Milan: preços, data do jogo, vendas de última hora e mais - Goal.com",
-              "source": "Goal.com",
-              "publishedAt": "Sat, 12 Dec 2026 17:19:16 GMT"
-            },
-            {
-              "title": "Varela em dúvida para Juventus x Monza: Cutrone no plano B - Tu Futbolero",
-              "source": "Tu Futbolero",
-              "publishedAt": "Sat, 12 Dec 2026 10:59:04 GMT"
-            },
-            {
-              "title": "AlbinoLeffe U19 x Monza U19 ao vivo - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Fri, 11 Dec 2026 01:41:34 GMT"
-            },
-            {
-              "title": "Woltemade titular contra o Monza: três vagas em aberto - Tu Futbolero",
-              "source": "Tu Futbolero",
-              "publishedAt": "Sun, 13 Dec 2026 00:52:09 GMT"
-            },
-            {
-              "title": "Ekhator marca dois e dá duas assistências, e Juventus espera gols dele no Italiano - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 00:39:02 GMT"
+              "title": "Lazio vence Roma em clássico mais importante dos últimos anos e segue líder - UOL",
+              "source": "UOL",
+              "publishedAt": "Sun, 13 Dec 2026 13:47:25 GMT"
             }
           ]
         },
@@ -1095,29 +535,29 @@
       }
     },
     {
-      "id": "3687b7421ae896a7d4f204ac3a424207",
-      "league": "Premier League",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "kickoff": "2026-12-14T20:00:00Z",
+      "id": "026080c40e97796947786400a5843ec9",
+      "league": "Bundesliga",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "kickoff": "2026-12-18T19:30:00Z",
       "demo": false,
       "verdict": {
         "outcome": "home",
-        "label": "Hull City vence",
-        "probability": 0.478,
+        "label": "Bayern Munich vence",
+        "probability": 0.6178,
         "runnerUp": {
           "label": "Empate",
-          "probability": 0.3152
+          "probability": 0.2132
         },
-        "strength": "ligeiro",
-        "likelyScore": "1-1",
-        "likelyScoreProb": 0.1426,
+        "strength": "claro",
+        "likelyScore": "2-1",
+        "likelyScoreProb": 0.0966,
         "confidence": 0.7,
-        "summary": "Hull City vence e o resultado mais provavel, com 48%. Espera-se um jogo fechado (2.1 no total)."
+        "summary": "Bayern Munich vence e o resultado mais provavel, com 62%. Espera-se um jogo com golos (3.4 no total)."
       },
       "lambdas": {
-        "home": 1.34,
-        "away": 0.8
+        "home": 2.29,
+        "away": 1.16
       },
       "markets": [
         {
@@ -1126,54 +566,54 @@
           "line": null,
           "label": "Resultado final",
           "hint": "Quem ganha o jogo no tempo regulamentar.",
-          "overround": 0.0497,
+          "overround": 0.0552,
           "selections": [
             {
               "selection": "home",
-              "label": "Hull City vence",
-              "odds": 4.15,
-              "oddsBook": "betclic_fr",
-              "betclicOdds": 4.15,
-              "bestOdds": 4.75,
-              "bestBook": "coolbet",
-              "bookCount": 24,
-              "impliedProb": 0.241,
-              "fairProb": 0.2097,
-              "modelProb": 0.478,
-              "edge": 0.2683,
-              "ev": 0.9835,
-              "isValue": true
+              "label": "Bayern Munich vence",
+              "odds": 1.4,
+              "oddsBook": "onexbet",
+              "betclicOdds": null,
+              "bestOdds": 1.4,
+              "bestBook": "onexbet",
+              "bookCount": 22,
+              "impliedProb": 0.7143,
+              "fairProb": 0.7171,
+              "modelProb": 0.6178,
+              "edge": -0.0994,
+              "ev": -0.1351,
+              "isValue": false
             },
             {
               "selection": "away",
-              "label": "Tottenham Hotspur vence",
-              "odds": 1.77,
-              "oddsBook": "betclic_fr",
-              "betclicOdds": 1.77,
-              "bestOdds": 1.89,
+              "label": "Werder Bremen vence",
+              "odds": 7.8,
+              "oddsBook": "betfair_ex_eu",
+              "betclicOdds": null,
+              "bestOdds": 7.8,
               "bestBook": "betfair_ex_eu",
-              "bookCount": 24,
-              "impliedProb": 0.565,
-              "fairProb": 0.5305,
-              "modelProb": 0.2068,
-              "edge": -0.3237,
-              "ev": -0.634,
-              "isValue": false
+              "bookCount": 22,
+              "impliedProb": 0.1282,
+              "fairProb": 0.1265,
+              "modelProb": 0.169,
+              "edge": 0.0425,
+              "ev": 0.3184,
+              "isValue": true
             },
             {
               "selection": "draw",
               "label": "Empate",
-              "odds": 3.53,
-              "oddsBook": "betclic_fr",
-              "betclicOdds": 3.53,
-              "bestOdds": 3.85,
-              "bestBook": "unibet_se",
-              "bookCount": 24,
-              "impliedProb": 0.2833,
-              "fairProb": 0.2598,
-              "modelProb": 0.3152,
-              "edge": 0.0554,
-              "ev": 0.1128,
+              "odds": 6.4,
+              "oddsBook": "betfair_ex_eu",
+              "betclicOdds": null,
+              "bestOdds": 6.4,
+              "bestBook": "betfair_ex_eu",
+              "bookCount": 22,
+              "impliedProb": 0.1563,
+              "fairProb": 0.1564,
+              "modelProb": 0.2132,
+              "edge": 0.0569,
+              "ev": 0.3646,
               "isValue": true
             }
           ]
@@ -1184,714 +624,309 @@
           "line": 2.5,
           "label": "Total de golos 2.5",
           "hint": "Golos das duas equipas somados.",
-          "overround": 0.0471,
+          "overround": 0.0535,
           "selections": [
             {
               "selection": "over",
               "label": "Mais de 2.5 golos",
-              "odds": 2,
-              "oddsBook": "matchbook",
+              "odds": 1.26,
+              "oddsBook": "betsson",
               "betclicOdds": null,
-              "bestOdds": 2,
-              "bestBook": "matchbook",
-              "bookCount": 16,
-              "impliedProb": 0.5,
-              "fairProb": 0.4973,
-              "modelProb": 0.3594,
-              "edge": -0.1379,
-              "ev": -0.2813,
+              "bestOdds": 1.26,
+              "bestBook": "betsson",
+              "bookCount": 2,
+              "impliedProb": 0.7937,
+              "fairProb": 0.7733,
+              "modelProb": 0.6694,
+              "edge": -0.1038,
+              "ev": -0.1565,
               "isValue": false
             },
             {
               "selection": "under",
               "label": "Menos de 2.5 golos",
-              "odds": 1.97,
-              "oddsBook": "matchbook",
+              "odds": 3.99,
+              "oddsBook": "betsson",
               "betclicOdds": null,
-              "bestOdds": 1.97,
-              "bestBook": "matchbook",
-              "bookCount": 16,
-              "impliedProb": 0.5076,
-              "fairProb": 0.5027,
-              "modelProb": 0.6406,
-              "edge": 0.1379,
-              "ev": 0.2621,
+              "bestOdds": 3.99,
+              "bestBook": "betsson",
+              "bookCount": 2,
+              "impliedProb": 0.2506,
+              "fairProb": 0.2267,
+              "modelProb": 0.3306,
+              "edge": 0.1038,
+              "ev": 0.3189,
               "isValue": true
+            }
+          ]
+        },
+        {
+          "key": "totals:3.5",
+          "market": "totals",
+          "line": 3.5,
+          "label": "Total de golos 3.5",
+          "hint": "Golos das duas equipas somados.",
+          "overround": 0.0545,
+          "selections": [
+            {
+              "selection": "over",
+              "label": "Mais de 3.5 golos",
+              "odds": 1.72,
+              "oddsBook": "onexbet",
+              "betclicOdds": null,
+              "bestOdds": 1.72,
+              "bestBook": "onexbet",
+              "bookCount": 9,
+              "impliedProb": 0.5814,
+              "fairProb": 0.5788,
+              "modelProb": 0.4521,
+              "edge": -0.1267,
+              "ev": -0.2223,
+              "isValue": false
+            },
+            {
+              "selection": "under",
+              "label": "Menos de 3.5 golos",
+              "odds": 2.31,
+              "oddsBook": "onexbet",
+              "betclicOdds": null,
+              "bestOdds": 2.31,
+              "bestBook": "onexbet",
+              "bookCount": 9,
+              "impliedProb": 0.4329,
+              "fairProb": 0.4212,
+              "modelProb": 0.5479,
+              "edge": 0.1267,
+              "ev": 0.2656,
+              "isValue": true
+            }
+          ]
+        },
+        {
+          "key": "totals:4",
+          "market": "totals",
+          "line": 4,
+          "label": "Total de golos 4",
+          "hint": "Golos das duas equipas somados.",
+          "overround": 0.0356,
+          "selections": [
+            {
+              "selection": "over",
+              "label": "Mais de 4 golos",
+              "odds": 2.05,
+              "oddsBook": "pinnacle",
+              "betclicOdds": null,
+              "bestOdds": 2.05,
+              "bestBook": "pinnacle",
+              "bookCount": 3,
+              "impliedProb": 0.4878,
+              "fairProb": 0.4773,
+              "modelProb": null,
+              "edge": null,
+              "ev": null,
+              "isValue": false
+            },
+            {
+              "selection": "under",
+              "label": "Menos de 4 golos",
+              "odds": 1.85,
+              "oddsBook": "pinnacle",
+              "betclicOdds": null,
+              "bestOdds": 1.85,
+              "bestBook": "pinnacle",
+              "bookCount": 3,
+              "impliedProb": 0.5405,
+              "fairProb": 0.5227,
+              "modelProb": null,
+              "edge": null,
+              "ev": null,
+              "isValue": false
+            }
+          ]
+        },
+        {
+          "key": "totals:4.5",
+          "market": "totals",
+          "line": 4.5,
+          "label": "Total de golos 4.5",
+          "hint": "Golos das duas equipas somados.",
+          "overround": 0.0468,
+          "selections": [
+            {
+              "selection": "over",
+              "label": "Mais de 4.5 golos",
+              "odds": 2.44,
+              "oddsBook": "marathonbet",
+              "betclicOdds": null,
+              "bestOdds": 2.44,
+              "bestBook": "marathonbet",
+              "bookCount": 1,
+              "impliedProb": 0.4098,
+              "fairProb": 0.3864,
+              "modelProb": null,
+              "edge": null,
+              "ev": null,
+              "isValue": false
+            },
+            {
+              "selection": "under",
+              "label": "Menos de 4.5 golos",
+              "odds": 1.57,
+              "oddsBook": "marathonbet",
+              "betclicOdds": null,
+              "bestOdds": 1.57,
+              "bestBook": "marathonbet",
+              "bookCount": 1,
+              "impliedProb": 0.6369,
+              "fairProb": 0.6136,
+              "modelProb": null,
+              "edge": null,
+              "ev": null,
+              "isValue": false
             }
           ]
         }
       ],
       "marketAnchored": false,
-      "valueCount": 3,
+      "valueCount": 4,
       "analysis": {
         "scorelines": [
+          {
+            "score": "2-1",
+            "home": 2,
+            "away": 1,
+            "p": 0.0966
+          },
           {
             "score": "1-1",
             "home": 1,
             "away": 1,
-            "p": 0.1426
-          },
-          {
-            "score": "1-0",
-            "home": 1,
-            "away": 0,
-            "p": 0.1419
-          },
-          {
-            "score": "0-0",
-            "home": 0,
-            "away": 0,
-            "p": 0.1348
+            "p": 0.0952
           },
           {
             "score": "2-0",
             "home": 2,
             "away": 0,
-            "p": 0.1057
+            "p": 0.0836
           },
           {
-            "score": "2-1",
-            "home": 2,
+            "score": "3-1",
+            "home": 3,
             "away": 1,
-            "p": 0.0843
+            "p": 0.0738
+          },
+          {
+            "score": "3-0",
+            "home": 3,
+            "away": 0,
+            "p": 0.0639
           }
         ],
         "goalsDistribution": [
           {
             "goals": 0,
             "label": "0",
-            "p": 0.1348
+            "p": 0.0428
           },
           {
             "goals": 1,
             "label": "1",
-            "p": 0.2199
+            "p": 0.0878
           },
           {
             "goals": 2,
             "label": "2",
-            "p": 0.2859
+            "p": 0.2
           },
           {
             "goals": 3,
             "label": "3",
-            "p": 0.1917
+            "p": 0.2173
           },
           {
             "goals": 4,
             "label": "4",
-            "p": 0.1022
+            "p": 0.1873
           },
           {
             "goals": 5,
             "label": "5",
-            "p": 0.0436
+            "p": 0.1292
           },
           {
             "goals": 6,
             "label": "6+",
-            "p": 0.0219
+            "p": 0.1356
           }
         ],
         "teams": {
           "home": {
-            "name": "Hull City",
-            "elo": 1515,
+            "name": "Bayern Munich",
+            "elo": 1549,
             "form": {
               "games": [
                 {
-                  "opponent": "Bournemouth",
+                  "opponent": "TSG Hoffenheim",
                   "atHome": false,
-                  "scored": 2,
-                  "conceded": 0,
-                  "result": "W",
-                  "date": "2026-12-05T15:00:00Z"
+                  "scored": 1,
+                  "conceded": 3,
+                  "result": "L",
+                  "date": "2026-12-13T16:30:00Z"
                 },
                 {
-                  "opponent": "Nottingham Forest",
+                  "opponent": "SC Paderborn",
                   "atHome": true,
                   "scored": 1,
-                  "conceded": 1,
-                  "result": "D",
-                  "date": "2026-12-02T19:30:00Z"
-                },
-                {
-                  "opponent": "Fulham",
-                  "atHome": false,
-                  "scored": 0,
-                  "conceded": 1,
-                  "result": "L",
-                  "date": "2026-10-17T14:00:00Z"
-                },
-                {
-                  "opponent": "Everton",
-                  "atHome": true,
-                  "scored": 2,
-                  "conceded": 2,
-                  "result": "D",
-                  "date": "2026-10-11T13:00:00Z"
-                },
-                {
-                  "opponent": "Chelsea",
-                  "atHome": false,
-                  "scored": 2,
-                  "conceded": 2,
-                  "result": "D",
-                  "date": "2026-09-12T14:00:00Z"
-                },
-                {
-                  "opponent": "Aston Villa",
-                  "atHome": true,
-                  "scored": 0,
                   "conceded": 0,
+                  "result": "W",
+                  "date": "2026-12-04T19:30:00Z"
+                },
+                {
+                  "opponent": "FSV Mainz 05",
+                  "atHome": false,
+                  "scored": 2,
+                  "conceded": 1,
+                  "result": "W",
+                  "date": "2026-11-07T14:30:00Z"
+                },
+                {
+                  "opponent": "RB Leipzig",
+                  "atHome": true,
+                  "scored": 6,
+                  "conceded": 1,
+                  "result": "W",
+                  "date": "2026-10-17T16:30:00Z"
+                },
+                {
+                  "opponent": "Augsburg",
+                  "atHome": false,
+                  "scored": 2,
+                  "conceded": 2,
                   "result": "D",
-                  "date": "2026-09-05T16:30:00Z"
+                  "date": "2026-10-10T13:30:00Z"
+                },
+                {
+                  "opponent": "Union Berlin",
+                  "atHome": true,
+                  "scored": 7,
+                  "conceded": 0,
+                  "result": "W",
+                  "date": "2026-09-18T18:30:00Z"
                 }
               ],
               "played": 6,
-              "wins": 1,
-              "draws": 4,
+              "wins": 4,
+              "draws": 1,
               "losses": 1,
-              "scoredAvg": 1.17,
-              "concededAvg": 1,
-              "streak": "DDDLDW"
+              "scoredAvg": 3.17,
+              "concededAvg": 1.17,
+              "streak": "WDWWWL"
             },
             "split": {
               "home": {
-                "played": 4,
-                "scoredAvg": 1.25,
-                "concededAvg": 0.75
-              },
-              "away": {
                 "played": 3,
-                "scoredAvg": 1.33,
-                "concededAvg": 1
-              }
-            },
-            "absences": []
-          },
-          "away": {
-            "name": "Tottenham Hotspur",
-            "elo": 1467,
-            "form": {
-              "games": [
-                {
-                  "opponent": "Arsenal",
-                  "atHome": true,
-                  "scored": 1,
-                  "conceded": 1,
-                  "result": "D",
-                  "date": "2026-12-06T16:30:00Z"
-                },
-                {
-                  "opponent": "Fulham",
-                  "atHome": true,
-                  "scored": 1,
-                  "conceded": 1,
-                  "result": "D",
-                  "date": "2026-12-03T20:00:00Z"
-                },
-                {
-                  "opponent": "Leeds United",
-                  "atHome": false,
-                  "scored": 0,
-                  "conceded": 1,
-                  "result": "L",
-                  "date": "2026-11-07T12:30:00Z"
-                },
-                {
-                  "opponent": "Coventry City",
-                  "atHome": true,
-                  "scored": 3,
-                  "conceded": 1,
-                  "result": "W",
-                  "date": "2026-10-19T19:00:00Z"
-                },
-                {
-                  "opponent": "Manchester United",
-                  "atHome": false,
-                  "scored": 1,
-                  "conceded": 1,
-                  "result": "D",
-                  "date": "2026-10-10T16:30:00Z"
-                },
-                {
-                  "opponent": "Aston Villa",
-                  "atHome": true,
-                  "scored": 2,
-                  "conceded": 3,
-                  "result": "L",
-                  "date": "2026-09-19T11:30:00Z"
-                }
-              ],
-              "played": 6,
-              "wins": 1,
-              "draws": 3,
-              "losses": 2,
-              "scoredAvg": 1.33,
-              "concededAvg": 1.33,
-              "streak": "LDWLDD"
-            },
-            "split": {
-              "home": {
-                "played": 6,
-                "scoredAvg": 1.17,
-                "concededAvg": 1.33
-              },
-              "away": {
-                "played": 4,
-                "scoredAvg": 0.25,
-                "concededAvg": 1.25
-              }
-            },
-            "absences": []
-          }
-        },
-        "h2h": null,
-        "news": {
-          "home": [
-            {
-              "title": "Vê Crystal Palace x Man. United em Direto Online | DAZN PT - DAZN",
-              "source": "DAZN",
-              "publishedAt": "Sun, 13 Dec 2026 19:00:00 GMT"
-            },
-            {
-              "title": "Premier League · Boxing Day 2026 · Jogos - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 23:58:55 GMT"
-            },
-            {
-              "title": "Hull City x Tottenham: veja prováveis escalações e onde assistir o duelo pelo Inglês - Gazeta Esportiva",
-              "source": "Gazeta Esportiva",
-              "publishedAt": "Sun, 13 Dec 2026 23:00:00 GMT"
-            },
-            {
-              "title": "Hull City vs Tottenham: antevisão, ausências e onzes prováveis (Premier League 14/12) - zerozero.pt",
-              "source": "zerozero.pt",
-              "publishedAt": "Sat, 12 Dec 2026 20:00:00 GMT"
-            },
-            {
-              "title": "Vê Man. City x Chelsea em Direto Online | DAZN PT - DAZN",
-              "source": "DAZN",
-              "publishedAt": "Sat, 12 Dec 2026 17:30:00 GMT"
-            },
-            {
-              "title": "Como comprar ingressos para o Hull City em 2026-27: próximos jogos, preços e informações sobre planos de temporada - Goal.com",
-              "source": "Goal.com",
-              "publishedAt": "Sat, 12 Dec 2026 04:00:00 GMT"
-            },
-            {
-              "title": "Chelsea x Hull City: horário e onde assistir ao jogo da Premier League - CNN Brasil",
-              "source": "CNN Brasil",
-              "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
-            },
-            {
-              "title": "Manchester City x Chelsea - tmc.com.br",
-              "source": "tmc.com.br",
-              "publishedAt": "Sun, 13 Dec 2026 10:18:08 GMT"
-            },
-            {
-              "title": "Palpites de Futebol & Placares Exatos (14/12/2026) | All Football - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 20:45:02 GMT"
-            },
-            {
-              "title": "Futebol da Premier League inglesa neste fim de semana: o Manchester City enfrenta um desafio difícil contra o Chelsea. - Vietnam.vn",
-              "source": "Vietnam.vn",
-              "publishedAt": "Sat, 12 Dec 2026 16:09:10 GMT"
-            },
-            {
-              "title": "Tel volta ao Tottenham contra o Hull; McBurnie retorna no time da casa - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 04:57:58 GMT"
-            },
-            {
-              "title": "Como comprar ingressos para Sunderland x Hull City: preços, informações do jogo, vendas de última hora e mais - Goal.com",
-              "source": "Goal.com",
-              "publishedAt": "Fri, 11 Dec 2026 12:40:53 GMT"
-            }
-          ],
-          "away": [
-            {
-              "title": "Tottenham Hotspur Women x Charlton Athletic Women ao vivo - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Fri, 11 Dec 2026 20:42:24 GMT"
-            },
-            {
-              "title": "Tottenham Hotspur Women x Charlton Women (1-0): Gol de K. Hanson - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sat, 12 Dec 2026 09:08:43 GMT"
-            },
-            {
-              "title": "Da glória na Copa do Mundo à história do Tottenham! Hugo Lloris anuncia aposentadoria aos 39 anos após duas décadas no futebol - شبكة تواصل الإخبارية",
-              "source": "شبكة تواصل الإخبارية",
-              "publishedAt": "Fri, 11 Dec 2026 19:49:46 GMT"
-            },
-            {
-              "title": "Da glória na Copa do Mundo à história do Tottenham! Hugo Lloris anuncia aposentadoria aos 39 anos após duas décadas no futebol - Goal.com",
-              "source": "Goal.com",
-              "publishedAt": "Fri, 11 Dec 2026 19:19:40 GMT"
-            },
-            {
-              "title": "Norton-Cuffy, ex-Arsenal, vê duelo do Hull City com o Tottenham como chance de somar três pontos - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 15:48:57 GMT"
-            },
-            {
-              "title": "Big Six sob pressão: entenda o momento de instabilidade dos gigantes ingleses - ge",
-              "source": "ge",
-              "publishedAt": "Fri, 11 Dec 2026 05:00:01 GMT"
-            },
-            {
-              "title": "Ramón Planes entra na disputa por cargo de diretor de futebol do Manchester United - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Thu, 10 Dec 2026 08:53:00 GMT"
-            },
-            {
-              "title": "Atlético de Madrid vence disputa com Barcelona e fecha com zagueiro argentino por R$ 240 milhões - NSC Total",
-              "source": "NSC Total",
-              "publishedAt": "Wed, 09 Dec 2026 02:54:00 GMT"
-            },
-            {
-              "title": "▶️ Hull City x Tottenham Hotspur Streaming Ao Vivo, Dica » Como assistir - 14 dez - FootballPredictions.NET",
-              "source": "FootballPredictions.NET",
-              "publishedAt": "Sun, 13 Dec 2026 11:04:00 GMT"
-            },
-            {
-              "title": "Virton x RFC Liège ao Vivo – Onde Assistir Online e Grátis em HD (Challenger Pro League (Bélgica)) | All Football - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Fri, 11 Dec 2026 20:13:05 GMT"
-            },
-            {
-              "title": "Ipswich Town W vs Tottenham Hotspur W » Melhores Odds e Estatísticas (16/12) - Odds Scanner",
-              "source": "Odds Scanner",
-              "publishedAt": "Thu, 10 Dec 2026 15:41:42 GMT"
-            },
-            {
-              "title": "Everton Women x Arsenal Women ao vivo - 懂球帝",
-              "source": "懂球帝",
-              "publishedAt": "Fri, 11 Dec 2026 20:13:05 GMT"
-            }
-          ]
-        },
-        "context": {
-          "home": [],
-          "away": []
-        },
-        "ai": null,
-        "dataQuality": 0.7,
-        "sampleMatches": 7
-      }
-    },
-    {
-      "id": "1d1a2c119065ac2e071edcbb245bed65",
-      "league": "La Liga",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "kickoff": "2026-12-14T20:00:00Z",
-      "demo": false,
-      "verdict": {
-        "outcome": "home",
-        "label": "Espanyol vence",
-        "probability": 0.3721,
-        "runnerUp": {
-          "label": "Empate",
-          "probability": 0.3253
-        },
-        "strength": "aberto",
-        "likelyScore": "1-1",
-        "likelyScoreProb": 0.1509,
-        "confidence": 0.85,
-        "summary": "Jogo em aberto: nenhum resultado se destaca. Espera-se um jogo fechado (2.2 no total)."
-      },
-      "lambdas": {
-        "home": 1.17,
-        "away": 1.03
-      },
-      "markets": [
-        {
-          "key": "h2h",
-          "market": "h2h",
-          "line": null,
-          "label": "Resultado final",
-          "hint": "Quem ganha o jogo no tempo regulamentar.",
-          "overround": 0.0499,
-          "selections": [
-            {
-              "selection": "away",
-              "label": "Celta Vigo vence",
-              "odds": 2.85,
-              "oddsBook": "betclic_fr",
-              "betclicOdds": 2.85,
-              "bestOdds": 3,
-              "bestBook": "unibet_nl",
-              "bookCount": 21,
-              "impliedProb": 0.3509,
-              "fairProb": 0.3283,
-              "modelProb": 0.3026,
-              "edge": -0.0257,
-              "ev": -0.1377,
-              "isValue": false
-            },
-            {
-              "selection": "home",
-              "label": "Espanyol vence",
-              "odds": 2.43,
-              "oddsBook": "betclic_fr",
-              "betclicOdds": 2.43,
-              "bestOdds": 2.74,
-              "bestBook": "betfair_ex_eu",
-              "bookCount": 21,
-              "impliedProb": 0.4115,
-              "fairProb": 0.3705,
-              "modelProb": 0.3721,
-              "edge": 0.0016,
-              "ev": -0.0958,
-              "isValue": false
-            },
-            {
-              "selection": "draw",
-              "label": "Empate",
-              "odds": 3.13,
-              "oddsBook": "betclic_fr",
-              "betclicOdds": 3.13,
-              "bestOdds": 3.29,
-              "bestBook": "onexbet",
-              "bookCount": 21,
-              "impliedProb": 0.3195,
-              "fairProb": 0.3012,
-              "modelProb": 0.3253,
-              "edge": 0.0241,
-              "ev": 0.0183,
-              "isValue": false
-            }
-          ]
-        },
-        {
-          "key": "totals:2.25",
-          "market": "totals",
-          "line": 2.25,
-          "label": "Total de golos 2.25",
-          "hint": "Golos das duas equipas somados.",
-          "overround": 0.0283,
-          "selections": [
-            {
-              "selection": "over",
-              "label": "Mais de 2.25 golos",
-              "odds": 1.93,
-              "oddsBook": "pinnacle",
-              "betclicOdds": null,
-              "bestOdds": 1.93,
-              "bestBook": "pinnacle",
-              "bookCount": 1,
-              "impliedProb": 0.5181,
-              "fairProb": 0.504,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
-              "isValue": false
-            },
-            {
-              "selection": "under",
-              "label": "Menos de 2.25 golos",
-              "odds": 1.96,
-              "oddsBook": "pinnacle",
-              "betclicOdds": null,
-              "bestOdds": 1.96,
-              "bestBook": "pinnacle",
-              "bookCount": 1,
-              "impliedProb": 0.5102,
-              "fairProb": 0.496,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
-              "isValue": false
-            }
-          ]
-        },
-        {
-          "key": "totals:2.5",
-          "market": "totals",
-          "line": 2.5,
-          "label": "Total de golos 2.5",
-          "hint": "Golos das duas equipas somados.",
-          "overround": 0.0576,
-          "selections": [
-            {
-              "selection": "over",
-              "label": "Mais de 2.5 golos",
-              "odds": 2.24,
-              "oddsBook": "matchbook",
-              "betclicOdds": null,
-              "bestOdds": 2.24,
-              "bestBook": "matchbook",
-              "bookCount": 13,
-              "impliedProb": 0.4464,
-              "fairProb": 0.4474,
-              "modelProb": 0.3766,
-              "edge": -0.0708,
-              "ev": -0.1564,
-              "isValue": false
-            },
-            {
-              "selection": "under",
-              "label": "Menos de 2.5 golos",
-              "odds": 1.81,
-              "oddsBook": "onexbet",
-              "betclicOdds": null,
-              "bestOdds": 1.81,
-              "bestBook": "onexbet",
-              "bookCount": 13,
-              "impliedProb": 0.5525,
-              "fairProb": 0.5526,
-              "modelProb": 0.6234,
-              "edge": 0.0708,
-              "ev": 0.1284,
-              "isValue": true
-            }
-          ]
-        }
-      ],
-      "marketAnchored": false,
-      "valueCount": 1,
-      "analysis": {
-        "scorelines": [
-          {
-            "score": "1-1",
-            "home": 1,
-            "away": 1,
-            "p": 0.1509
-          },
-          {
-            "score": "0-0",
-            "home": 0,
-            "away": 0,
-            "p": 0.1285
-          },
-          {
-            "score": "1-0",
-            "home": 1,
-            "away": 0,
-            "p": 0.1124
-          },
-          {
-            "score": "0-1",
-            "home": 0,
-            "away": 1,
-            "p": 0.097
-          },
-          {
-            "score": "2-1",
-            "home": 2,
-            "away": 1,
-            "p": 0.078
-          }
-        ],
-        "goalsDistribution": [
-          {
-            "goals": 0,
-            "label": "0",
-            "p": 0.1285
-          },
-          {
-            "goals": 1,
-            "label": "1",
-            "p": 0.2094
-          },
-          {
-            "goals": 2,
-            "label": "2",
-            "p": 0.2856
-          },
-          {
-            "goals": 3,
-            "label": "3",
-            "p": 0.1965
-          },
-          {
-            "goals": 4,
-            "label": "4",
-            "p": 0.1079
-          },
-          {
-            "goals": 5,
-            "label": "5",
-            "p": 0.0474
-          },
-          {
-            "goals": 6,
-            "label": "6+",
-            "p": 0.0248
-          }
-        ],
-        "teams": {
-          "home": {
-            "name": "Espanyol",
-            "elo": 1475,
-            "form": {
-              "games": [
-                {
-                  "opponent": "Alavés",
-                  "atHome": false,
-                  "scored": 2,
-                  "conceded": 2,
-                  "result": "D",
-                  "date": "2026-12-04T20:00:00Z"
-                },
-                {
-                  "opponent": "Atlético Madrid",
-                  "atHome": true,
-                  "scored": 0,
-                  "conceded": 1,
-                  "result": "L",
-                  "date": "2026-10-17T12:00:00Z"
-                },
-                {
-                  "opponent": "Málaga",
-                  "atHome": false,
-                  "scored": 1,
-                  "conceded": 1,
-                  "result": "D",
-                  "date": "2026-10-09T19:00:00Z"
-                },
-                {
-                  "opponent": "Elche CF",
-                  "atHome": true,
-                  "scored": 1,
-                  "conceded": 3,
-                  "result": "L",
-                  "date": "2026-09-18T19:00:00Z"
-                },
-                {
-                  "opponent": "Rayo Vallecano",
-                  "atHome": false,
-                  "scored": 1,
-                  "conceded": 2,
-                  "result": "L",
-                  "date": "2026-09-15T17:00:00Z"
-                },
-                {
-                  "opponent": "CA Osasuna",
-                  "atHome": false,
-                  "scored": 2,
-                  "conceded": 0,
-                  "result": "W",
-                  "date": "2026-09-12T14:15:00Z"
-                }
-              ],
-              "played": 6,
-              "wins": 1,
-              "draws": 2,
-              "losses": 3,
-              "scoredAvg": 1.17,
-              "concededAvg": 1.5,
-              "streak": "WLLDLD"
-            },
-            "split": {
-              "home": {
-                "played": 5,
-                "scoredAvg": 1.2,
-                "concededAvg": 1.4
+                "scoredAvg": 4.67,
+                "concededAvg": 0.33
               },
               "away": {
                 "played": 5,
@@ -1902,77 +937,61 @@
             "absences": []
           },
           "away": {
-            "name": "Celta Vigo",
-            "elo": 1491,
+            "name": "Werder Bremen",
+            "elo": 1477,
             "form": {
               "games": [
                 {
-                  "opponent": "Barcelona",
-                  "atHome": false,
-                  "scored": 1,
-                  "conceded": 4,
+                  "opponent": "Bayer Leverkusen",
+                  "atHome": true,
+                  "scored": 0,
+                  "conceded": 3,
                   "result": "L",
-                  "date": "2026-12-05T20:00:00Z"
+                  "date": "2026-12-13T18:30:00Z"
                 },
                 {
-                  "opponent": "Levante",
-                  "atHome": true,
-                  "scored": 0,
-                  "conceded": 0,
-                  "result": "D",
-                  "date": "2026-11-08T17:30:00Z"
-                },
-                {
-                  "opponent": "Alavés",
-                  "atHome": true,
-                  "scored": 2,
-                  "conceded": 1,
-                  "result": "W",
-                  "date": "2026-10-18T14:15:00Z"
-                },
-                {
-                  "opponent": "Elche CF",
+                  "opponent": "VfB Stuttgart",
                   "atHome": false,
                   "scored": 0,
-                  "conceded": 0,
+                  "conceded": 1,
+                  "result": "L",
+                  "date": "2026-11-07T17:30:00Z"
+                },
+                {
+                  "opponent": "Borussia Dortmund",
+                  "atHome": false,
+                  "scored": 2,
+                  "conceded": 2,
                   "result": "D",
-                  "date": "2026-10-11T12:00:00Z"
+                  "date": "2026-10-09T18:30:00Z"
                 },
                 {
-                  "opponent": "Real Racing Club de Santander",
-                  "atHome": true,
-                  "scored": 5,
-                  "conceded": 0,
-                  "result": "W",
-                  "date": "2026-09-19T16:30:00Z"
-                },
-                {
-                  "opponent": "Málaga",
-                  "atHome": true,
+                  "opponent": "1. FC Köln",
+                  "atHome": false,
                   "scored": 1,
                   "conceded": 1,
                   "result": "D",
-                  "date": "2026-09-13T12:00:00Z"
+                  "date": "2026-09-12T16:30:00Z"
                 }
               ],
-              "played": 6,
-              "wins": 2,
-              "draws": 3,
-              "losses": 1,
-              "scoredAvg": 1.5,
-              "concededAvg": 1,
-              "streak": "DWDWDL"
+              "played": 4,
+              "wins": 0,
+              "draws": 2,
+              "losses": 2,
+              "scoredAvg": 0.75,
+              "concededAvg": 1.75,
+              "streak": "DDLL"
             },
             "split": {
               "home": {
-                "played": 6,
-                "scoredAvg": 1.5,
-                "concededAvg": 1
+                "played": 1,
+                "scoredAvg": 0,
+                "concededAvg": 3
               },
               "away": {
-                "played": 5,
-                "scoredAvg": 0.4,
-                "concededAvg": 1
+                "played": 3,
+                "scoredAvg": 1,
+                "concededAvg": 1.33
               }
             },
             "absences": []
@@ -1982,126 +1001,126 @@
         "news": {
           "home": [
             {
-              "title": "Vê Real Sociedad x Getafe em Direto Online | DAZN PT - DAZN",
-              "source": "DAZN",
-              "publishedAt": "Sun, 13 Dec 2026 17:30:00 GMT"
+              "title": "Assim foi vivido o triunfo contra o Osasuna - Real Madrid CF | Web Oficial",
+              "source": "Real Madrid CF | Web Oficial",
+              "publishedAt": "Mon, 14 Dec 2026 11:03:00 GMT"
             },
             {
-              "title": "RCD Espanyol B x Manresa ao vivo: horário, escalações e placar - 懂球帝",
+              "title": "Antiga estrela do Bayern Munique anuncia romance com cantor de uma banda rock famosa - Correio da Manhã",
+              "source": "Correio da Manhã",
+              "publishedAt": "Fri, 11 Dec 2026 08:13:00 GMT"
+            },
+            {
+              "title": "Euroliga de Basquete (26/27): Classificação, Placares ao Vivo e Tabela | All Football - 懂球帝",
               "source": "懂球帝",
-              "publishedAt": "Sun, 13 Dec 2026 05:23:39 GMT"
+              "publishedAt": "Tue, 15 Dec 2026 00:03:49 GMT"
             },
             {
-              "title": "Espanyol vs Celta de Vigo: antevisão, ausências e onzes prováveis (La Liga 14/12) - zerozero.pt",
-              "source": "zerozero.pt",
-              "publishedAt": "Sat, 12 Dec 2026 20:05:00 GMT"
+              "title": "Hoffenheim x Bayern (13 de dez, 2026) Ao vivo - ESPN Brasil",
+              "source": "ESPN Brasil",
+              "publishedAt": "Sun, 13 Dec 2026 16:19:32 GMT"
             },
             {
-              "title": "Seagull - Espanyol III, Onzes, Equipa Inicial - Forza Football",
-              "source": "Forza Football",
-              "publishedAt": "Thu, 10 Dec 2026 04:52:06 GMT"
+              "title": "“Às vezes acontece no futebol”: Vincent Kompany evita analisar os erros do Bayern de Munique após derrota - شبكة تواصل الإخبارية",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "Sun, 13 Dec 2026 20:30:55 GMT"
             },
             {
-              "title": "Tempo Real | Espanyol x Celta de Vigo - LANCE!",
-              "source": "LANCE!",
-              "publishedAt": "Sun, 13 Dec 2026 19:29:29 GMT"
-            },
-            {
-              "title": "Espanyol x Celta de Vigo ao vivo hoje: onde assistir ao jogo na TV e por streaming? - Goal.com",
-              "source": "Goal.com",
-              "publishedAt": "Sat, 12 Dec 2026 09:26:56 GMT"
-            },
-            {
-              "title": "Pina marca três, Barcelona vence Espanyol por 4 a 1 e lidera a Liga F - 懂球帝",
+              "title": "Der Klassiker · Jogos - 懂球帝",
               "source": "懂球帝",
-              "publishedAt": "Wed, 09 Dec 2026 22:40:00 GMT"
+              "publishedAt": "Mon, 14 Dec 2026 03:37:08 GMT"
             },
             {
-              "title": "Estatísticas de Ricard Pujol: gols, assistências e jogos por temporada | All Football - 懂球帝",
+              "title": "O único de fora do Bayern de Munique: Kane escolhe astro do Real Madrid para seu time de futebol de cinco - شبكة تواصل الإخبارية",
+              "source": "شبكة تواصل الإخبارية",
+              "publishedAt": "Fri, 11 Dec 2026 17:33:56 GMT"
+            },
+            {
+              "title": "Bayern espera Olise e Urbig de volta contra o Werder Bremen em cinco dias - 懂球帝",
               "source": "懂球帝",
-              "publishedAt": "Fri, 11 Dec 2026 14:27:22 GMT"
+              "publishedAt": "Sun, 13 Dec 2026 18:32:00 GMT"
             },
             {
-              "title": "Celta e Olympique de Marselha empatam em 1-1 na Liga Europa com gols de Hugo Álvarez e Igor Paixão - 懂球帝",
+              "title": "Eberl admite que erros estão custando caro ao Bayern de Munique - 懂球帝",
               "source": "懂球帝",
-              "publishedAt": "Thu, 10 Dec 2026 21:32:00 GMT"
+              "publishedAt": "Sun, 13 Dec 2026 19:17:00 GMT"
             },
             {
-              "title": "Estatísticas de Simão: gols, assistências e jogos por temporada | All Football - 懂球帝",
+              "title": "Moses Wright é eleito MVP da rodada 16 da Euroliga, o terceiro em quatro rodadas - 懂球帝",
               "source": "懂球帝",
-              "publishedAt": "Wed, 09 Dec 2026 16:59:29 GMT"
+              "publishedAt": "Sat, 12 Dec 2026 07:19:00 GMT"
             },
             {
-              "title": "Lazio vence derby com Roma e reforça liderança em Itália - Público",
-              "source": "Público",
-              "publishedAt": "Sun, 13 Dec 2026 16:09:39 GMT"
+              "title": "Hoffenheim x Bayern (13 de dez, 2026) Estatísticas dos times - ESPN Brasil",
+              "source": "ESPN Brasil",
+              "publishedAt": "Sun, 13 Dec 2026 16:51:55 GMT"
             },
             {
-              "title": "Ricardo Pepi, uma pepita cintilante no filão americano do PSV - Público",
-              "source": "Público",
-              "publishedAt": "Sun, 13 Dec 2026 22:15:48 GMT"
+              "title": "Tanju Çolak diz que Osimhen deixa o Galatasaray rumo ao Bayern de Munique por € 105 milhões - 懂球帝",
+              "source": "懂球帝",
+              "publishedAt": "Thu, 10 Dec 2026 10:23:00 GMT"
             }
           ],
           "away": [
             {
-              "title": "Zalazar sai do banco para dar goleada ao Sporting em Barcelos - Público",
-              "source": "Público",
-              "publishedAt": "Sat, 12 Dec 2026 22:27:07 GMT"
+              "title": "Bayer Leverkusen vence Werder Bremen e sobe a segundo na Liga alemã - RTP",
+              "source": "RTP",
+              "publishedAt": "Sun, 13 Dec 2026 21:08:21 GMT"
             },
             {
-              "title": "Las Palmas x Celta vigo b ao vivo - 懂球帝",
+              "title": "Werder Bremen x Bayer Leverkusen ao Vivo – Onde Assistir Online e Grátis em HD (Bundesliga) | All Football - 懂球帝",
               "source": "懂球帝",
-              "publishedAt": "Sat, 12 Dec 2026 21:16:57 GMT"
+              "publishedAt": "Sun, 13 Dec 2026 14:26:19 GMT"
             },
             {
-              "title": "Vê Marseille x Celta Vigo em Direto Online | DAZN PT - DAZN",
-              "source": "DAZN",
-              "publishedAt": "Wed, 09 Dec 2026 08:00:00 GMT"
+              "title": "Bayer Leverkusen bate o Werder Bremen por 3 a 0 - Jovem Pan",
+              "source": "Jovem Pan",
+              "publishedAt": "Sun, 13 Dec 2026 20:24:52 GMT"
             },
             {
-              "title": "Defesa uruguaio do Celta falha dois jogos por lesão - Flashscore.pt",
-              "source": "Flashscore.pt",
-              "publishedAt": "Sat, 12 Dec 2026 19:53:44 GMT"
+              "title": "Arthur reencontra o Bayer Leverkusen em duelo pela Bundesliga - ge",
+              "source": "ge",
+              "publishedAt": "Sun, 13 Dec 2026 14:19:19 GMT"
             },
             {
-              "title": "Olympique de Marseille x Celta Vigo: onde assistir, horário e escalações - 365Scores",
+              "title": "Leverkusen vence Werder Bremen e assume vice-liderança da Bundesliga - Revista PLACAR",
+              "source": "Revista PLACAR",
+              "publishedAt": "Sun, 13 Dec 2026 20:52:53 GMT"
+            },
+            {
+              "title": "Bayer 04 Leverkusen visita o Werder Bremen na 13ª rodada da Bundesliga - 懂球帝",
+              "source": "懂球帝",
+              "publishedAt": "Sun, 13 Dec 2026 19:48:50 GMT"
+            },
+            {
+              "title": "Bundesliga 26/27: Werder Bremen x Bayer Leverkusen - Assista ao Vivo - band.com.br",
+              "source": "band.com.br",
+              "publishedAt": "Sun, 13 Dec 2026 04:01:25 GMT"
+            },
+            {
+              "title": "Werder Bremen x Bayer Leverkusen: onde assistir ao vivo, horário e escalações - Jovem Pan",
+              "source": "Jovem Pan",
+              "publishedAt": "Sun, 13 Dec 2026 08:04:01 GMT"
+            },
+            {
+              "title": "Arthur reencontra Bayer Leverkusen em duelo especial pelo Werder Bremen - LANCE!",
+              "source": "LANCE!",
+              "publishedAt": "Sat, 12 Dec 2026 21:33:50 GMT"
+            },
+            {
+              "title": "FC Barcelona 2 - 1 Werder Bremen (10/03): Resumo da partida - 365Scores",
               "source": "365Scores",
-              "publishedAt": "Thu, 10 Dec 2026 16:13:00 GMT"
+              "publishedAt": "Fri, 11 Dec 2026 12:07:13 GMT"
             },
             {
-              "title": "Marseille 1-1 Celta Vigo: De Lange defende pênalti e Paixão garante empate - Sofascore",
-              "source": "Sofascore",
-              "publishedAt": "Thu, 10 Dec 2026 19:59:00 GMT"
+              "title": "Futebol pelo mundo: Em alta no Werder, lateral Arthur quer ser 'figurinha repetida' na seleção - UOL",
+              "source": "UOL",
+              "publishedAt": "Sun, 13 Dec 2026 08:30:00 GMT"
             },
             {
-              "title": "Genesio escala o Marselha contra o Celta na Europa League - Tu Futbolero",
-              "source": "Tu Futbolero",
-              "publishedAt": "Thu, 10 Dec 2026 17:26:10 GMT"
-            },
-            {
-              "title": "Marselha x Celta Vigo: OM consegue manter seus inícios velozes? - Sofascore",
-              "source": "Sofascore",
-              "publishedAt": "Thu, 10 Dec 2026 09:32:05 GMT"
-            },
-            {
-              "title": "Benfica tem margem de manobra, Torreense não tem nada a perder | Futebol - Público",
-              "source": "Público",
-              "publishedAt": "Thu, 10 Dec 2026 07:46:00 GMT"
-            },
-            {
-              "title": "Olympique de Marseille x Celta Vigo placar ao vivo, H2H e escalações - Sofascore",
-              "source": "Sofascore",
-              "publishedAt": "Thu, 10 Dec 2026 08:45:00 GMT"
-            },
-            {
-              "title": "Benfica avança com impugnação da centralização dos direitos televisivos | Futebol - Público",
-              "source": "Público",
-              "publishedAt": "Wed, 09 Dec 2026 21:21:13 GMT"
-            },
-            {
-              "title": "Vê Deportivo x Athletic em Direto Online | DAZN PT - DAZN",
-              "source": "DAZN",
-              "publishedAt": "Sun, 13 Dec 2026 15:15:00 GMT"
+              "title": "Arthur reencontra Bayer Leverkusen em duelo especial pelo Werder Bremen - O Tempo",
+              "source": "O Tempo",
+              "publishedAt": "Sat, 12 Dec 2026 21:45:41 GMT"
             }
           ]
         },
@@ -2110,34 +1129,34 @@
           "away": []
         },
         "ai": null,
-        "dataQuality": 0.85,
-        "sampleMatches": 10
+        "dataQuality": 0.7,
+        "sampleMatches": 4
       }
     },
     {
-      "id": "7f1ccd681d614d7a917e569c494ef297",
-      "league": "Liga Portugal",
-      "home": "Benfica",
-      "away": "Braga",
-      "kickoff": "2026-12-14T20:15:00Z",
+      "id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+      "league": "Serie A",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "kickoff": "2026-12-18T19:45:00Z",
       "demo": false,
       "verdict": {
-        "outcome": "home",
-        "label": "Benfica vence",
-        "probability": 0.53,
+        "outcome": "away",
+        "label": "Inter Milan vence",
+        "probability": 0.4342,
         "runnerUp": {
-          "label": "Empate",
-          "probability": 0.2513
+          "label": "Lecce vence",
+          "probability": 0.3091
         },
         "strength": "ligeiro",
         "likelyScore": "1-1",
-        "likelyScoreProb": 0.1175,
+        "likelyScoreProb": 0.1154,
         "confidence": 0.7,
-        "summary": "Benfica vence e o resultado mais provavel, com 53%. Espera-se um jogo equilibrado em golos (3.0 no total)."
+        "summary": "Inter Milan vence e o resultado mais provavel, com 43%. Espera-se um jogo com golos (3.2 no total)."
       },
       "lambdas": {
-        "home": 1.89,
-        "away": 1.16
+        "home": 1.47,
+        "away": 1.77
       },
       "markets": [
         {
@@ -2146,54 +1165,54 @@
           "line": null,
           "label": "Resultado final",
           "hint": "Quem ganha o jogo no tempo regulamentar.",
-          "overround": 0.0853,
+          "overround": 0.0513,
           "selections": [
             {
-              "selection": "home",
-              "label": "Benfica vence",
-              "odds": 1.4,
+              "selection": "away",
+              "label": "Inter Milan vence",
+              "odds": 1.25,
               "oddsBook": "betclic_fr",
-              "betclicOdds": 1.4,
-              "bestOdds": 1.46,
-              "bestBook": "betfair_ex_eu",
-              "bookCount": 20,
-              "impliedProb": 0.7143,
-              "fairProb": 0.6737,
-              "modelProb": 0.53,
-              "edge": -0.1437,
-              "ev": -0.258,
+              "betclicOdds": 1.25,
+              "bestOdds": 1.34,
+              "bestBook": "onexbet",
+              "bookCount": 24,
+              "impliedProb": 0.8,
+              "fairProb": 0.7469,
+              "modelProb": 0.4342,
+              "edge": -0.3128,
+              "ev": -0.4573,
               "isValue": false
             },
             {
-              "selection": "away",
-              "label": "Braga vence",
-              "odds": 5.9,
+              "selection": "home",
+              "label": "Lecce vence",
+              "odds": 8,
               "oddsBook": "betclic_fr",
-              "betclicOdds": 5.9,
-              "bestOdds": 7.4,
+              "betclicOdds": 8,
+              "bestOdds": 9.6,
               "bestBook": "betfair_ex_eu",
-              "bookCount": 20,
-              "impliedProb": 0.1695,
-              "fairProb": 0.139,
-              "modelProb": 0.2186,
-              "edge": 0.0796,
-              "ev": 0.29,
+              "bookCount": 24,
+              "impliedProb": 0.125,
+              "fairProb": 0.0999,
+              "modelProb": 0.3091,
+              "edge": 0.2091,
+              "ev": 1.4725,
               "isValue": true
             },
             {
               "selection": "draw",
               "label": "Empate",
-              "odds": 4.55,
+              "odds": 5.75,
               "oddsBook": "betclic_fr",
-              "betclicOdds": 4.55,
-              "bestOdds": 5.3,
-              "bestBook": "betfair_ex_eu",
-              "bookCount": 20,
-              "impliedProb": 0.2198,
-              "fairProb": 0.1873,
-              "modelProb": 0.2513,
-              "edge": 0.0641,
-              "ev": 0.1436,
+              "betclicOdds": 5.75,
+              "bestOdds": 6.35,
+              "bestBook": "betonlineag",
+              "bookCount": 24,
+              "impliedProb": 0.1739,
+              "fairProb": 0.1532,
+              "modelProb": 0.2568,
+              "edge": 0.1036,
+              "ev": 0.4765,
               "isValue": true
             }
           ]
@@ -2204,81 +1223,39 @@
           "line": 2.5,
           "label": "Total de golos 2.5",
           "hint": "Golos das duas equipas somados.",
-          "overround": 0.0872,
+          "overround": 0.053,
           "selections": [
             {
               "selection": "over",
               "label": "Mais de 2.5 golos",
-              "odds": 1.49,
-              "oddsBook": "nordicbet",
+              "odds": 1.4,
+              "oddsBook": "betsson",
               "betclicOdds": null,
-              "bestOdds": 1.49,
-              "bestBook": "nordicbet",
-              "bookCount": 6,
-              "impliedProb": 0.6711,
-              "fairProb": 0.6321,
-              "modelProb": 0.587,
-              "edge": -0.0451,
-              "ev": -0.1253,
+              "bestOdds": 1.4,
+              "bestBook": "betsson",
+              "bookCount": 2,
+              "impliedProb": 0.7143,
+              "fairProb": 0.6904,
+              "modelProb": 0.6275,
+              "edge": -0.0629,
+              "ev": -0.1216,
               "isValue": false
             },
             {
               "selection": "under",
               "label": "Menos de 2.5 golos",
-              "odds": 2.52,
-              "oddsBook": "nordicbet",
+              "odds": 3,
+              "oddsBook": "betsson",
               "betclicOdds": null,
-              "bestOdds": 2.52,
-              "bestBook": "nordicbet",
-              "bookCount": 6,
-              "impliedProb": 0.3968,
-              "fairProb": 0.3679,
-              "modelProb": 0.413,
-              "edge": 0.0451,
-              "ev": 0.0407,
+              "bestOdds": 3,
+              "bestBook": "betsson",
+              "bookCount": 2,
+              "impliedProb": 0.3333,
+              "fairProb": 0.3096,
+              "modelProb": 0.3725,
+              "edge": 0.0629,
+              "ev": 0.1176,
               "isValue": true
-            }
-          ]
-        },
-        {
-          "key": "totals:3",
-          "market": "totals",
-          "line": 3,
-          "label": "Total de golos 3",
-          "hint": "Golos das duas equipas somados.",
-          "overround": 0.0625,
-          "selections": [
-            {
-              "selection": "over",
-              "label": "Mais de 3 golos",
-              "odds": 1.78,
-              "oddsBook": "betonlineag",
-              "betclicOdds": null,
-              "bestOdds": 1.78,
-              "bestBook": "betonlineag",
-              "bookCount": 2,
-              "impliedProb": 0.5618,
-              "fairProb": 0.5337,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
-              "isValue": false
-            },
-            {
-              "selection": "under",
-              "label": "Menos de 3 golos",
-              "odds": 2.03,
-              "oddsBook": "coolbet",
-              "betclicOdds": null,
-              "bestOdds": 2.03,
-              "bestBook": "coolbet",
-              "bookCount": 2,
-              "impliedProb": 0.4926,
-              "fairProb": 0.4663,
-              "modelProb": null,
-              "edge": null,
-              "ev": null,
-              "isValue": false
             }
           ]
         },
@@ -2288,19 +1265,19 @@
           "line": 3.25,
           "label": "Total de golos 3.25",
           "hint": "Golos das duas equipas somados.",
-          "overround": 0.0319,
+          "overround": 0.0371,
           "selections": [
             {
               "selection": "over",
               "label": "Mais de 3.25 golos",
-              "odds": 2.06,
+              "odds": 1.82,
               "oddsBook": "pinnacle",
               "betclicOdds": null,
-              "bestOdds": 2.06,
+              "bestOdds": 1.82,
               "bestBook": "pinnacle",
-              "bookCount": 1,
-              "impliedProb": 0.4854,
-              "fairProb": 0.4695,
+              "bookCount": 2,
+              "impliedProb": 0.5495,
+              "fairProb": 0.5355,
               "modelProb": null,
               "edge": null,
               "ev": null,
@@ -2309,14 +1286,14 @@
             {
               "selection": "under",
               "label": "Menos de 3.25 golos",
-              "odds": 1.83,
+              "odds": 2.08,
               "oddsBook": "pinnacle",
               "betclicOdds": null,
-              "bestOdds": 1.83,
+              "bestOdds": 2.08,
               "bestBook": "pinnacle",
-              "bookCount": 1,
-              "impliedProb": 0.5464,
-              "fairProb": 0.5305,
+              "bookCount": 2,
+              "impliedProb": 0.4808,
+              "fairProb": 0.4645,
               "modelProb": null,
               "edge": null,
               "ev": null,
@@ -2330,38 +1307,38 @@
           "line": 3.5,
           "label": "Total de golos 3.5",
           "hint": "Golos das duas equipas somados.",
-          "overround": 0.0578,
+          "overround": 0.0606,
           "selections": [
             {
               "selection": "over",
               "label": "Mais de 3.5 golos",
-              "odds": 2.3,
-              "oddsBook": "gtbets",
+              "odds": 2.06,
+              "oddsBook": "onexbet",
               "betclicOdds": null,
-              "bestOdds": 2.3,
-              "bestBook": "gtbets",
-              "bookCount": 3,
-              "impliedProb": 0.4348,
-              "fairProb": 0.4078,
-              "modelProb": 0.3631,
-              "edge": -0.0447,
-              "ev": -0.165,
+              "bestOdds": 2.06,
+              "bestBook": "onexbet",
+              "bookCount": 13,
+              "impliedProb": 0.4854,
+              "fairProb": 0.4747,
+              "modelProb": 0.4054,
+              "edge": -0.0694,
+              "ev": -0.1649,
               "isValue": false
             },
             {
               "selection": "under",
               "label": "Menos de 3.5 golos",
-              "odds": 1.67,
-              "oddsBook": "tipico_de",
+              "odds": 1.89,
+              "oddsBook": "onexbet",
               "betclicOdds": null,
-              "bestOdds": 1.67,
-              "bestBook": "tipico_de",
-              "bookCount": 3,
-              "impliedProb": 0.5988,
-              "fairProb": 0.5922,
-              "modelProb": 0.6369,
-              "edge": 0.0447,
-              "ev": 0.0637,
+              "bestOdds": 1.89,
+              "bestBook": "onexbet",
+              "bookCount": 13,
+              "impliedProb": 0.5291,
+              "fairProb": 0.5253,
+              "modelProb": 0.5946,
+              "edge": 0.0694,
+              "ev": 0.1238,
               "isValue": true
             }
           ]
@@ -2375,219 +1352,219 @@
             "score": "1-1",
             "home": 1,
             "away": 1,
-            "p": 0.1175
+            "p": 0.1154
+          },
+          {
+            "score": "1-2",
+            "home": 1,
+            "away": 2,
+            "p": 0.0901
           },
           {
             "score": "2-1",
             "home": 2,
             "away": 1,
-            "p": 0.0981
+            "p": 0.0751
           },
           {
-            "score": "2-0",
+            "score": "2-2",
             "home": 2,
-            "away": 0,
-            "p": 0.0846
+            "away": 2,
+            "p": 0.0662
           },
           {
-            "score": "1-0",
-            "home": 1,
-            "away": 0,
-            "p": 0.0762
-          },
-          {
-            "score": "3-1",
-            "home": 3,
-            "away": 1,
-            "p": 0.0617
+            "score": "0-2",
+            "home": 0,
+            "away": 2,
+            "p": 0.0613
           }
         ],
         "goalsDistribution": [
           {
             "goals": 0,
             "label": "0",
-            "p": 0.0611
+            "p": 0.0526
           },
           {
             "goals": 1,
             "label": "1",
-            "p": 0.1178
+            "p": 0.1007
           },
           {
             "goals": 2,
             "label": "2",
-            "p": 0.2341
+            "p": 0.2192
           },
           {
             "goals": 3,
             "label": "3",
-            "p": 0.224
+            "p": 0.2221
           },
           {
             "goals": 4,
             "label": "4",
-            "p": 0.1705
+            "p": 0.1796
           },
           {
             "goals": 5,
             "label": "5",
-            "p": 0.1039
+            "p": 0.1162
           },
           {
             "goals": 6,
             "label": "6+",
-            "p": 0.0886
+            "p": 0.1095
           }
         ],
         "teams": {
           "home": {
-            "name": "Benfica",
-            "elo": 1601,
+            "name": "Lecce",
+            "elo": 1492,
             "form": {
               "games": [
                 {
-                  "opponent": "Nacional",
-                  "atHome": false,
-                  "scored": 4,
-                  "conceded": 0,
-                  "result": "W",
-                  "date": "2026-12-05T15:30:00Z"
-                },
-                {
-                  "opponent": "CF Estrela",
-                  "atHome": false,
-                  "scored": 3,
-                  "conceded": 2,
-                  "result": "W",
-                  "date": "2026-11-08T20:30:00Z"
-                },
-                {
-                  "opponent": "Vitória SC",
+                  "opponent": "Sassuolo",
                   "atHome": true,
-                  "scored": 2,
-                  "conceded": 0,
-                  "result": "W",
-                  "date": "2026-10-11T17:00:00Z"
+                  "scored": 0,
+                  "conceded": 1,
+                  "result": "L",
+                  "date": "2026-12-12T17:00:00Z"
                 },
                 {
-                  "opponent": "FC Porto",
+                  "opponent": "Napoli",
                   "atHome": false,
                   "scored": 1,
-                  "conceded": 3,
-                  "result": "L",
-                  "date": "2026-09-20T19:30:00Z"
-                },
-                {
-                  "opponent": "Gil Vicente",
-                  "atHome": true,
-                  "scored": 3,
-                  "conceded": 1,
-                  "result": "W",
-                  "date": "2026-09-13T17:00:00Z"
-                },
-                {
-                  "opponent": "Moreirense FC",
-                  "atHome": false,
-                  "scored": 4,
                   "conceded": 0,
                   "result": "W",
-                  "date": "2026-09-09T19:45:00Z"
+                  "date": "2026-12-05T19:45:00Z"
+                },
+                {
+                  "opponent": "Torino",
+                  "atHome": false,
+                  "scored": 1,
+                  "conceded": 1,
+                  "result": "D",
+                  "date": "2026-11-07T14:00:00Z"
+                },
+                {
+                  "opponent": "Genoa",
+                  "atHome": true,
+                  "scored": 1,
+                  "conceded": 2,
+                  "result": "L",
+                  "date": "2026-11-01T17:00:00Z"
+                },
+                {
+                  "opponent": "Udinese",
+                  "atHome": false,
+                  "scored": 3,
+                  "conceded": 0,
+                  "result": "W",
+                  "date": "2026-10-18T10:30:00Z"
+                },
+                {
+                  "opponent": "Bologna",
+                  "atHome": true,
+                  "scored": 1,
+                  "conceded": 2,
+                  "result": "L",
+                  "date": "2026-10-11T13:00:00Z"
                 }
               ],
               "played": 6,
-              "wins": 5,
-              "draws": 0,
-              "losses": 1,
-              "scoredAvg": 2.83,
+              "wins": 2,
+              "draws": 1,
+              "losses": 3,
+              "scoredAvg": 1.17,
               "concededAvg": 1,
-              "streak": "WWLWWW"
+              "streak": "LWLDWL"
             },
             "split": {
               "home": {
                 "played": 3,
-                "scoredAvg": 2.33,
-                "concededAvg": 0.67
+                "scoredAvg": 0.67,
+                "concededAvg": 1.67
               },
               "away": {
                 "played": 6,
-                "scoredAvg": 3.67,
+                "scoredAvg": 1.17,
                 "concededAvg": 0.83
               }
             },
             "absences": []
           },
           "away": {
-            "name": "Braga",
-            "elo": 1524,
+            "name": "Inter Milan",
+            "elo": 1578,
             "form": {
               "games": [
                 {
-                  "opponent": "Arouca",
+                  "opponent": "Torino",
                   "atHome": true,
                   "scored": 3,
-                  "conceded": 2,
-                  "result": "W",
-                  "date": "2026-12-05T20:30:00Z"
-                },
-                {
-                  "opponent": "Rio Ave FC",
-                  "atHome": false,
-                  "scored": 1,
-                  "conceded": 0,
-                  "result": "W",
-                  "date": "2026-11-08T20:30:00Z"
-                },
-                {
-                  "opponent": "Famalicão",
-                  "atHome": true,
-                  "scored": 3,
-                  "conceded": 0,
-                  "result": "W",
-                  "date": "2026-11-01T20:30:00Z"
-                },
-                {
-                  "opponent": "Gil Vicente",
-                  "atHome": true,
-                  "scored": 1,
-                  "conceded": 2,
-                  "result": "L",
-                  "date": "2026-10-19T19:15:00Z"
-                },
-                {
-                  "opponent": "Sporting Lisbon",
-                  "atHome": true,
-                  "scored": 1,
                   "conceded": 3,
-                  "result": "L",
-                  "date": "2026-10-09T19:15:00Z"
+                  "result": "D",
+                  "date": "2026-12-13T14:00:00Z"
                 },
                 {
-                  "opponent": "Santa Clara",
+                  "opponent": "Frosinone",
                   "atHome": false,
-                  "scored": 0,
-                  "conceded": 0,
+                  "scored": 4,
+                  "conceded": 4,
                   "result": "D",
-                  "date": "2026-09-20T17:00:00Z"
+                  "date": "2026-12-05T17:00:00Z"
+                },
+                {
+                  "opponent": "Como",
+                  "atHome": true,
+                  "scored": 2,
+                  "conceded": 0,
+                  "result": "W",
+                  "date": "2026-11-08T17:00:00Z"
+                },
+                {
+                  "opponent": "Bologna",
+                  "atHome": false,
+                  "scored": 3,
+                  "conceded": 1,
+                  "result": "W",
+                  "date": "2026-10-17T16:00:00Z"
+                },
+                {
+                  "opponent": "Parma",
+                  "atHome": true,
+                  "scored": 3,
+                  "conceded": 0,
+                  "result": "W",
+                  "date": "2026-10-10T16:00:00Z"
+                },
+                {
+                  "opponent": "AS Roma",
+                  "atHome": false,
+                  "scored": 2,
+                  "conceded": 2,
+                  "result": "D",
+                  "date": "2026-09-19T16:00:00Z"
                 }
               ],
               "played": 6,
               "wins": 3,
-              "draws": 1,
-              "losses": 2,
-              "scoredAvg": 1.5,
-              "concededAvg": 1.17,
-              "streak": "DLLWWW"
+              "draws": 3,
+              "losses": 0,
+              "scoredAvg": 2.83,
+              "concededAvg": 1.67,
+              "streak": "DWWWDD"
             },
             "split": {
               "home": {
                 "played": 6,
-                "scoredAvg": 1.67,
-                "concededAvg": 1.17
+                "scoredAvg": 3.33,
+                "concededAvg": 1.5
               },
               "away": {
                 "played": 4,
-                "scoredAvg": 1,
-                "concededAvg": 0.75
+                "scoredAvg": 2.5,
+                "concededAvg": 1.75
               }
             },
             "absences": []
@@ -2597,126 +1574,111 @@
         "news": {
           "home": [
             {
-              "title": "Domingo, 13 de dezembro: jogos e resultados - Site Oficial do Sport Lisboa e Benfica",
-              "source": "Site Oficial do Sport Lisboa e Benfica",
-              "publishedAt": "Sun, 13 Dec 2026 21:35:00 GMT"
+              "title": "Lecce x Sassuolo ao vivo: horário, escalações e placar em tempo real (Campeonato Italiano) | All Football - 懂球帝",
+              "source": "懂球帝",
+              "publishedAt": "Sat, 12 Dec 2026 17:41:19 GMT"
             },
             {
-              "title": "Crescer sem perder o rumo - Site Oficial do Sport Lisboa e Benfica",
-              "source": "Site Oficial do Sport Lisboa e Benfica",
-              "publishedAt": "Sun, 13 Dec 2026 14:26:24 GMT"
+              "title": "Como dá a volta em cinco minutos e Sassuolo quebra jejum de 10 jogos - Flashscore.pt",
+              "source": "Flashscore.pt",
+              "publishedAt": "Sat, 12 Dec 2026 10:45:00 GMT"
             },
             {
-              "title": "Benfica: Prestianni não esquece Otamendi - A Bola",
-              "source": "A Bola",
-              "publishedAt": "Sun, 13 Dec 2026 20:43:00 GMT"
+              "title": "Lecce x Sassuolo (12 de dez, 2026) Ao vivo - ESPN Brasil",
+              "source": "ESPN Brasil",
+              "publishedAt": "Sat, 12 Dec 2026 17:12:40 GMT"
             },
             {
-              "title": "Marco SIlva critica condições da Liga: \"Futebol a sério não pode ser jogado em certos relvados\" - Sport TV",
-              "source": "Sport TV",
-              "publishedAt": "Sun, 13 Dec 2026 14:09:43 GMT"
+              "title": "Lecce vs Sassuolo: antevisão, ausências e onzes prováveis (Serie A 12/12) - zerozero.pt",
+              "source": "zerozero.pt",
+              "publishedAt": "Thu, 10 Dec 2026 17:00:00 GMT"
             },
             {
-              "title": "SC Braga - Site Oficial do Sport Lisboa e Benfica",
-              "source": "Site Oficial do Sport Lisboa e Benfica",
-              "publishedAt": "Sun, 13 Dec 2026 22:53:19 GMT"
+              "title": "Sassuolo vence o Lecce fora de casa pelo Campeonato Italiano - Revista PLACAR",
+              "source": "Revista PLACAR",
+              "publishedAt": "Sat, 12 Dec 2026 19:01:46 GMT"
             },
             {
-              "title": "Suplente do Benfica entre as 100 melhores jogadoras do mundo em 2026 - A Bola",
-              "source": "A Bola",
-              "publishedAt": "Sun, 13 Dec 2026 17:46:00 GMT"
+              "title": "Lecce x Sassuolo - tmc.com.br",
+              "source": "tmc.com.br",
+              "publishedAt": "Sat, 12 Dec 2026 15:16:38 GMT"
             },
             {
-              "title": "Sábado, 12 de dezembro: jogos e resultados - Site Oficial do Sport Lisboa e Benfica",
-              "source": "Site Oficial do Sport Lisboa e Benfica",
-              "publishedAt": "Sat, 12 Dec 2026 21:42:00 GMT"
+              "title": "Lecce Visão geral - Goal.com",
+              "source": "Goal.com",
+              "publishedAt": "Sat, 12 Dec 2026 17:00:00 GMT"
             },
             {
-              "title": "Benfica-SC Braga: antevisão de Marco Silva - Site Oficial do Sport Lisboa e Benfica",
-              "source": "Site Oficial do Sport Lisboa e Benfica",
-              "publishedAt": "Sun, 13 Dec 2026 14:15:40 GMT"
+              "title": "Lecce x Sassuolo ao Vivo – Onde Assistir Online e Grátis em HD (Campeonato Italiano) | All Football - 懂球帝",
+              "source": "懂球帝",
+              "publishedAt": "Sat, 12 Dec 2026 17:07:26 GMT"
             },
             {
-              "title": "\"Precisamos dos nossos adeptos. Que o Estádio da Luz seja o 12.º jogador!\" - Site Oficial do Sport Lisboa e Benfica",
-              "source": "Site Oficial do Sport Lisboa e Benfica",
-              "publishedAt": "Sun, 13 Dec 2026 15:38:00 GMT"
+              "title": "Português do Lecce volta aos treinos: \"Treinou com o grupo\" - Flashscore.pt",
+              "source": "Flashscore.pt",
+              "publishedAt": "Fri, 11 Dec 2026 10:54:00 GMT"
             },
             {
-              "title": "Tudo resolvido na segunda parte - Site Oficial do Sport Lisboa e Benfica",
-              "source": "Site Oficial do Sport Lisboa e Benfica",
-              "publishedAt": "Fri, 11 Dec 2026 19:27:00 GMT"
+              "title": "Serie A 26/27: Lecce x Sassuolo - Assista ao Vivo - band.com.br",
+              "source": "band.com.br",
+              "publishedAt": "Sat, 12 Dec 2026 04:00:41 GMT"
             },
             {
-              "title": "Benfica-SC Braga: programa de imprensa - Site Oficial do Sport Lisboa e Benfica",
-              "source": "Site Oficial do Sport Lisboa e Benfica",
-              "publishedAt": "Sat, 12 Dec 2026 12:00:00 GMT"
+              "title": "Lecce 0-1 Sassuolo: Thorstvedt marca e Murić segura o Lecce - Sofascore",
+              "source": "Sofascore",
+              "publishedAt": "Sat, 12 Dec 2026 19:05:34 GMT"
             },
             {
-              "title": "Benfica-CD Mafra: antevisão de Luís Araújo e Tomás Almeida - Site Oficial do Sport Lisboa e Benfica",
-              "source": "Site Oficial do Sport Lisboa e Benfica",
-              "publishedAt": "Fri, 11 Dec 2026 12:55:17 GMT"
+              "title": "Di Francesco confirma Siebert titular e pede Lecce mais eficiente em casa antes do Sassuolo - 懂球帝",
+              "source": "懂球帝",
+              "publishedAt": "Fri, 11 Dec 2026 18:26:36 GMT"
             }
           ],
           "away": [
             {
-              "title": "Sete golos para marcar posição - Site Oficial do Sport Lisboa e Benfica",
-              "source": "Site Oficial do Sport Lisboa e Benfica",
-              "publishedAt": "Sun, 13 Dec 2026 21:37:00 GMT"
+              "title": "Rastelli: empate dramático com o Inter Milan Sub-23 não deixará sequelas - 懂球帝",
+              "source": "懂球帝",
+              "publishedAt": "Sat, 12 Dec 2026 13:03:00 GMT"
             },
             {
-              "title": "SC Braga inaugura a sua primeira academia na África do Sul - SC Braga",
-              "source": "SC Braga",
-              "publishedAt": "Sun, 13 Dec 2026 16:01:39 GMT"
-            },
-            {
-              "title": "Egnatia empata na Liga albanesa antes de visitar o Sporting de Braga - RTP",
-              "source": "RTP",
-              "publishedAt": "Sun, 13 Dec 2026 19:48:52 GMT"
-            },
-            {
-              "title": "Vê HC Braga x FC Porto em Direto Online | DAZN PT - DAZN",
-              "source": "DAZN",
-              "publishedAt": "Sun, 13 Dec 2026 19:48:41 GMT"
-            },
-            {
-              "title": "I Liga: Franclim Carvalho quer Sporting de Braga com \"muita personalidade\" na Luz - LUSA",
-              "source": "LUSA",
-              "publishedAt": "Sun, 13 Dec 2026 15:27:00 GMT"
-            },
-            {
-              "title": "Atenção, SC Braga: Egnatia empata antes de duelo europeu - A Bola",
+              "title": "Inter afasta Bisseck de jogo após acidente com Lamborghini de madrugada - A Bola",
               "source": "A Bola",
-              "publishedAt": "Sun, 13 Dec 2026 19:58:00 GMT"
+              "publishedAt": "Sat, 12 Dec 2026 14:54:00 GMT"
             },
             {
-              "title": "SC Braga - Site Oficial do Sport Lisboa e Benfica",
-              "source": "Site Oficial do Sport Lisboa e Benfica",
-              "publishedAt": "Sun, 13 Dec 2026 22:53:19 GMT"
+              "title": "Inter de Milão Sub-19 x Verona U19 ao Vivo – Onde Assistir Online e Grátis em HD (Primavera 1 (Itália)) | All Football - 懂球帝",
+              "source": "懂球帝",
+              "publishedAt": "Sun, 13 Dec 2026 03:16:08 GMT"
             },
             {
-              "title": "Franclim Carvalho quer Sporting de Braga com \"muita personalidade\" na Luz - Observador",
-              "source": "Observador",
-              "publishedAt": "Sun, 13 Dec 2026 15:01:00 GMT"
+              "title": "Juventus recebe Monza na segunda-feira e de olho na briga por vaga na Champions - 懂球帝",
+              "source": "懂球帝",
+              "publishedAt": "Sun, 13 Dec 2026 19:51:25 GMT"
             },
             {
-              "title": "Benfica vs SC Braga: onde e a que horas ver o jogo da Liga Portuguesa? - 4gnews",
-              "source": "4gnews",
-              "publishedAt": "Sun, 13 Dec 2026 22:35:01 GMT"
+              "title": "Borussia Dortmund x Inter de Milão tem o maior público da semana na Europa, com 81.365 - 懂球帝",
+              "source": "懂球帝",
+              "publishedAt": "Sat, 12 Dec 2026 10:21:00 GMT"
             },
             {
-              "title": "Benfica goleia Sp. Braga por 7-0 com hat trick de Carlos Monteiro - Record",
-              "source": "Record",
-              "publishedAt": "Sun, 13 Dec 2026 22:18:28 GMT"
+              "title": "Maresca descarta retorno de Rodri ao Manchester City após derrota para o Barcelona - 懂球帝",
+              "source": "懂球帝",
+              "publishedAt": "Sat, 12 Dec 2026 22:43:25 GMT"
             },
             {
-              "title": "SC Braga abre academia na África do Sul - O MINHO",
-              "source": "O MINHO",
-              "publishedAt": "Sun, 13 Dec 2026 20:14:00 GMT"
+              "title": "Lupo diz que elenco do Napoli é curto para tantos compromissos e aponta falta de volante - 懂球帝",
+              "source": "懂球帝",
+              "publishedAt": "Fri, 11 Dec 2026 10:05:00 GMT"
             },
             {
-              "title": "EM DIRETO: a antevisão de Marco Silva ao Benfica-SC Braga - A Bola",
-              "source": "A Bola",
-              "publishedAt": "Sun, 13 Dec 2026 13:26:00 GMT"
+              "title": "Inter de Milão multa Yann Bisseck em 100 mil euros após acidente de Lamborghini às 4 da manhã - Lente Desportiva",
+              "source": "Lente Desportiva",
+              "publishedAt": "Mon, 14 Dec 2026 10:45:00 GMT"
+            },
+            {
+              "title": "Classificação do Italiano: Lazio vence dérbi e abre cinco pontos - SpaceMoney",
+              "source": "SpaceMoney",
+              "publishedAt": "Sun, 13 Dec 2026 21:41:00 GMT"
             }
           ]
         },

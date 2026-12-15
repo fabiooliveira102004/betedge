@@ -1,2218 +1,32 @@
 {
-  "generatedAt": "2026-12-14T02:14:14.146Z",
+  "generatedAt": "2026-12-15T08:05:34.495Z",
   "demo": false,
-  "count": 10,
+  "count": 7,
   "picks": [
     {
-      "id": "3687b7421ae896a7d4f204ac3a424207:h2h:home",
-      "fixtureId": "3687b7421ae896a7d4f204ac3a424207",
-      "league": "Premier League",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "kickoff": "2026-12-14T20:00:00Z",
-      "market": "h2h",
-      "selection": "home",
-      "line": null,
-      "description": "Hull City vence",
-      "odds": 4.15,
-      "bookmaker": "betclic_fr",
-      "modelProb": 0.478,
-      "fairProb": 0.2097,
-      "impliedProb": 0.241,
-      "edge": 0.2683,
-      "ev": 0.9835,
-      "stake": 0.02161,
-      "confidence": 0.44,
-      "overround": 0.0497,
-      "lambdas": {
-        "home": 1.336,
-        "away": 0.797
-      },
-      "factors": {
-        "home": [],
-        "away": []
-      },
-      "aiSummary": null,
-      "winCondition": {
-        "wins": "Hull City vence o jogo no tempo regulamentar.",
-        "loses": "Tottenham Hotspur vence ou o jogo acaba empatado."
-      },
-      "narrative": [
-        "Em casa, o Hull City marca 1,25 e sofre 0,75 golos por jogo (4 jogos); fora, o Tottenham Hotspur marca 0,25 e sofre 1,25 (4 jogos).",
-        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,34 golos do Hull City e 0,80 do Tottenham Hotspur — 2,13 no total.",
-        "Daqui sai 48% de probabilidade para esta aposta. A Betclic paga 4.15, que implica 24%; retirada a margem da casa, o preco justo do mercado e 21%. A diferenca de 26.8 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
-      ],
-      "caveats": [
-        "Mesmo estando o modelo certo, esta aposta perde 52 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
-        "Amostra curta: 7 jogos para a equipa com menos dados. Estimativas com poucos jogos sao instaveis.",
-        "Confianca baixa — faltam dados ou o mercado tem margem alta. Considera reduzir a stake.",
-        "A odd de 4.15 significa que este resultado e pouco frequente: espera longas series sem acertar."
-      ],
-      "scorelines": [
-        {
-          "score": "1-1",
-          "home": 1,
-          "away": 1,
-          "p": 0.1426
-        },
-        {
-          "score": "1-0",
-          "home": 1,
-          "away": 0,
-          "p": 0.1419
-        },
-        {
-          "score": "0-0",
-          "home": 0,
-          "away": 0,
-          "p": 0.1348
-        },
-        {
-          "score": "2-0",
-          "home": 2,
-          "away": 0,
-          "p": 0.1057
-        },
-        {
-          "score": "2-1",
-          "home": 2,
-          "away": 1,
-          "p": 0.0843
-        }
-      ],
-      "goalsDistribution": [
-        {
-          "goals": 0,
-          "label": "0",
-          "p": 0.1348
-        },
-        {
-          "goals": 1,
-          "label": "1",
-          "p": 0.2199
-        },
-        {
-          "goals": 2,
-          "label": "2",
-          "p": 0.2859
-        },
-        {
-          "goals": 3,
-          "label": "3",
-          "p": 0.1917
-        },
-        {
-          "goals": 4,
-          "label": "4",
-          "p": 0.1022
-        },
-        {
-          "goals": 5,
-          "label": "5",
-          "p": 0.0436
-        },
-        {
-          "goals": 6,
-          "label": "6+",
-          "p": 0.0219
-        }
-      ],
-      "h2h": null,
-      "teams": {
-        "home": {
-          "name": "Hull City",
-          "elo": 1515,
-          "form": {
-            "games": [
-              {
-                "opponent": "Bournemouth",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-12-05T15:00:00Z"
-              },
-              {
-                "opponent": "Nottingham Forest",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-12-02T19:30:00Z"
-              },
-              {
-                "opponent": "Fulham",
-                "atHome": false,
-                "scored": 0,
-                "conceded": 1,
-                "result": "L",
-                "date": "2026-10-17T14:00:00Z"
-              },
-              {
-                "opponent": "Everton",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 2,
-                "result": "D",
-                "date": "2026-10-11T13:00:00Z"
-              },
-              {
-                "opponent": "Chelsea",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 2,
-                "result": "D",
-                "date": "2026-09-12T14:00:00Z"
-              },
-              {
-                "opponent": "Aston Villa",
-                "atHome": true,
-                "scored": 0,
-                "conceded": 0,
-                "result": "D",
-                "date": "2026-09-05T16:30:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 1,
-            "draws": 4,
-            "losses": 1,
-            "scoredAvg": 1.17,
-            "concededAvg": 1,
-            "streak": "DDDLDW"
-          },
-          "split": {
-            "home": {
-              "played": 4,
-              "scoredAvg": 1.25,
-              "concededAvg": 0.75
-            },
-            "away": {
-              "played": 3,
-              "scoredAvg": 1.33,
-              "concededAvg": 1
-            }
-          },
-          "absences": []
-        },
-        "away": {
-          "name": "Tottenham Hotspur",
-          "elo": 1467,
-          "form": {
-            "games": [
-              {
-                "opponent": "Arsenal",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-12-06T16:30:00Z"
-              },
-              {
-                "opponent": "Fulham",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-12-03T20:00:00Z"
-              },
-              {
-                "opponent": "Leeds United",
-                "atHome": false,
-                "scored": 0,
-                "conceded": 1,
-                "result": "L",
-                "date": "2026-11-07T12:30:00Z"
-              },
-              {
-                "opponent": "Coventry City",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 1,
-                "result": "W",
-                "date": "2026-10-19T19:00:00Z"
-              },
-              {
-                "opponent": "Manchester United",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-10-10T16:30:00Z"
-              },
-              {
-                "opponent": "Aston Villa",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-09-19T11:30:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 1,
-            "draws": 3,
-            "losses": 2,
-            "scoredAvg": 1.33,
-            "concededAvg": 1.33,
-            "streak": "LDWLDD"
-          },
-          "split": {
-            "home": {
-              "played": 6,
-              "scoredAvg": 1.17,
-              "concededAvg": 1.33
-            },
-            "away": {
-              "played": 4,
-              "scoredAvg": 0.25,
-              "concededAvg": 1.25
-            }
-          },
-          "absences": []
-        }
-      },
-      "demo": false,
-      "generatedAt": "2026-12-14T02:14:15.184Z",
-      "settled": false,
-      "result": null,
-      "pnlUnits": null
-    },
-    {
-      "id": "3687b7421ae896a7d4f204ac3a424207:totals:under:2.5",
-      "fixtureId": "3687b7421ae896a7d4f204ac3a424207",
-      "league": "Premier League",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "kickoff": "2026-12-14T20:00:00Z",
-      "market": "totals",
-      "selection": "under",
-      "line": 2.5,
-      "description": "Menos de 2.5 golos",
-      "odds": 1.97,
-      "bookmaker": "betclic_fr",
-      "modelProb": 0.6406,
-      "fairProb": 0.5027,
-      "impliedProb": 0.5076,
-      "edge": 0.1379,
-      "ev": 0.2621,
-      "stake": 0.02493,
-      "confidence": 0.662,
-      "overround": 0.0471,
-      "lambdas": {
-        "home": 1.336,
-        "away": 0.797
-      },
-      "factors": {
-        "home": [],
-        "away": []
-      },
-      "aiSummary": null,
-      "winCondition": {
-        "wins": "O jogo tem 2 ou menos golos no total.",
-        "loses": "O jogo tem 3 ou mais golos."
-      },
-      "narrative": [
-        "Em casa, o Hull City marca 1,25 e sofre 0,75 golos por jogo (4 jogos); fora, o Tottenham Hotspur marca 0,25 e sofre 1,25 (4 jogos).",
-        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,34 golos do Hull City e 0,80 do Tottenham Hotspur — 2,13 no total.",
-        "Daqui sai 64% de probabilidade para esta aposta. A Betclic paga 1.97, que implica 51%; retirada a margem da casa, o preco justo do mercado e 50%. A diferenca de 13.8 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
-      ],
-      "caveats": [
-        "Mesmo estando o modelo certo, esta aposta perde 36 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
-        "Amostra curta: 7 jogos para a equipa com menos dados. Estimativas com poucos jogos sao instaveis."
-      ],
-      "scorelines": [
-        {
-          "score": "1-1",
-          "home": 1,
-          "away": 1,
-          "p": 0.1426
-        },
-        {
-          "score": "1-0",
-          "home": 1,
-          "away": 0,
-          "p": 0.1419
-        },
-        {
-          "score": "0-0",
-          "home": 0,
-          "away": 0,
-          "p": 0.1348
-        },
-        {
-          "score": "2-0",
-          "home": 2,
-          "away": 0,
-          "p": 0.1057
-        },
-        {
-          "score": "2-1",
-          "home": 2,
-          "away": 1,
-          "p": 0.0843
-        }
-      ],
-      "goalsDistribution": [
-        {
-          "goals": 0,
-          "label": "0",
-          "p": 0.1348
-        },
-        {
-          "goals": 1,
-          "label": "1",
-          "p": 0.2199
-        },
-        {
-          "goals": 2,
-          "label": "2",
-          "p": 0.2859
-        },
-        {
-          "goals": 3,
-          "label": "3",
-          "p": 0.1917
-        },
-        {
-          "goals": 4,
-          "label": "4",
-          "p": 0.1022
-        },
-        {
-          "goals": 5,
-          "label": "5",
-          "p": 0.0436
-        },
-        {
-          "goals": 6,
-          "label": "6+",
-          "p": 0.0219
-        }
-      ],
-      "h2h": null,
-      "teams": {
-        "home": {
-          "name": "Hull City",
-          "elo": 1515,
-          "form": {
-            "games": [
-              {
-                "opponent": "Bournemouth",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-12-05T15:00:00Z"
-              },
-              {
-                "opponent": "Nottingham Forest",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-12-02T19:30:00Z"
-              },
-              {
-                "opponent": "Fulham",
-                "atHome": false,
-                "scored": 0,
-                "conceded": 1,
-                "result": "L",
-                "date": "2026-10-17T14:00:00Z"
-              },
-              {
-                "opponent": "Everton",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 2,
-                "result": "D",
-                "date": "2026-10-11T13:00:00Z"
-              },
-              {
-                "opponent": "Chelsea",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 2,
-                "result": "D",
-                "date": "2026-09-12T14:00:00Z"
-              },
-              {
-                "opponent": "Aston Villa",
-                "atHome": true,
-                "scored": 0,
-                "conceded": 0,
-                "result": "D",
-                "date": "2026-09-05T16:30:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 1,
-            "draws": 4,
-            "losses": 1,
-            "scoredAvg": 1.17,
-            "concededAvg": 1,
-            "streak": "DDDLDW"
-          },
-          "split": {
-            "home": {
-              "played": 4,
-              "scoredAvg": 1.25,
-              "concededAvg": 0.75
-            },
-            "away": {
-              "played": 3,
-              "scoredAvg": 1.33,
-              "concededAvg": 1
-            }
-          },
-          "absences": []
-        },
-        "away": {
-          "name": "Tottenham Hotspur",
-          "elo": 1467,
-          "form": {
-            "games": [
-              {
-                "opponent": "Arsenal",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-12-06T16:30:00Z"
-              },
-              {
-                "opponent": "Fulham",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-12-03T20:00:00Z"
-              },
-              {
-                "opponent": "Leeds United",
-                "atHome": false,
-                "scored": 0,
-                "conceded": 1,
-                "result": "L",
-                "date": "2026-11-07T12:30:00Z"
-              },
-              {
-                "opponent": "Coventry City",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 1,
-                "result": "W",
-                "date": "2026-10-19T19:00:00Z"
-              },
-              {
-                "opponent": "Manchester United",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-10-10T16:30:00Z"
-              },
-              {
-                "opponent": "Aston Villa",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-09-19T11:30:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 1,
-            "draws": 3,
-            "losses": 2,
-            "scoredAvg": 1.33,
-            "concededAvg": 1.33,
-            "streak": "LDWLDD"
-          },
-          "split": {
-            "home": {
-              "played": 6,
-              "scoredAvg": 1.17,
-              "concededAvg": 1.33
-            },
-            "away": {
-              "played": 4,
-              "scoredAvg": 0.25,
-              "concededAvg": 1.25
-            }
-          },
-          "absences": []
-        }
-      },
-      "demo": false,
-      "generatedAt": "2026-12-14T02:14:15.184Z",
-      "settled": false,
-      "result": null,
-      "pnlUnits": null
-    },
-    {
-      "id": "7f1ccd681d614d7a917e569c494ef297:h2h:away",
-      "fixtureId": "7f1ccd681d614d7a917e569c494ef297",
-      "league": "Liga Portugal",
-      "home": "Benfica",
-      "away": "Braga",
-      "kickoff": "2026-12-14T20:15:00Z",
-      "market": "h2h",
-      "selection": "away",
-      "line": null,
-      "description": "Braga vence",
-      "odds": 5.9,
-      "bookmaker": "betclic_fr",
-      "modelProb": 0.2186,
-      "fairProb": 0.139,
-      "impliedProb": 0.1695,
-      "edge": 0.0796,
-      "ev": 0.29,
-      "stake": 0.01251,
-      "confidence": 0.691,
-      "overround": 0.0853,
-      "lambdas": {
-        "home": 1.887,
-        "away": 1.159
-      },
-      "factors": {
-        "home": [],
-        "away": []
-      },
-      "aiSummary": null,
-      "winCondition": {
-        "wins": "Braga vence o jogo no tempo regulamentar.",
-        "loses": "Benfica vence ou o jogo acaba empatado."
-      },
-      "narrative": [
-        "Em casa, o Benfica marca 2,33 e sofre 0,67 golos por jogo (3 jogos); fora, o Braga marca 1,00 e sofre 0,75 (4 jogos).",
-        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,89 golos do Benfica e 1,16 do Braga — 3,05 no total.",
-        "Daqui sai 22% de probabilidade para esta aposta. A Betclic paga 5.90, que implica 17%; retirada a margem da casa, o preco justo do mercado e 14%. A diferenca de 8 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
-      ],
-      "caveats": [
-        "Mesmo estando o modelo certo, esta aposta perde 78 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
-        "A odd de 5.90 significa que este resultado e pouco frequente: espera longas series sem acertar."
-      ],
-      "scorelines": [
-        {
-          "score": "1-1",
-          "home": 1,
-          "away": 1,
-          "p": 0.1175
-        },
-        {
-          "score": "2-1",
-          "home": 2,
-          "away": 1,
-          "p": 0.0981
-        },
-        {
-          "score": "2-0",
-          "home": 2,
-          "away": 0,
-          "p": 0.0846
-        },
-        {
-          "score": "1-0",
-          "home": 1,
-          "away": 0,
-          "p": 0.0762
-        },
-        {
-          "score": "3-1",
-          "home": 3,
-          "away": 1,
-          "p": 0.0617
-        }
-      ],
-      "goalsDistribution": [
-        {
-          "goals": 0,
-          "label": "0",
-          "p": 0.0611
-        },
-        {
-          "goals": 1,
-          "label": "1",
-          "p": 0.1178
-        },
-        {
-          "goals": 2,
-          "label": "2",
-          "p": 0.2341
-        },
-        {
-          "goals": 3,
-          "label": "3",
-          "p": 0.224
-        },
-        {
-          "goals": 4,
-          "label": "4",
-          "p": 0.1705
-        },
-        {
-          "goals": 5,
-          "label": "5",
-          "p": 0.1039
-        },
-        {
-          "goals": 6,
-          "label": "6+",
-          "p": 0.0886
-        }
-      ],
-      "h2h": null,
-      "teams": {
-        "home": {
-          "name": "Benfica",
-          "elo": 1601,
-          "form": {
-            "games": [
-              {
-                "opponent": "Nacional",
-                "atHome": false,
-                "scored": 4,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-12-05T15:30:00Z"
-              },
-              {
-                "opponent": "CF Estrela",
-                "atHome": false,
-                "scored": 3,
-                "conceded": 2,
-                "result": "W",
-                "date": "2026-11-08T20:30:00Z"
-              },
-              {
-                "opponent": "Vitória SC",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-10-11T17:00:00Z"
-              },
-              {
-                "opponent": "FC Porto",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-09-20T19:30:00Z"
-              },
-              {
-                "opponent": "Gil Vicente",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 1,
-                "result": "W",
-                "date": "2026-09-13T17:00:00Z"
-              },
-              {
-                "opponent": "Moreirense FC",
-                "atHome": false,
-                "scored": 4,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-09-09T19:45:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 5,
-            "draws": 0,
-            "losses": 1,
-            "scoredAvg": 2.83,
-            "concededAvg": 1,
-            "streak": "WWLWWW"
-          },
-          "split": {
-            "home": {
-              "played": 3,
-              "scoredAvg": 2.33,
-              "concededAvg": 0.67
-            },
-            "away": {
-              "played": 6,
-              "scoredAvg": 3.67,
-              "concededAvg": 0.83
-            }
-          },
-          "absences": []
-        },
-        "away": {
-          "name": "Braga",
-          "elo": 1524,
-          "form": {
-            "games": [
-              {
-                "opponent": "Arouca",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 2,
-                "result": "W",
-                "date": "2026-12-05T20:30:00Z"
-              },
-              {
-                "opponent": "Rio Ave FC",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-11-08T20:30:00Z"
-              },
-              {
-                "opponent": "Famalicão",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-11-01T20:30:00Z"
-              },
-              {
-                "opponent": "Gil Vicente",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 2,
-                "result": "L",
-                "date": "2026-10-19T19:15:00Z"
-              },
-              {
-                "opponent": "Sporting Lisbon",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-10-09T19:15:00Z"
-              },
-              {
-                "opponent": "Santa Clara",
-                "atHome": false,
-                "scored": 0,
-                "conceded": 0,
-                "result": "D",
-                "date": "2026-09-20T17:00:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 3,
-            "draws": 1,
-            "losses": 2,
-            "scoredAvg": 1.5,
-            "concededAvg": 1.17,
-            "streak": "DLLWWW"
-          },
-          "split": {
-            "home": {
-              "played": 6,
-              "scoredAvg": 1.67,
-              "concededAvg": 1.17
-            },
-            "away": {
-              "played": 4,
-              "scoredAvg": 1,
-              "concededAvg": 0.75
-            }
-          },
-          "absences": []
-        }
-      },
-      "demo": false,
-      "generatedAt": "2026-12-14T02:14:15.184Z",
-      "settled": false,
-      "result": null,
-      "pnlUnits": null
-    },
-    {
-      "id": "1d1a2c119065ac2e071edcbb245bed65:totals:under:2.5",
-      "fixtureId": "1d1a2c119065ac2e071edcbb245bed65",
-      "league": "La Liga",
-      "home": "Espanyol",
-      "away": "Celta Vigo",
-      "kickoff": "2026-12-14T20:00:00Z",
-      "market": "totals",
-      "selection": "under",
-      "line": 2.5,
-      "description": "Menos de 2.5 golos",
-      "odds": 1.81,
-      "bookmaker": "betclic_fr",
-      "modelProb": 0.6234,
-      "fairProb": 0.5526,
-      "impliedProb": 0.5525,
-      "edge": 0.0708,
-      "ev": 0.1284,
-      "stake": 0.02644,
-      "confidence": 0.762,
-      "overround": 0.0576,
-      "lambdas": {
-        "home": 1.168,
-        "away": 1.03
-      },
-      "factors": {
-        "home": [],
-        "away": []
-      },
-      "aiSummary": null,
-      "winCondition": {
-        "wins": "O jogo tem 2 ou menos golos no total.",
-        "loses": "O jogo tem 3 ou mais golos."
-      },
-      "narrative": [
-        "Em casa, o Espanyol marca 1,20 e sofre 1,40 golos por jogo (5 jogos); fora, o Celta Vigo marca 0,40 e sofre 1,00 (5 jogos).",
-        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,17 golos do Espanyol e 1,03 do Celta Vigo — 2,20 no total.",
-        "Daqui sai 62% de probabilidade para esta aposta. A Betclic paga 1.81, que implica 55%; retirada a margem da casa, o preco justo do mercado e 55%. A diferenca de 7.1 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
-      ],
-      "caveats": [
-        "Mesmo estando o modelo certo, esta aposta perde 38 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas."
-      ],
-      "scorelines": [
-        {
-          "score": "1-1",
-          "home": 1,
-          "away": 1,
-          "p": 0.1509
-        },
-        {
-          "score": "0-0",
-          "home": 0,
-          "away": 0,
-          "p": 0.1285
-        },
-        {
-          "score": "1-0",
-          "home": 1,
-          "away": 0,
-          "p": 0.1124
-        },
-        {
-          "score": "0-1",
-          "home": 0,
-          "away": 1,
-          "p": 0.097
-        },
-        {
-          "score": "2-1",
-          "home": 2,
-          "away": 1,
-          "p": 0.078
-        }
-      ],
-      "goalsDistribution": [
-        {
-          "goals": 0,
-          "label": "0",
-          "p": 0.1285
-        },
-        {
-          "goals": 1,
-          "label": "1",
-          "p": 0.2094
-        },
-        {
-          "goals": 2,
-          "label": "2",
-          "p": 0.2856
-        },
-        {
-          "goals": 3,
-          "label": "3",
-          "p": 0.1965
-        },
-        {
-          "goals": 4,
-          "label": "4",
-          "p": 0.1079
-        },
-        {
-          "goals": 5,
-          "label": "5",
-          "p": 0.0474
-        },
-        {
-          "goals": 6,
-          "label": "6+",
-          "p": 0.0248
-        }
-      ],
-      "h2h": null,
-      "teams": {
-        "home": {
-          "name": "Espanyol",
-          "elo": 1475,
-          "form": {
-            "games": [
-              {
-                "opponent": "Alavés",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 2,
-                "result": "D",
-                "date": "2026-12-04T20:00:00Z"
-              },
-              {
-                "opponent": "Atlético Madrid",
-                "atHome": true,
-                "scored": 0,
-                "conceded": 1,
-                "result": "L",
-                "date": "2026-10-17T12:00:00Z"
-              },
-              {
-                "opponent": "Málaga",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-10-09T19:00:00Z"
-              },
-              {
-                "opponent": "Elche CF",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-09-18T19:00:00Z"
-              },
-              {
-                "opponent": "Rayo Vallecano",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 2,
-                "result": "L",
-                "date": "2026-09-15T17:00:00Z"
-              },
-              {
-                "opponent": "CA Osasuna",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-09-12T14:15:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 1,
-            "draws": 2,
-            "losses": 3,
-            "scoredAvg": 1.17,
-            "concededAvg": 1.5,
-            "streak": "WLLDLD"
-          },
-          "split": {
-            "home": {
-              "played": 5,
-              "scoredAvg": 1.2,
-              "concededAvg": 1.4
-            },
-            "away": {
-              "played": 5,
-              "scoredAvg": 1.4,
-              "concededAvg": 1.4
-            }
-          },
-          "absences": []
-        },
-        "away": {
-          "name": "Celta Vigo",
-          "elo": 1491,
-          "form": {
-            "games": [
-              {
-                "opponent": "Barcelona",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 4,
-                "result": "L",
-                "date": "2026-12-05T20:00:00Z"
-              },
-              {
-                "opponent": "Levante",
-                "atHome": true,
-                "scored": 0,
-                "conceded": 0,
-                "result": "D",
-                "date": "2026-11-08T17:30:00Z"
-              },
-              {
-                "opponent": "Alavés",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 1,
-                "result": "W",
-                "date": "2026-10-18T14:15:00Z"
-              },
-              {
-                "opponent": "Elche CF",
-                "atHome": false,
-                "scored": 0,
-                "conceded": 0,
-                "result": "D",
-                "date": "2026-10-11T12:00:00Z"
-              },
-              {
-                "opponent": "Real Racing Club de Santander",
-                "atHome": true,
-                "scored": 5,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-09-19T16:30:00Z"
-              },
-              {
-                "opponent": "Málaga",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-09-13T12:00:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 2,
-            "draws": 3,
-            "losses": 1,
-            "scoredAvg": 1.5,
-            "concededAvg": 1,
-            "streak": "DWDWDL"
-          },
-          "split": {
-            "home": {
-              "played": 6,
-              "scoredAvg": 1.5,
-              "concededAvg": 1
-            },
-            "away": {
-              "played": 5,
-              "scoredAvg": 0.4,
-              "concededAvg": 1
-            }
-          },
-          "absences": []
-        }
-      },
-      "demo": false,
-      "generatedAt": "2026-12-14T02:14:15.184Z",
-      "settled": false,
-      "result": null,
-      "pnlUnits": null
-    },
-    {
-      "id": "7f1ccd681d614d7a917e569c494ef297:h2h:draw",
-      "fixtureId": "7f1ccd681d614d7a917e569c494ef297",
-      "league": "Liga Portugal",
-      "home": "Benfica",
-      "away": "Braga",
-      "kickoff": "2026-12-14T20:15:00Z",
-      "market": "h2h",
-      "selection": "draw",
-      "line": null,
-      "description": "Empate",
-      "odds": 4.55,
-      "bookmaker": "betclic_fr",
-      "modelProb": 0.2513,
-      "fairProb": 0.1873,
-      "impliedProb": 0.2198,
-      "edge": 0.0641,
-      "ev": 0.1436,
-      "stake": 0.00855,
-      "confidence": 0.691,
-      "overround": 0.0853,
-      "lambdas": {
-        "home": 1.887,
-        "away": 1.159
-      },
-      "factors": {
-        "home": [],
-        "away": []
-      },
-      "aiSummary": null,
-      "winCondition": {
-        "wins": "O jogo acaba empatado no tempo regulamentar.",
-        "loses": "Qualquer uma das equipas vence."
-      },
-      "narrative": [
-        "Em casa, o Benfica marca 2,33 e sofre 0,67 golos por jogo (3 jogos); fora, o Braga marca 1,00 e sofre 0,75 (4 jogos).",
-        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,89 golos do Benfica e 1,16 do Braga — 3,05 no total.",
-        "Daqui sai 25% de probabilidade para esta aposta. A Betclic paga 4.55, que implica 22%; retirada a margem da casa, o preco justo do mercado e 19%. A diferenca de 6.4 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
-      ],
-      "caveats": [
-        "Mesmo estando o modelo certo, esta aposta perde 75 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
-        "A odd de 4.55 significa que este resultado e pouco frequente: espera longas series sem acertar."
-      ],
-      "scorelines": [
-        {
-          "score": "1-1",
-          "home": 1,
-          "away": 1,
-          "p": 0.1175
-        },
-        {
-          "score": "2-1",
-          "home": 2,
-          "away": 1,
-          "p": 0.0981
-        },
-        {
-          "score": "2-0",
-          "home": 2,
-          "away": 0,
-          "p": 0.0846
-        },
-        {
-          "score": "1-0",
-          "home": 1,
-          "away": 0,
-          "p": 0.0762
-        },
-        {
-          "score": "3-1",
-          "home": 3,
-          "away": 1,
-          "p": 0.0617
-        }
-      ],
-      "goalsDistribution": [
-        {
-          "goals": 0,
-          "label": "0",
-          "p": 0.0611
-        },
-        {
-          "goals": 1,
-          "label": "1",
-          "p": 0.1178
-        },
-        {
-          "goals": 2,
-          "label": "2",
-          "p": 0.2341
-        },
-        {
-          "goals": 3,
-          "label": "3",
-          "p": 0.224
-        },
-        {
-          "goals": 4,
-          "label": "4",
-          "p": 0.1705
-        },
-        {
-          "goals": 5,
-          "label": "5",
-          "p": 0.1039
-        },
-        {
-          "goals": 6,
-          "label": "6+",
-          "p": 0.0886
-        }
-      ],
-      "h2h": null,
-      "teams": {
-        "home": {
-          "name": "Benfica",
-          "elo": 1601,
-          "form": {
-            "games": [
-              {
-                "opponent": "Nacional",
-                "atHome": false,
-                "scored": 4,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-12-05T15:30:00Z"
-              },
-              {
-                "opponent": "CF Estrela",
-                "atHome": false,
-                "scored": 3,
-                "conceded": 2,
-                "result": "W",
-                "date": "2026-11-08T20:30:00Z"
-              },
-              {
-                "opponent": "Vitória SC",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-10-11T17:00:00Z"
-              },
-              {
-                "opponent": "FC Porto",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-09-20T19:30:00Z"
-              },
-              {
-                "opponent": "Gil Vicente",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 1,
-                "result": "W",
-                "date": "2026-09-13T17:00:00Z"
-              },
-              {
-                "opponent": "Moreirense FC",
-                "atHome": false,
-                "scored": 4,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-09-09T19:45:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 5,
-            "draws": 0,
-            "losses": 1,
-            "scoredAvg": 2.83,
-            "concededAvg": 1,
-            "streak": "WWLWWW"
-          },
-          "split": {
-            "home": {
-              "played": 3,
-              "scoredAvg": 2.33,
-              "concededAvg": 0.67
-            },
-            "away": {
-              "played": 6,
-              "scoredAvg": 3.67,
-              "concededAvg": 0.83
-            }
-          },
-          "absences": []
-        },
-        "away": {
-          "name": "Braga",
-          "elo": 1524,
-          "form": {
-            "games": [
-              {
-                "opponent": "Arouca",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 2,
-                "result": "W",
-                "date": "2026-12-05T20:30:00Z"
-              },
-              {
-                "opponent": "Rio Ave FC",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-11-08T20:30:00Z"
-              },
-              {
-                "opponent": "Famalicão",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-11-01T20:30:00Z"
-              },
-              {
-                "opponent": "Gil Vicente",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 2,
-                "result": "L",
-                "date": "2026-10-19T19:15:00Z"
-              },
-              {
-                "opponent": "Sporting Lisbon",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-10-09T19:15:00Z"
-              },
-              {
-                "opponent": "Santa Clara",
-                "atHome": false,
-                "scored": 0,
-                "conceded": 0,
-                "result": "D",
-                "date": "2026-09-20T17:00:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 3,
-            "draws": 1,
-            "losses": 2,
-            "scoredAvg": 1.5,
-            "concededAvg": 1.17,
-            "streak": "DLLWWW"
-          },
-          "split": {
-            "home": {
-              "played": 6,
-              "scoredAvg": 1.67,
-              "concededAvg": 1.17
-            },
-            "away": {
-              "played": 4,
-              "scoredAvg": 1,
-              "concededAvg": 0.75
-            }
-          },
-          "absences": []
-        }
-      },
-      "demo": false,
-      "generatedAt": "2026-12-14T02:14:15.184Z",
-      "settled": false,
-      "result": null,
-      "pnlUnits": null
-    },
-    {
-      "id": "69e8360e54f526b39c6a48eb5082592d:totals:over:2.5",
-      "fixtureId": "69e8360e54f526b39c6a48eb5082592d",
-      "league": "Serie A",
-      "home": "Juventus",
-      "away": "Monza",
-      "kickoff": "2026-12-14T19:45:00Z",
-      "market": "totals",
-      "selection": "over",
-      "line": 2.5,
-      "description": "Mais de 2.5 golos",
-      "odds": 1.76,
-      "bookmaker": "betclic_fr",
-      "modelProb": 0.6295,
-      "fairProb": 0.5661,
-      "impliedProb": 0.5682,
-      "edge": 0.0633,
-      "ev": 0.1079,
-      "stake": 0.0253,
-      "confidence": 0.687,
-      "overround": 0.0582,
-      "lambdas": {
-        "home": 2.036,
-        "away": 1.209
-      },
-      "factors": {
-        "home": [],
-        "away": []
-      },
-      "aiSummary": null,
-      "winCondition": {
-        "wins": "O jogo tem 3 ou mais golos no total, marque quem marcar.",
-        "loses": "O jogo tem 2 ou menos golos."
-      },
-      "narrative": [
-        "Em casa, o Juventus marca 1,83 e sofre 0,67 golos por jogo (6 jogos); fora, o Monza marca 1,33 e sofre 3,33 (3 jogos).",
-        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 2,04 golos do Juventus e 1,21 do Monza — 3,25 no total.",
-        "Daqui sai 63% de probabilidade para esta aposta. A Betclic paga 1.76, que implica 57%; retirada a margem da casa, o preco justo do mercado e 57%. A diferenca de 6.3 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
-      ],
-      "caveats": [
-        "Mesmo estando o modelo certo, esta aposta perde 37 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
-        "Amostra curta: 7 jogos para a equipa com menos dados. Estimativas com poucos jogos sao instaveis."
-      ],
-      "scorelines": [
-        {
-          "score": "1-1",
-          "home": 1,
-          "away": 1,
-          "p": 0.1084
-        },
-        {
-          "score": "2-1",
-          "home": 2,
-          "away": 1,
-          "p": 0.0976
-        },
-        {
-          "score": "2-0",
-          "home": 2,
-          "away": 0,
-          "p": 0.0808
-        },
-        {
-          "score": "1-0",
-          "home": 1,
-          "away": 0,
-          "p": 0.0669
-        },
-        {
-          "score": "3-1",
-          "home": 3,
-          "away": 1,
-          "p": 0.0663
-        }
-      ],
-      "goalsDistribution": [
-        {
-          "goals": 0,
-          "label": "0",
-          "p": 0.0514
-        },
-        {
-          "goals": 1,
-          "label": "1",
-          "p": 0.1015
-        },
-        {
-          "goals": 2,
-          "label": "2",
-          "p": 0.2176
-        },
-        {
-          "goals": 3,
-          "label": "3",
-          "p": 0.2219
-        },
-        {
-          "goals": 4,
-          "label": "4",
-          "p": 0.1801
-        },
-        {
-          "goals": 5,
-          "label": "5",
-          "p": 0.1169
-        },
-        {
-          "goals": 6,
-          "label": "6+",
-          "p": 0.1106
-        }
-      ],
-      "h2h": null,
-      "teams": {
-        "home": {
-          "name": "Juventus",
-          "elo": 1532,
-          "form": {
-            "games": [
-              {
-                "opponent": "Udinese",
-                "atHome": true,
-                "scored": 4,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-12-06T17:00:00Z"
-              },
-              {
-                "opponent": "Fiorentina",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 2,
-                "result": "D",
-                "date": "2026-11-08T19:45:00Z"
-              },
-              {
-                "opponent": "Napoli",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-11-01T19:45:00Z"
-              },
-              {
-                "opponent": "Lazio",
-                "atHome": true,
-                "scored": 0,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-10-18T18:45:00Z"
-              },
-              {
-                "opponent": "Cagliari",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-10-11T18:45:00Z"
-              },
-              {
-                "opponent": "Atalanta BC",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-09-20T16:00:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 3,
-            "draws": 2,
-            "losses": 1,
-            "scoredAvg": 1.83,
-            "concededAvg": 1,
-            "streak": "WDLWDW"
-          },
-          "split": {
-            "home": {
-              "played": 6,
-              "scoredAvg": 1.83,
-              "concededAvg": 0.67
-            },
-            "away": {
-              "played": 4,
-              "scoredAvg": 1.5,
-              "concededAvg": 1.5
-            }
-          },
-          "absences": []
-        },
-        "away": {
-          "name": "Monza",
-          "elo": 1470,
-          "form": {
-            "games": [
-              {
-                "opponent": "Como",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-12-05T14:00:00Z"
-              },
-              {
-                "opponent": "Atalanta BC",
-                "atHome": true,
-                "scored": 0,
-                "conceded": 1,
-                "result": "L",
-                "date": "2026-11-08T14:00:00Z"
-              },
-              {
-                "opponent": "Torino",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-10-23T18:45:00Z"
-              },
-              {
-                "opponent": "Lazio",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-10-11T13:00:00Z"
-              },
-              {
-                "opponent": "Sassuolo",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 1,
-                "result": "W",
-                "date": "2026-09-18T18:45:00Z"
-              },
-              {
-                "opponent": "Udinese",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-08-29T16:30:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 2,
-            "draws": 0,
-            "losses": 4,
-            "scoredAvg": 1.5,
-            "concededAvg": 1.83,
-            "streak": "LWLLLW"
-          },
-          "split": {
-            "home": {
-              "played": 4,
-              "scoredAvg": 1.5,
-              "concededAvg": 1.25
-            },
-            "away": {
-              "played": 3,
-              "scoredAvg": 1.33,
-              "concededAvg": 3.33
-            }
-          },
-          "absences": []
-        }
-      },
-      "demo": false,
-      "generatedAt": "2026-12-14T02:14:15.183Z",
-      "settled": false,
-      "result": null,
-      "pnlUnits": null
-    },
-    {
-      "id": "3687b7421ae896a7d4f204ac3a424207:h2h:draw",
-      "fixtureId": "3687b7421ae896a7d4f204ac3a424207",
-      "league": "Premier League",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "kickoff": "2026-12-14T20:00:00Z",
-      "market": "h2h",
-      "selection": "draw",
-      "line": null,
-      "description": "Empate",
-      "odds": 3.53,
-      "bookmaker": "betclic_fr",
-      "modelProb": 0.3152,
-      "fairProb": 0.2598,
-      "impliedProb": 0.2833,
-      "edge": 0.0554,
-      "ev": 0.1128,
-      "stake": 0.00945,
-      "confidence": 0.695,
-      "overround": 0.0497,
-      "lambdas": {
-        "home": 1.336,
-        "away": 0.797
-      },
-      "factors": {
-        "home": [],
-        "away": []
-      },
-      "aiSummary": null,
-      "winCondition": {
-        "wins": "O jogo acaba empatado no tempo regulamentar.",
-        "loses": "Qualquer uma das equipas vence."
-      },
-      "narrative": [
-        "Em casa, o Hull City marca 1,25 e sofre 0,75 golos por jogo (4 jogos); fora, o Tottenham Hotspur marca 0,25 e sofre 1,25 (4 jogos).",
-        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,34 golos do Hull City e 0,80 do Tottenham Hotspur — 2,13 no total.",
-        "Daqui sai 32% de probabilidade para esta aposta. A Betclic paga 3.53, que implica 28%; retirada a margem da casa, o preco justo do mercado e 26%. A diferenca de 5.5 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
-      ],
-      "caveats": [
-        "Mesmo estando o modelo certo, esta aposta perde 68 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
-        "Amostra curta: 7 jogos para a equipa com menos dados. Estimativas com poucos jogos sao instaveis."
-      ],
-      "scorelines": [
-        {
-          "score": "1-1",
-          "home": 1,
-          "away": 1,
-          "p": 0.1426
-        },
-        {
-          "score": "1-0",
-          "home": 1,
-          "away": 0,
-          "p": 0.1419
-        },
-        {
-          "score": "0-0",
-          "home": 0,
-          "away": 0,
-          "p": 0.1348
-        },
-        {
-          "score": "2-0",
-          "home": 2,
-          "away": 0,
-          "p": 0.1057
-        },
-        {
-          "score": "2-1",
-          "home": 2,
-          "away": 1,
-          "p": 0.0843
-        }
-      ],
-      "goalsDistribution": [
-        {
-          "goals": 0,
-          "label": "0",
-          "p": 0.1348
-        },
-        {
-          "goals": 1,
-          "label": "1",
-          "p": 0.2199
-        },
-        {
-          "goals": 2,
-          "label": "2",
-          "p": 0.2859
-        },
-        {
-          "goals": 3,
-          "label": "3",
-          "p": 0.1917
-        },
-        {
-          "goals": 4,
-          "label": "4",
-          "p": 0.1022
-        },
-        {
-          "goals": 5,
-          "label": "5",
-          "p": 0.0436
-        },
-        {
-          "goals": 6,
-          "label": "6+",
-          "p": 0.0219
-        }
-      ],
-      "h2h": null,
-      "teams": {
-        "home": {
-          "name": "Hull City",
-          "elo": 1515,
-          "form": {
-            "games": [
-              {
-                "opponent": "Bournemouth",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-12-05T15:00:00Z"
-              },
-              {
-                "opponent": "Nottingham Forest",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-12-02T19:30:00Z"
-              },
-              {
-                "opponent": "Fulham",
-                "atHome": false,
-                "scored": 0,
-                "conceded": 1,
-                "result": "L",
-                "date": "2026-10-17T14:00:00Z"
-              },
-              {
-                "opponent": "Everton",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 2,
-                "result": "D",
-                "date": "2026-10-11T13:00:00Z"
-              },
-              {
-                "opponent": "Chelsea",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 2,
-                "result": "D",
-                "date": "2026-09-12T14:00:00Z"
-              },
-              {
-                "opponent": "Aston Villa",
-                "atHome": true,
-                "scored": 0,
-                "conceded": 0,
-                "result": "D",
-                "date": "2026-09-05T16:30:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 1,
-            "draws": 4,
-            "losses": 1,
-            "scoredAvg": 1.17,
-            "concededAvg": 1,
-            "streak": "DDDLDW"
-          },
-          "split": {
-            "home": {
-              "played": 4,
-              "scoredAvg": 1.25,
-              "concededAvg": 0.75
-            },
-            "away": {
-              "played": 3,
-              "scoredAvg": 1.33,
-              "concededAvg": 1
-            }
-          },
-          "absences": []
-        },
-        "away": {
-          "name": "Tottenham Hotspur",
-          "elo": 1467,
-          "form": {
-            "games": [
-              {
-                "opponent": "Arsenal",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-12-06T16:30:00Z"
-              },
-              {
-                "opponent": "Fulham",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-12-03T20:00:00Z"
-              },
-              {
-                "opponent": "Leeds United",
-                "atHome": false,
-                "scored": 0,
-                "conceded": 1,
-                "result": "L",
-                "date": "2026-11-07T12:30:00Z"
-              },
-              {
-                "opponent": "Coventry City",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 1,
-                "result": "W",
-                "date": "2026-10-19T19:00:00Z"
-              },
-              {
-                "opponent": "Manchester United",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-10-10T16:30:00Z"
-              },
-              {
-                "opponent": "Aston Villa",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-09-19T11:30:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 1,
-            "draws": 3,
-            "losses": 2,
-            "scoredAvg": 1.33,
-            "concededAvg": 1.33,
-            "streak": "LDWLDD"
-          },
-          "split": {
-            "home": {
-              "played": 6,
-              "scoredAvg": 1.17,
-              "concededAvg": 1.33
-            },
-            "away": {
-              "played": 4,
-              "scoredAvg": 0.25,
-              "concededAvg": 1.25
-            }
-          },
-          "absences": []
-        }
-      },
-      "demo": false,
-      "generatedAt": "2026-12-14T02:14:15.184Z",
-      "settled": false,
-      "result": null,
-      "pnlUnits": null
-    },
-    {
-      "id": "69e8360e54f526b39c6a48eb5082592d:h2h:draw",
-      "fixtureId": "69e8360e54f526b39c6a48eb5082592d",
-      "league": "Serie A",
-      "home": "Juventus",
-      "away": "Monza",
-      "kickoff": "2026-12-14T19:45:00Z",
-      "market": "h2h",
-      "selection": "draw",
-      "line": null,
-      "description": "Empate",
-      "odds": 4.8,
-      "bookmaker": "betclic_fr",
-      "modelProb": 0.2377,
-      "fairProb": 0.1849,
-      "impliedProb": 0.2083,
-      "edge": 0.0528,
-      "ev": 0.1411,
-      "stake": 0.00785,
-      "confidence": 0.691,
-      "overround": 0.0538,
-      "lambdas": {
-        "home": 2.036,
-        "away": 1.209
-      },
-      "factors": {
-        "home": [],
-        "away": []
-      },
-      "aiSummary": null,
-      "winCondition": {
-        "wins": "O jogo acaba empatado no tempo regulamentar.",
-        "loses": "Qualquer uma das equipas vence."
-      },
-      "narrative": [
-        "Em casa, o Juventus marca 1,83 e sofre 0,67 golos por jogo (6 jogos); fora, o Monza marca 1,33 e sofre 3,33 (3 jogos).",
-        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 2,04 golos do Juventus e 1,21 do Monza — 3,25 no total.",
-        "Daqui sai 24% de probabilidade para esta aposta. A Betclic paga 4.80, que implica 21%; retirada a margem da casa, o preco justo do mercado e 18%. A diferenca de 5.3 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
-      ],
-      "caveats": [
-        "Mesmo estando o modelo certo, esta aposta perde 76 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
-        "Amostra curta: 7 jogos para a equipa com menos dados. Estimativas com poucos jogos sao instaveis.",
-        "A odd de 4.80 significa que este resultado e pouco frequente: espera longas series sem acertar."
-      ],
-      "scorelines": [
-        {
-          "score": "1-1",
-          "home": 1,
-          "away": 1,
-          "p": 0.1084
-        },
-        {
-          "score": "2-1",
-          "home": 2,
-          "away": 1,
-          "p": 0.0976
-        },
-        {
-          "score": "2-0",
-          "home": 2,
-          "away": 0,
-          "p": 0.0808
-        },
-        {
-          "score": "1-0",
-          "home": 1,
-          "away": 0,
-          "p": 0.0669
-        },
-        {
-          "score": "3-1",
-          "home": 3,
-          "away": 1,
-          "p": 0.0663
-        }
-      ],
-      "goalsDistribution": [
-        {
-          "goals": 0,
-          "label": "0",
-          "p": 0.0514
-        },
-        {
-          "goals": 1,
-          "label": "1",
-          "p": 0.1015
-        },
-        {
-          "goals": 2,
-          "label": "2",
-          "p": 0.2176
-        },
-        {
-          "goals": 3,
-          "label": "3",
-          "p": 0.2219
-        },
-        {
-          "goals": 4,
-          "label": "4",
-          "p": 0.1801
-        },
-        {
-          "goals": 5,
-          "label": "5",
-          "p": 0.1169
-        },
-        {
-          "goals": 6,
-          "label": "6+",
-          "p": 0.1106
-        }
-      ],
-      "h2h": null,
-      "teams": {
-        "home": {
-          "name": "Juventus",
-          "elo": 1532,
-          "form": {
-            "games": [
-              {
-                "opponent": "Udinese",
-                "atHome": true,
-                "scored": 4,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-12-06T17:00:00Z"
-              },
-              {
-                "opponent": "Fiorentina",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 2,
-                "result": "D",
-                "date": "2026-11-08T19:45:00Z"
-              },
-              {
-                "opponent": "Napoli",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-11-01T19:45:00Z"
-              },
-              {
-                "opponent": "Lazio",
-                "atHome": true,
-                "scored": 0,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-10-18T18:45:00Z"
-              },
-              {
-                "opponent": "Cagliari",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 1,
-                "result": "D",
-                "date": "2026-10-11T18:45:00Z"
-              },
-              {
-                "opponent": "Atalanta BC",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-09-20T16:00:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 3,
-            "draws": 2,
-            "losses": 1,
-            "scoredAvg": 1.83,
-            "concededAvg": 1,
-            "streak": "WDLWDW"
-          },
-          "split": {
-            "home": {
-              "played": 6,
-              "scoredAvg": 1.83,
-              "concededAvg": 0.67
-            },
-            "away": {
-              "played": 4,
-              "scoredAvg": 1.5,
-              "concededAvg": 1.5
-            }
-          },
-          "absences": []
-        },
-        "away": {
-          "name": "Monza",
-          "elo": 1470,
-          "form": {
-            "games": [
-              {
-                "opponent": "Como",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-12-05T14:00:00Z"
-              },
-              {
-                "opponent": "Atalanta BC",
-                "atHome": true,
-                "scored": 0,
-                "conceded": 1,
-                "result": "L",
-                "date": "2026-11-08T14:00:00Z"
-              },
-              {
-                "opponent": "Torino",
-                "atHome": false,
-                "scored": 2,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-10-23T18:45:00Z"
-              },
-              {
-                "opponent": "Lazio",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-10-11T13:00:00Z"
-              },
-              {
-                "opponent": "Sassuolo",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 1,
-                "result": "W",
-                "date": "2026-09-18T18:45:00Z"
-              },
-              {
-                "opponent": "Udinese",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-08-29T16:30:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 2,
-            "draws": 0,
-            "losses": 4,
-            "scoredAvg": 1.5,
-            "concededAvg": 1.83,
-            "streak": "LWLLLW"
-          },
-          "split": {
-            "home": {
-              "played": 4,
-              "scoredAvg": 1.5,
-              "concededAvg": 1.25
-            },
-            "away": {
-              "played": 3,
-              "scoredAvg": 1.33,
-              "concededAvg": 3.33
-            }
-          },
-          "absences": []
-        }
-      },
-      "demo": false,
-      "generatedAt": "2026-12-14T02:14:15.183Z",
-      "settled": false,
-      "result": null,
-      "pnlUnits": null
-    },
-    {
-      "id": "7f1ccd681d614d7a917e569c494ef297:totals:under:3.5",
-      "fixtureId": "7f1ccd681d614d7a917e569c494ef297",
-      "league": "Liga Portugal",
-      "home": "Benfica",
-      "away": "Braga",
-      "kickoff": "2026-12-14T20:15:00Z",
+      "id": "026080c40e97796947786400a5843ec9:totals:under:3.5",
+      "fixtureId": "026080c40e97796947786400a5843ec9",
+      "league": "Bundesliga",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "kickoff": "2026-12-18T19:30:00Z",
       "market": "totals",
       "selection": "under",
       "line": 3.5,
       "description": "Menos de 3.5 golos",
-      "odds": 1.67,
+      "odds": 2.31,
       "bookmaker": "betclic_fr",
-      "modelProb": 0.6369,
-      "fairProb": 0.5922,
-      "impliedProb": 0.5988,
-      "edge": 0.0447,
-      "ev": 0.0637,
-      "stake": 0.02041,
-      "confidence": 0.717,
-      "overround": 0.0578,
+      "modelProb": 0.5479,
+      "fairProb": 0.4212,
+      "impliedProb": 0.4329,
+      "edge": 0.1267,
+      "ev": 0.2656,
+      "stake": 0.02448,
+      "confidence": 0.632,
+      "overround": 0.0545,
       "lambdas": {
-        "home": 1.887,
-        "away": 1.159
+        "home": 2.293,
+        "away": 1.155
       },
       "factors": {
         "home": [],
@@ -2224,267 +38,798 @@
         "loses": "O jogo tem 4 ou mais golos."
       },
       "narrative": [
-        "Em casa, o Benfica marca 2,33 e sofre 0,67 golos por jogo (3 jogos); fora, o Braga marca 1,00 e sofre 0,75 (4 jogos).",
-        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,89 golos do Benfica e 1,16 do Braga — 3,05 no total.",
-        "Daqui sai 64% de probabilidade para esta aposta. A Betclic paga 1.67, que implica 60%; retirada a margem da casa, o preco justo do mercado e 59%. A diferenca de 4.5 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
+        "Em casa, o Bayern Munich marca 4,67 e sofre 0,33 golos por jogo (3 jogos); fora, o Werder Bremen marca 1,00 e sofre 1,33 (3 jogos).",
+        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 2,29 golos do Bayern Munich e 1,16 do Werder Bremen — 3,45 no total.",
+        "Daqui sai 55% de probabilidade para esta aposta. A Betclic paga 2.31, que implica 43%; retirada a margem da casa, o preco justo do mercado e 42%. A diferenca de 12.7 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
       ],
       "caveats": [
-        "Mesmo estando o modelo certo, esta aposta perde 36 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas."
+        "Mesmo estando o modelo certo, esta aposta perde 45 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
+        "Amostra curta: 4 jogos para a equipa com menos dados. Estimativas com poucos jogos sao instaveis."
       ],
       "scorelines": [
-        {
-          "score": "1-1",
-          "home": 1,
-          "away": 1,
-          "p": 0.1175
-        },
         {
           "score": "2-1",
           "home": 2,
           "away": 1,
-          "p": 0.0981
+          "p": 0.0966
+        },
+        {
+          "score": "1-1",
+          "home": 1,
+          "away": 1,
+          "p": 0.0952
         },
         {
           "score": "2-0",
           "home": 2,
           "away": 0,
-          "p": 0.0846
-        },
-        {
-          "score": "1-0",
-          "home": 1,
-          "away": 0,
-          "p": 0.0762
+          "p": 0.0836
         },
         {
           "score": "3-1",
           "home": 3,
           "away": 1,
-          "p": 0.0617
+          "p": 0.0738
+        },
+        {
+          "score": "3-0",
+          "home": 3,
+          "away": 0,
+          "p": 0.0639
         }
       ],
       "goalsDistribution": [
         {
           "goals": 0,
           "label": "0",
-          "p": 0.0611
+          "p": 0.0428
         },
         {
           "goals": 1,
           "label": "1",
-          "p": 0.1178
+          "p": 0.0878
         },
         {
           "goals": 2,
           "label": "2",
-          "p": 0.2341
+          "p": 0.2
         },
         {
           "goals": 3,
           "label": "3",
-          "p": 0.224
+          "p": 0.2173
         },
         {
           "goals": 4,
           "label": "4",
-          "p": 0.1705
+          "p": 0.1873
         },
         {
           "goals": 5,
           "label": "5",
-          "p": 0.1039
+          "p": 0.1292
         },
         {
           "goals": 6,
           "label": "6+",
-          "p": 0.0886
+          "p": 0.1356
         }
       ],
       "h2h": null,
       "teams": {
         "home": {
-          "name": "Benfica",
-          "elo": 1601,
+          "name": "Bayern Munich",
+          "elo": 1549,
           "form": {
             "games": [
               {
-                "opponent": "Nacional",
-                "atHome": false,
-                "scored": 4,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-12-05T15:30:00Z"
-              },
-              {
-                "opponent": "CF Estrela",
-                "atHome": false,
-                "scored": 3,
-                "conceded": 2,
-                "result": "W",
-                "date": "2026-11-08T20:30:00Z"
-              },
-              {
-                "opponent": "Vitória SC",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-10-11T17:00:00Z"
-              },
-              {
-                "opponent": "FC Porto",
+                "opponent": "TSG Hoffenheim",
                 "atHome": false,
                 "scored": 1,
                 "conceded": 3,
                 "result": "L",
-                "date": "2026-09-20T19:30:00Z"
+                "date": "2026-12-13T16:30:00Z"
               },
               {
-                "opponent": "Gil Vicente",
+                "opponent": "SC Paderborn",
                 "atHome": true,
-                "scored": 3,
-                "conceded": 1,
-                "result": "W",
-                "date": "2026-09-13T17:00:00Z"
-              },
-              {
-                "opponent": "Moreirense FC",
-                "atHome": false,
-                "scored": 4,
+                "scored": 1,
                 "conceded": 0,
                 "result": "W",
-                "date": "2026-09-09T19:45:00Z"
+                "date": "2026-12-04T19:30:00Z"
+              },
+              {
+                "opponent": "FSV Mainz 05",
+                "atHome": false,
+                "scored": 2,
+                "conceded": 1,
+                "result": "W",
+                "date": "2026-11-07T14:30:00Z"
+              },
+              {
+                "opponent": "RB Leipzig",
+                "atHome": true,
+                "scored": 6,
+                "conceded": 1,
+                "result": "W",
+                "date": "2026-10-17T16:30:00Z"
+              },
+              {
+                "opponent": "Augsburg",
+                "atHome": false,
+                "scored": 2,
+                "conceded": 2,
+                "result": "D",
+                "date": "2026-10-10T13:30:00Z"
+              },
+              {
+                "opponent": "Union Berlin",
+                "atHome": true,
+                "scored": 7,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-09-18T18:30:00Z"
               }
             ],
             "played": 6,
-            "wins": 5,
-            "draws": 0,
+            "wins": 4,
+            "draws": 1,
             "losses": 1,
-            "scoredAvg": 2.83,
-            "concededAvg": 1,
-            "streak": "WWLWWW"
+            "scoredAvg": 3.17,
+            "concededAvg": 1.17,
+            "streak": "WDWWWL"
           },
           "split": {
             "home": {
               "played": 3,
-              "scoredAvg": 2.33,
-              "concededAvg": 0.67
+              "scoredAvg": 4.67,
+              "concededAvg": 0.33
             },
             "away": {
-              "played": 6,
-              "scoredAvg": 3.67,
-              "concededAvg": 0.83
+              "played": 5,
+              "scoredAvg": 1.4,
+              "concededAvg": 1.4
             }
           },
           "absences": []
         },
         "away": {
-          "name": "Braga",
-          "elo": 1524,
+          "name": "Werder Bremen",
+          "elo": 1477,
           "form": {
             "games": [
               {
-                "opponent": "Arouca",
+                "opponent": "Bayer Leverkusen",
                 "atHome": true,
-                "scored": 3,
-                "conceded": 2,
-                "result": "W",
-                "date": "2026-12-05T20:30:00Z"
-              },
-              {
-                "opponent": "Rio Ave FC",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-11-08T20:30:00Z"
-              },
-              {
-                "opponent": "Famalicão",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-11-01T20:30:00Z"
-              },
-              {
-                "opponent": "Gil Vicente",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 2,
-                "result": "L",
-                "date": "2026-10-19T19:15:00Z"
-              },
-              {
-                "opponent": "Sporting Lisbon",
-                "atHome": true,
-                "scored": 1,
+                "scored": 0,
                 "conceded": 3,
                 "result": "L",
-                "date": "2026-10-09T19:15:00Z"
+                "date": "2026-12-13T18:30:00Z"
               },
               {
-                "opponent": "Santa Clara",
+                "opponent": "VfB Stuttgart",
                 "atHome": false,
                 "scored": 0,
-                "conceded": 0,
+                "conceded": 1,
+                "result": "L",
+                "date": "2026-11-07T17:30:00Z"
+              },
+              {
+                "opponent": "Borussia Dortmund",
+                "atHome": false,
+                "scored": 2,
+                "conceded": 2,
                 "result": "D",
-                "date": "2026-09-20T17:00:00Z"
+                "date": "2026-10-09T18:30:00Z"
+              },
+              {
+                "opponent": "1. FC Köln",
+                "atHome": false,
+                "scored": 1,
+                "conceded": 1,
+                "result": "D",
+                "date": "2026-09-12T16:30:00Z"
               }
             ],
-            "played": 6,
-            "wins": 3,
-            "draws": 1,
+            "played": 4,
+            "wins": 0,
+            "draws": 2,
             "losses": 2,
-            "scoredAvg": 1.5,
-            "concededAvg": 1.17,
-            "streak": "DLLWWW"
+            "scoredAvg": 0.75,
+            "concededAvg": 1.75,
+            "streak": "DDLL"
           },
           "split": {
             "home": {
-              "played": 6,
-              "scoredAvg": 1.67,
-              "concededAvg": 1.17
+              "played": 1,
+              "scoredAvg": 0,
+              "concededAvg": 3
             },
             "away": {
-              "played": 4,
+              "played": 3,
               "scoredAvg": 1,
-              "concededAvg": 0.75
+              "concededAvg": 1.33
             }
           },
           "absences": []
         }
       },
       "demo": false,
-      "generatedAt": "2026-12-14T02:14:15.184Z",
+      "generatedAt": "2026-12-15T08:05:35.692Z",
       "settled": false,
       "result": null,
       "pnlUnits": null
     },
     {
-      "id": "7f1ccd681d614d7a917e569c494ef297:totals:under:2.5",
-      "fixtureId": "7f1ccd681d614d7a917e569c494ef297",
-      "league": "Liga Portugal",
-      "home": "Benfica",
-      "away": "Braga",
-      "kickoff": "2026-12-14T20:15:00Z",
+      "id": "a59c135ff20f24b122d68dc19653f8b5:totals:under:3.5",
+      "fixtureId": "a59c135ff20f24b122d68dc19653f8b5",
+      "league": "Serie A",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "kickoff": "2026-12-18T17:30:00Z",
+      "market": "totals",
+      "selection": "under",
+      "line": 3.5,
+      "description": "Menos de 3.5 golos",
+      "odds": 1.98,
+      "bookmaker": "betclic_fr",
+      "modelProb": 0.611,
+      "fairProb": 0.4972,
+      "impliedProb": 0.5051,
+      "edge": 0.1138,
+      "ev": 0.2099,
+      "stake": 0.0253,
+      "confidence": 0.687,
+      "overround": 0.0582,
+      "lambdas": {
+        "home": 1.47,
+        "away": 1.692
+      },
+      "factors": {
+        "home": [],
+        "away": []
+      },
+      "aiSummary": null,
+      "winCondition": {
+        "wins": "O jogo tem 3 ou menos golos no total.",
+        "loses": "O jogo tem 4 ou mais golos."
+      },
+      "narrative": [
+        "Em casa, o Frosinone marca 2,67 e sofre 2,33 golos por jogo (3 jogos); fora, o Lazio marca 1,80 e sofre 0,40 (5 jogos).",
+        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,47 golos do Frosinone e 1,69 do Lazio — 3,16 no total.",
+        "Daqui sai 61% de probabilidade para esta aposta. A Betclic paga 1.98, que implica 51%; retirada a margem da casa, o preco justo do mercado e 50%. A diferenca de 11.4 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
+      ],
+      "caveats": [
+        "Mesmo estando o modelo certo, esta aposta perde 39 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
+        "Amostra curta: 7 jogos para a equipa com menos dados. Estimativas com poucos jogos sao instaveis."
+      ],
+      "scorelines": [
+        {
+          "score": "1-1",
+          "home": 1,
+          "away": 1,
+          "p": 0.119
+        },
+        {
+          "score": "1-2",
+          "home": 1,
+          "away": 2,
+          "p": 0.0891
+        },
+        {
+          "score": "2-1",
+          "home": 2,
+          "away": 1,
+          "p": 0.0774
+        },
+        {
+          "score": "2-2",
+          "home": 2,
+          "away": 2,
+          "p": 0.0655
+        },
+        {
+          "score": "0-2",
+          "home": 0,
+          "away": 2,
+          "p": 0.0606
+        }
+      ],
+      "goalsDistribution": [
+        {
+          "goals": 0,
+          "label": "0",
+          "p": 0.056
+        },
+        {
+          "goals": 1,
+          "label": "1",
+          "p": 0.1065
+        },
+        {
+          "goals": 2,
+          "label": "2",
+          "p": 0.2254
+        },
+        {
+          "goals": 3,
+          "label": "3",
+          "p": 0.2231
+        },
+        {
+          "goals": 4,
+          "label": "4",
+          "p": 0.1763
+        },
+        {
+          "goals": 5,
+          "label": "5",
+          "p": 0.1115
+        },
+        {
+          "goals": 6,
+          "label": "6+",
+          "p": 0.1011
+        }
+      ],
+      "h2h": null,
+      "teams": {
+        "home": {
+          "name": "Frosinone",
+          "elo": 1510,
+          "form": {
+            "games": [
+              {
+                "opponent": "Udinese",
+                "atHome": false,
+                "scored": 3,
+                "conceded": 2,
+                "result": "W",
+                "date": "2026-12-11T19:45:00Z"
+              },
+              {
+                "opponent": "Inter Milan",
+                "atHome": true,
+                "scored": 4,
+                "conceded": 4,
+                "result": "D",
+                "date": "2026-12-05T17:00:00Z"
+              },
+              {
+                "opponent": "Cagliari",
+                "atHome": false,
+                "scored": 0,
+                "conceded": 1,
+                "result": "L",
+                "date": "2026-11-07T14:00:00Z"
+              },
+              {
+                "opponent": "Sassuolo",
+                "atHome": true,
+                "scored": 4,
+                "conceded": 2,
+                "result": "W",
+                "date": "2026-10-16T18:45:00Z"
+              },
+              {
+                "opponent": "Napoli",
+                "atHome": false,
+                "scored": 0,
+                "conceded": 3,
+                "result": "L",
+                "date": "2026-10-10T18:45:00Z"
+              },
+              {
+                "opponent": "Fiorentina",
+                "atHome": false,
+                "scored": 3,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-08-29T16:30:00Z"
+              }
+            ],
+            "played": 6,
+            "wins": 3,
+            "draws": 1,
+            "losses": 2,
+            "scoredAvg": 2.33,
+            "concededAvg": 2,
+            "streak": "WLWLDW"
+          },
+          "split": {
+            "home": {
+              "played": 3,
+              "scoredAvg": 2.67,
+              "concededAvg": 2.33
+            },
+            "away": {
+              "played": 4,
+              "scoredAvg": 1.5,
+              "concededAvg": 1.5
+            }
+          },
+          "absences": []
+        },
+        "away": {
+          "name": "Lazio",
+          "elo": 1576,
+          "form": {
+            "games": [
+              {
+                "opponent": "AS Roma",
+                "atHome": true,
+                "scored": 2,
+                "conceded": 1,
+                "result": "W",
+                "date": "2026-12-13T11:30:00Z"
+              },
+              {
+                "opponent": "Atalanta BC",
+                "atHome": true,
+                "scored": 2,
+                "conceded": 2,
+                "result": "D",
+                "date": "2026-12-06T14:00:00Z"
+              },
+              {
+                "opponent": "Napoli",
+                "atHome": false,
+                "scored": 1,
+                "conceded": 1,
+                "result": "D",
+                "date": "2026-11-08T11:30:00Z"
+              },
+              {
+                "opponent": "Juventus",
+                "atHome": false,
+                "scored": 3,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-10-18T18:45:00Z"
+              },
+              {
+                "opponent": "Monza",
+                "atHome": true,
+                "scored": 3,
+                "conceded": 1,
+                "result": "W",
+                "date": "2026-10-11T13:00:00Z"
+              },
+              {
+                "opponent": "Venezia",
+                "atHome": false,
+                "scored": 2,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-09-19T18:45:00Z"
+              }
+            ],
+            "played": 6,
+            "wins": 4,
+            "draws": 2,
+            "losses": 0,
+            "scoredAvg": 2.17,
+            "concededAvg": 0.83,
+            "streak": "WWWDDW"
+          },
+          "split": {
+            "home": {
+              "played": 5,
+              "scoredAvg": 2,
+              "concededAvg": 1.2
+            },
+            "away": {
+              "played": 5,
+              "scoredAvg": 1.8,
+              "concededAvg": 0.4
+            }
+          },
+          "absences": []
+        }
+      },
+      "demo": false,
+      "generatedAt": "2026-12-15T08:05:35.692Z",
+      "settled": false,
+      "result": null,
+      "pnlUnits": null
+    },
+    {
+      "id": "2d1953b6e59e78fc4fa48b33501f0ed4:h2h:draw",
+      "fixtureId": "2d1953b6e59e78fc4fa48b33501f0ed4",
+      "league": "Serie A",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "kickoff": "2026-12-18T19:45:00Z",
+      "market": "h2h",
+      "selection": "draw",
+      "line": null,
+      "description": "Empate",
+      "odds": 5.75,
+      "bookmaker": "betclic_fr",
+      "modelProb": 0.2568,
+      "fairProb": 0.1532,
+      "impliedProb": 0.1739,
+      "edge": 0.1036,
+      "ev": 0.4765,
+      "stake": 0.02161,
+      "confidence": 0.724,
+      "overround": 0.0513,
+      "lambdas": {
+        "home": 1.47,
+        "away": 1.765
+      },
+      "factors": {
+        "home": [],
+        "away": []
+      },
+      "aiSummary": null,
+      "winCondition": {
+        "wins": "O jogo acaba empatado no tempo regulamentar.",
+        "loses": "Qualquer uma das equipas vence."
+      },
+      "narrative": [
+        "Em casa, o Lecce marca 0,67 e sofre 1,67 golos por jogo (3 jogos); fora, o Inter Milan marca 2,50 e sofre 1,75 (4 jogos).",
+        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,47 golos do Lecce e 1,77 do Inter Milan — 3,24 no total.",
+        "Daqui sai 26% de probabilidade para esta aposta. A Betclic paga 5.75, que implica 17%; retirada a margem da casa, o preco justo do mercado e 15%. A diferenca de 10.4 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
+      ],
+      "caveats": [
+        "Mesmo estando o modelo certo, esta aposta perde 74 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
+        "A odd de 5.75 significa que este resultado e pouco frequente: espera longas series sem acertar."
+      ],
+      "scorelines": [
+        {
+          "score": "1-1",
+          "home": 1,
+          "away": 1,
+          "p": 0.1154
+        },
+        {
+          "score": "1-2",
+          "home": 1,
+          "away": 2,
+          "p": 0.0901
+        },
+        {
+          "score": "2-1",
+          "home": 2,
+          "away": 1,
+          "p": 0.0751
+        },
+        {
+          "score": "2-2",
+          "home": 2,
+          "away": 2,
+          "p": 0.0662
+        },
+        {
+          "score": "0-2",
+          "home": 0,
+          "away": 2,
+          "p": 0.0613
+        }
+      ],
+      "goalsDistribution": [
+        {
+          "goals": 0,
+          "label": "0",
+          "p": 0.0526
+        },
+        {
+          "goals": 1,
+          "label": "1",
+          "p": 0.1007
+        },
+        {
+          "goals": 2,
+          "label": "2",
+          "p": 0.2192
+        },
+        {
+          "goals": 3,
+          "label": "3",
+          "p": 0.2221
+        },
+        {
+          "goals": 4,
+          "label": "4",
+          "p": 0.1796
+        },
+        {
+          "goals": 5,
+          "label": "5",
+          "p": 0.1162
+        },
+        {
+          "goals": 6,
+          "label": "6+",
+          "p": 0.1095
+        }
+      ],
+      "h2h": null,
+      "teams": {
+        "home": {
+          "name": "Lecce",
+          "elo": 1492,
+          "form": {
+            "games": [
+              {
+                "opponent": "Sassuolo",
+                "atHome": true,
+                "scored": 0,
+                "conceded": 1,
+                "result": "L",
+                "date": "2026-12-12T17:00:00Z"
+              },
+              {
+                "opponent": "Napoli",
+                "atHome": false,
+                "scored": 1,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-12-05T19:45:00Z"
+              },
+              {
+                "opponent": "Torino",
+                "atHome": false,
+                "scored": 1,
+                "conceded": 1,
+                "result": "D",
+                "date": "2026-11-07T14:00:00Z"
+              },
+              {
+                "opponent": "Genoa",
+                "atHome": true,
+                "scored": 1,
+                "conceded": 2,
+                "result": "L",
+                "date": "2026-11-01T17:00:00Z"
+              },
+              {
+                "opponent": "Udinese",
+                "atHome": false,
+                "scored": 3,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-10-18T10:30:00Z"
+              },
+              {
+                "opponent": "Bologna",
+                "atHome": true,
+                "scored": 1,
+                "conceded": 2,
+                "result": "L",
+                "date": "2026-10-11T13:00:00Z"
+              }
+            ],
+            "played": 6,
+            "wins": 2,
+            "draws": 1,
+            "losses": 3,
+            "scoredAvg": 1.17,
+            "concededAvg": 1,
+            "streak": "LWLDWL"
+          },
+          "split": {
+            "home": {
+              "played": 3,
+              "scoredAvg": 0.67,
+              "concededAvg": 1.67
+            },
+            "away": {
+              "played": 6,
+              "scoredAvg": 1.17,
+              "concededAvg": 0.83
+            }
+          },
+          "absences": []
+        },
+        "away": {
+          "name": "Inter Milan",
+          "elo": 1578,
+          "form": {
+            "games": [
+              {
+                "opponent": "Torino",
+                "atHome": true,
+                "scored": 3,
+                "conceded": 3,
+                "result": "D",
+                "date": "2026-12-13T14:00:00Z"
+              },
+              {
+                "opponent": "Frosinone",
+                "atHome": false,
+                "scored": 4,
+                "conceded": 4,
+                "result": "D",
+                "date": "2026-12-05T17:00:00Z"
+              },
+              {
+                "opponent": "Como",
+                "atHome": true,
+                "scored": 2,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-11-08T17:00:00Z"
+              },
+              {
+                "opponent": "Bologna",
+                "atHome": false,
+                "scored": 3,
+                "conceded": 1,
+                "result": "W",
+                "date": "2026-10-17T16:00:00Z"
+              },
+              {
+                "opponent": "Parma",
+                "atHome": true,
+                "scored": 3,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-10-10T16:00:00Z"
+              },
+              {
+                "opponent": "AS Roma",
+                "atHome": false,
+                "scored": 2,
+                "conceded": 2,
+                "result": "D",
+                "date": "2026-09-19T16:00:00Z"
+              }
+            ],
+            "played": 6,
+            "wins": 3,
+            "draws": 3,
+            "losses": 0,
+            "scoredAvg": 2.83,
+            "concededAvg": 1.67,
+            "streak": "DWWWDD"
+          },
+          "split": {
+            "home": {
+              "played": 6,
+              "scoredAvg": 3.33,
+              "concededAvg": 1.5
+            },
+            "away": {
+              "played": 4,
+              "scoredAvg": 2.5,
+              "concededAvg": 1.75
+            }
+          },
+          "absences": []
+        }
+      },
+      "demo": false,
+      "generatedAt": "2026-12-15T08:05:35.693Z",
+      "settled": false,
+      "result": null,
+      "pnlUnits": null
+    },
+    {
+      "id": "a59c135ff20f24b122d68dc19653f8b5:totals:under:2.5",
+      "fixtureId": "a59c135ff20f24b122d68dc19653f8b5",
+      "league": "Serie A",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "kickoff": "2026-12-18T17:30:00Z",
       "market": "totals",
       "selection": "under",
       "line": 2.5,
       "description": "Menos de 2.5 golos",
-      "odds": 2.52,
+      "odds": 3.2,
       "bookmaker": "betclic_fr",
-      "modelProb": 0.413,
-      "fairProb": 0.3679,
-      "impliedProb": 0.3968,
-      "edge": 0.0451,
-      "ev": 0.0407,
-      "stake": 0.00566,
-      "confidence": 0.691,
-      "overround": 0.0872,
+      "modelProb": 0.3879,
+      "fairProb": 0.2885,
+      "impliedProb": 0.3125,
+      "edge": 0.0995,
+      "ev": 0.2414,
+      "stake": 0.02321,
+      "confidence": 0.692,
+      "overround": 0.053,
       "lambdas": {
-        "home": 1.887,
-        "away": 1.159
+        "home": 1.47,
+        "away": 1.692
       },
       "factors": {
         "home": [],
@@ -2496,239 +841,1041 @@
         "loses": "O jogo tem 3 ou mais golos."
       },
       "narrative": [
-        "Em casa, o Benfica marca 2,33 e sofre 0,67 golos por jogo (3 jogos); fora, o Braga marca 1,00 e sofre 0,75 (4 jogos).",
-        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,89 golos do Benfica e 1,16 do Braga — 3,05 no total.",
-        "Daqui sai 41% de probabilidade para esta aposta. A Betclic paga 2.52, que implica 40%; retirada a margem da casa, o preco justo do mercado e 37%. A diferenca de 4.5 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
+        "Em casa, o Frosinone marca 2,67 e sofre 2,33 golos por jogo (3 jogos); fora, o Lazio marca 1,80 e sofre 0,40 (5 jogos).",
+        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,47 golos do Frosinone e 1,69 do Lazio — 3,16 no total.",
+        "Daqui sai 39% de probabilidade para esta aposta. A Betclic paga 3.20, que implica 31%; retirada a margem da casa, o preco justo do mercado e 29%. A diferenca de 9.9 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
       ],
       "caveats": [
-        "Mesmo estando o modelo certo, esta aposta perde 59 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas."
+        "Mesmo estando o modelo certo, esta aposta perde 61 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
+        "Amostra curta: 7 jogos para a equipa com menos dados. Estimativas com poucos jogos sao instaveis."
       ],
       "scorelines": [
         {
           "score": "1-1",
           "home": 1,
           "away": 1,
-          "p": 0.1175
+          "p": 0.119
+        },
+        {
+          "score": "1-2",
+          "home": 1,
+          "away": 2,
+          "p": 0.0891
         },
         {
           "score": "2-1",
           "home": 2,
           "away": 1,
-          "p": 0.0981
+          "p": 0.0774
         },
         {
-          "score": "2-0",
+          "score": "2-2",
           "home": 2,
-          "away": 0,
-          "p": 0.0846
+          "away": 2,
+          "p": 0.0655
         },
         {
-          "score": "1-0",
-          "home": 1,
-          "away": 0,
-          "p": 0.0762
-        },
-        {
-          "score": "3-1",
-          "home": 3,
-          "away": 1,
-          "p": 0.0617
+          "score": "0-2",
+          "home": 0,
+          "away": 2,
+          "p": 0.0606
         }
       ],
       "goalsDistribution": [
         {
           "goals": 0,
           "label": "0",
-          "p": 0.0611
+          "p": 0.056
         },
         {
           "goals": 1,
           "label": "1",
-          "p": 0.1178
+          "p": 0.1065
         },
         {
           "goals": 2,
           "label": "2",
-          "p": 0.2341
+          "p": 0.2254
         },
         {
           "goals": 3,
           "label": "3",
-          "p": 0.224
+          "p": 0.2231
         },
         {
           "goals": 4,
           "label": "4",
-          "p": 0.1705
+          "p": 0.1763
         },
         {
           "goals": 5,
           "label": "5",
-          "p": 0.1039
+          "p": 0.1115
         },
         {
           "goals": 6,
           "label": "6+",
-          "p": 0.0886
+          "p": 0.1011
         }
       ],
       "h2h": null,
       "teams": {
         "home": {
-          "name": "Benfica",
-          "elo": 1601,
+          "name": "Frosinone",
+          "elo": 1510,
           "form": {
             "games": [
               {
-                "opponent": "Nacional",
+                "opponent": "Udinese",
                 "atHome": false,
+                "scored": 3,
+                "conceded": 2,
+                "result": "W",
+                "date": "2026-12-11T19:45:00Z"
+              },
+              {
+                "opponent": "Inter Milan",
+                "atHome": true,
                 "scored": 4,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-12-05T15:30:00Z"
+                "conceded": 4,
+                "result": "D",
+                "date": "2026-12-05T17:00:00Z"
               },
               {
-                "opponent": "CF Estrela",
-                "atHome": false,
-                "scored": 3,
-                "conceded": 2,
-                "result": "W",
-                "date": "2026-11-08T20:30:00Z"
-              },
-              {
-                "opponent": "Vitória SC",
-                "atHome": true,
-                "scored": 2,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-10-11T17:00:00Z"
-              },
-              {
-                "opponent": "FC Porto",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-09-20T19:30:00Z"
-              },
-              {
-                "opponent": "Gil Vicente",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 1,
-                "result": "W",
-                "date": "2026-09-13T17:00:00Z"
-              },
-              {
-                "opponent": "Moreirense FC",
-                "atHome": false,
-                "scored": 4,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-09-09T19:45:00Z"
-              }
-            ],
-            "played": 6,
-            "wins": 5,
-            "draws": 0,
-            "losses": 1,
-            "scoredAvg": 2.83,
-            "concededAvg": 1,
-            "streak": "WWLWWW"
-          },
-          "split": {
-            "home": {
-              "played": 3,
-              "scoredAvg": 2.33,
-              "concededAvg": 0.67
-            },
-            "away": {
-              "played": 6,
-              "scoredAvg": 3.67,
-              "concededAvg": 0.83
-            }
-          },
-          "absences": []
-        },
-        "away": {
-          "name": "Braga",
-          "elo": 1524,
-          "form": {
-            "games": [
-              {
-                "opponent": "Arouca",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 2,
-                "result": "W",
-                "date": "2026-12-05T20:30:00Z"
-              },
-              {
-                "opponent": "Rio Ave FC",
-                "atHome": false,
-                "scored": 1,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-11-08T20:30:00Z"
-              },
-              {
-                "opponent": "Famalicão",
-                "atHome": true,
-                "scored": 3,
-                "conceded": 0,
-                "result": "W",
-                "date": "2026-11-01T20:30:00Z"
-              },
-              {
-                "opponent": "Gil Vicente",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 2,
-                "result": "L",
-                "date": "2026-10-19T19:15:00Z"
-              },
-              {
-                "opponent": "Sporting Lisbon",
-                "atHome": true,
-                "scored": 1,
-                "conceded": 3,
-                "result": "L",
-                "date": "2026-10-09T19:15:00Z"
-              },
-              {
-                "opponent": "Santa Clara",
+                "opponent": "Cagliari",
                 "atHome": false,
                 "scored": 0,
+                "conceded": 1,
+                "result": "L",
+                "date": "2026-11-07T14:00:00Z"
+              },
+              {
+                "opponent": "Sassuolo",
+                "atHome": true,
+                "scored": 4,
+                "conceded": 2,
+                "result": "W",
+                "date": "2026-10-16T18:45:00Z"
+              },
+              {
+                "opponent": "Napoli",
+                "atHome": false,
+                "scored": 0,
+                "conceded": 3,
+                "result": "L",
+                "date": "2026-10-10T18:45:00Z"
+              },
+              {
+                "opponent": "Fiorentina",
+                "atHome": false,
+                "scored": 3,
                 "conceded": 0,
-                "result": "D",
-                "date": "2026-09-20T17:00:00Z"
+                "result": "W",
+                "date": "2026-08-29T16:30:00Z"
               }
             ],
             "played": 6,
             "wins": 3,
             "draws": 1,
             "losses": 2,
-            "scoredAvg": 1.5,
-            "concededAvg": 1.17,
-            "streak": "DLLWWW"
+            "scoredAvg": 2.33,
+            "concededAvg": 2,
+            "streak": "WLWLDW"
           },
           "split": {
             "home": {
-              "played": 6,
-              "scoredAvg": 1.67,
-              "concededAvg": 1.17
+              "played": 3,
+              "scoredAvg": 2.67,
+              "concededAvg": 2.33
             },
             "away": {
               "played": 4,
-              "scoredAvg": 1,
-              "concededAvg": 0.75
+              "scoredAvg": 1.5,
+              "concededAvg": 1.5
+            }
+          },
+          "absences": []
+        },
+        "away": {
+          "name": "Lazio",
+          "elo": 1576,
+          "form": {
+            "games": [
+              {
+                "opponent": "AS Roma",
+                "atHome": true,
+                "scored": 2,
+                "conceded": 1,
+                "result": "W",
+                "date": "2026-12-13T11:30:00Z"
+              },
+              {
+                "opponent": "Atalanta BC",
+                "atHome": true,
+                "scored": 2,
+                "conceded": 2,
+                "result": "D",
+                "date": "2026-12-06T14:00:00Z"
+              },
+              {
+                "opponent": "Napoli",
+                "atHome": false,
+                "scored": 1,
+                "conceded": 1,
+                "result": "D",
+                "date": "2026-11-08T11:30:00Z"
+              },
+              {
+                "opponent": "Juventus",
+                "atHome": false,
+                "scored": 3,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-10-18T18:45:00Z"
+              },
+              {
+                "opponent": "Monza",
+                "atHome": true,
+                "scored": 3,
+                "conceded": 1,
+                "result": "W",
+                "date": "2026-10-11T13:00:00Z"
+              },
+              {
+                "opponent": "Venezia",
+                "atHome": false,
+                "scored": 2,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-09-19T18:45:00Z"
+              }
+            ],
+            "played": 6,
+            "wins": 4,
+            "draws": 2,
+            "losses": 0,
+            "scoredAvg": 2.17,
+            "concededAvg": 0.83,
+            "streak": "WWWDDW"
+          },
+          "split": {
+            "home": {
+              "played": 5,
+              "scoredAvg": 2,
+              "concededAvg": 1.2
+            },
+            "away": {
+              "played": 5,
+              "scoredAvg": 1.8,
+              "concededAvg": 0.4
             }
           },
           "absences": []
         }
       },
       "demo": false,
-      "generatedAt": "2026-12-14T02:14:15.184Z",
+      "generatedAt": "2026-12-15T08:05:35.692Z",
+      "settled": false,
+      "result": null,
+      "pnlUnits": null
+    },
+    {
+      "id": "026080c40e97796947786400a5843ec9:totals:under:2.5",
+      "fixtureId": "026080c40e97796947786400a5843ec9",
+      "league": "Bundesliga",
+      "home": "Bayern Munich",
+      "away": "Werder Bremen",
+      "kickoff": "2026-12-18T19:30:00Z",
+      "market": "totals",
+      "selection": "under",
+      "line": 2.5,
+      "description": "Menos de 2.5 golos",
+      "odds": 3.99,
+      "bookmaker": "betclic_fr",
+      "modelProb": 0.3306,
+      "fairProb": 0.2267,
+      "impliedProb": 0.2506,
+      "edge": 0.1038,
+      "ev": 0.3189,
+      "stake": 0.02195,
+      "confidence": 0.647,
+      "overround": 0.0535,
+      "lambdas": {
+        "home": 2.293,
+        "away": 1.155
+      },
+      "factors": {
+        "home": [],
+        "away": []
+      },
+      "aiSummary": null,
+      "winCondition": {
+        "wins": "O jogo tem 2 ou menos golos no total.",
+        "loses": "O jogo tem 3 ou mais golos."
+      },
+      "narrative": [
+        "Em casa, o Bayern Munich marca 4,67 e sofre 0,33 golos por jogo (3 jogos); fora, o Werder Bremen marca 1,00 e sofre 1,33 (3 jogos).",
+        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 2,29 golos do Bayern Munich e 1,16 do Werder Bremen — 3,45 no total.",
+        "Daqui sai 33% de probabilidade para esta aposta. A Betclic paga 3.99, que implica 25%; retirada a margem da casa, o preco justo do mercado e 23%. A diferenca de 10.4 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
+      ],
+      "caveats": [
+        "Mesmo estando o modelo certo, esta aposta perde 67 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas.",
+        "Amostra curta: 4 jogos para a equipa com menos dados. Estimativas com poucos jogos sao instaveis."
+      ],
+      "scorelines": [
+        {
+          "score": "2-1",
+          "home": 2,
+          "away": 1,
+          "p": 0.0966
+        },
+        {
+          "score": "1-1",
+          "home": 1,
+          "away": 1,
+          "p": 0.0952
+        },
+        {
+          "score": "2-0",
+          "home": 2,
+          "away": 0,
+          "p": 0.0836
+        },
+        {
+          "score": "3-1",
+          "home": 3,
+          "away": 1,
+          "p": 0.0738
+        },
+        {
+          "score": "3-0",
+          "home": 3,
+          "away": 0,
+          "p": 0.0639
+        }
+      ],
+      "goalsDistribution": [
+        {
+          "goals": 0,
+          "label": "0",
+          "p": 0.0428
+        },
+        {
+          "goals": 1,
+          "label": "1",
+          "p": 0.0878
+        },
+        {
+          "goals": 2,
+          "label": "2",
+          "p": 0.2
+        },
+        {
+          "goals": 3,
+          "label": "3",
+          "p": 0.2173
+        },
+        {
+          "goals": 4,
+          "label": "4",
+          "p": 0.1873
+        },
+        {
+          "goals": 5,
+          "label": "5",
+          "p": 0.1292
+        },
+        {
+          "goals": 6,
+          "label": "6+",
+          "p": 0.1356
+        }
+      ],
+      "h2h": null,
+      "teams": {
+        "home": {
+          "name": "Bayern Munich",
+          "elo": 1549,
+          "form": {
+            "games": [
+              {
+                "opponent": "TSG Hoffenheim",
+                "atHome": false,
+                "scored": 1,
+                "conceded": 3,
+                "result": "L",
+                "date": "2026-12-13T16:30:00Z"
+              },
+              {
+                "opponent": "SC Paderborn",
+                "atHome": true,
+                "scored": 1,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-12-04T19:30:00Z"
+              },
+              {
+                "opponent": "FSV Mainz 05",
+                "atHome": false,
+                "scored": 2,
+                "conceded": 1,
+                "result": "W",
+                "date": "2026-11-07T14:30:00Z"
+              },
+              {
+                "opponent": "RB Leipzig",
+                "atHome": true,
+                "scored": 6,
+                "conceded": 1,
+                "result": "W",
+                "date": "2026-10-17T16:30:00Z"
+              },
+              {
+                "opponent": "Augsburg",
+                "atHome": false,
+                "scored": 2,
+                "conceded": 2,
+                "result": "D",
+                "date": "2026-10-10T13:30:00Z"
+              },
+              {
+                "opponent": "Union Berlin",
+                "atHome": true,
+                "scored": 7,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-09-18T18:30:00Z"
+              }
+            ],
+            "played": 6,
+            "wins": 4,
+            "draws": 1,
+            "losses": 1,
+            "scoredAvg": 3.17,
+            "concededAvg": 1.17,
+            "streak": "WDWWWL"
+          },
+          "split": {
+            "home": {
+              "played": 3,
+              "scoredAvg": 4.67,
+              "concededAvg": 0.33
+            },
+            "away": {
+              "played": 5,
+              "scoredAvg": 1.4,
+              "concededAvg": 1.4
+            }
+          },
+          "absences": []
+        },
+        "away": {
+          "name": "Werder Bremen",
+          "elo": 1477,
+          "form": {
+            "games": [
+              {
+                "opponent": "Bayer Leverkusen",
+                "atHome": true,
+                "scored": 0,
+                "conceded": 3,
+                "result": "L",
+                "date": "2026-12-13T18:30:00Z"
+              },
+              {
+                "opponent": "VfB Stuttgart",
+                "atHome": false,
+                "scored": 0,
+                "conceded": 1,
+                "result": "L",
+                "date": "2026-11-07T17:30:00Z"
+              },
+              {
+                "opponent": "Borussia Dortmund",
+                "atHome": false,
+                "scored": 2,
+                "conceded": 2,
+                "result": "D",
+                "date": "2026-10-09T18:30:00Z"
+              },
+              {
+                "opponent": "1. FC Köln",
+                "atHome": false,
+                "scored": 1,
+                "conceded": 1,
+                "result": "D",
+                "date": "2026-09-12T16:30:00Z"
+              }
+            ],
+            "played": 4,
+            "wins": 0,
+            "draws": 2,
+            "losses": 2,
+            "scoredAvg": 0.75,
+            "concededAvg": 1.75,
+            "streak": "DDLL"
+          },
+          "split": {
+            "home": {
+              "played": 1,
+              "scoredAvg": 0,
+              "concededAvg": 3
+            },
+            "away": {
+              "played": 3,
+              "scoredAvg": 1,
+              "concededAvg": 1.33
+            }
+          },
+          "absences": []
+        }
+      },
+      "demo": false,
+      "generatedAt": "2026-12-15T08:05:35.693Z",
+      "settled": false,
+      "result": null,
+      "pnlUnits": null
+    },
+    {
+      "id": "2d1953b6e59e78fc4fa48b33501f0ed4:totals:under:3.5",
+      "fixtureId": "2d1953b6e59e78fc4fa48b33501f0ed4",
+      "league": "Serie A",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "kickoff": "2026-12-18T19:45:00Z",
+      "market": "totals",
+      "selection": "under",
+      "line": 3.5,
+      "description": "Menos de 3.5 golos",
+      "odds": 1.89,
+      "bookmaker": "betclic_fr",
+      "modelProb": 0.5946,
+      "fairProb": 0.5253,
+      "impliedProb": 0.5291,
+      "edge": 0.0694,
+      "ev": 0.1238,
+      "stake": 0.02572,
+      "confidence": 0.714,
+      "overround": 0.0606,
+      "lambdas": {
+        "home": 1.47,
+        "away": 1.765
+      },
+      "factors": {
+        "home": [],
+        "away": []
+      },
+      "aiSummary": null,
+      "winCondition": {
+        "wins": "O jogo tem 3 ou menos golos no total.",
+        "loses": "O jogo tem 4 ou mais golos."
+      },
+      "narrative": [
+        "Em casa, o Lecce marca 0,67 e sofre 1,67 golos por jogo (3 jogos); fora, o Inter Milan marca 2,50 e sofre 1,75 (4 jogos).",
+        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,47 golos do Lecce e 1,77 do Inter Milan — 3,24 no total.",
+        "Daqui sai 59% de probabilidade para esta aposta. A Betclic paga 1.89, que implica 53%; retirada a margem da casa, o preco justo do mercado e 53%. A diferenca de 6.9 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
+      ],
+      "caveats": [
+        "Mesmo estando o modelo certo, esta aposta perde 41 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas."
+      ],
+      "scorelines": [
+        {
+          "score": "1-1",
+          "home": 1,
+          "away": 1,
+          "p": 0.1154
+        },
+        {
+          "score": "1-2",
+          "home": 1,
+          "away": 2,
+          "p": 0.0901
+        },
+        {
+          "score": "2-1",
+          "home": 2,
+          "away": 1,
+          "p": 0.0751
+        },
+        {
+          "score": "2-2",
+          "home": 2,
+          "away": 2,
+          "p": 0.0662
+        },
+        {
+          "score": "0-2",
+          "home": 0,
+          "away": 2,
+          "p": 0.0613
+        }
+      ],
+      "goalsDistribution": [
+        {
+          "goals": 0,
+          "label": "0",
+          "p": 0.0526
+        },
+        {
+          "goals": 1,
+          "label": "1",
+          "p": 0.1007
+        },
+        {
+          "goals": 2,
+          "label": "2",
+          "p": 0.2192
+        },
+        {
+          "goals": 3,
+          "label": "3",
+          "p": 0.2221
+        },
+        {
+          "goals": 4,
+          "label": "4",
+          "p": 0.1796
+        },
+        {
+          "goals": 5,
+          "label": "5",
+          "p": 0.1162
+        },
+        {
+          "goals": 6,
+          "label": "6+",
+          "p": 0.1095
+        }
+      ],
+      "h2h": null,
+      "teams": {
+        "home": {
+          "name": "Lecce",
+          "elo": 1492,
+          "form": {
+            "games": [
+              {
+                "opponent": "Sassuolo",
+                "atHome": true,
+                "scored": 0,
+                "conceded": 1,
+                "result": "L",
+                "date": "2026-12-12T17:00:00Z"
+              },
+              {
+                "opponent": "Napoli",
+                "atHome": false,
+                "scored": 1,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-12-05T19:45:00Z"
+              },
+              {
+                "opponent": "Torino",
+                "atHome": false,
+                "scored": 1,
+                "conceded": 1,
+                "result": "D",
+                "date": "2026-11-07T14:00:00Z"
+              },
+              {
+                "opponent": "Genoa",
+                "atHome": true,
+                "scored": 1,
+                "conceded": 2,
+                "result": "L",
+                "date": "2026-11-01T17:00:00Z"
+              },
+              {
+                "opponent": "Udinese",
+                "atHome": false,
+                "scored": 3,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-10-18T10:30:00Z"
+              },
+              {
+                "opponent": "Bologna",
+                "atHome": true,
+                "scored": 1,
+                "conceded": 2,
+                "result": "L",
+                "date": "2026-10-11T13:00:00Z"
+              }
+            ],
+            "played": 6,
+            "wins": 2,
+            "draws": 1,
+            "losses": 3,
+            "scoredAvg": 1.17,
+            "concededAvg": 1,
+            "streak": "LWLDWL"
+          },
+          "split": {
+            "home": {
+              "played": 3,
+              "scoredAvg": 0.67,
+              "concededAvg": 1.67
+            },
+            "away": {
+              "played": 6,
+              "scoredAvg": 1.17,
+              "concededAvg": 0.83
+            }
+          },
+          "absences": []
+        },
+        "away": {
+          "name": "Inter Milan",
+          "elo": 1578,
+          "form": {
+            "games": [
+              {
+                "opponent": "Torino",
+                "atHome": true,
+                "scored": 3,
+                "conceded": 3,
+                "result": "D",
+                "date": "2026-12-13T14:00:00Z"
+              },
+              {
+                "opponent": "Frosinone",
+                "atHome": false,
+                "scored": 4,
+                "conceded": 4,
+                "result": "D",
+                "date": "2026-12-05T17:00:00Z"
+              },
+              {
+                "opponent": "Como",
+                "atHome": true,
+                "scored": 2,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-11-08T17:00:00Z"
+              },
+              {
+                "opponent": "Bologna",
+                "atHome": false,
+                "scored": 3,
+                "conceded": 1,
+                "result": "W",
+                "date": "2026-10-17T16:00:00Z"
+              },
+              {
+                "opponent": "Parma",
+                "atHome": true,
+                "scored": 3,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-10-10T16:00:00Z"
+              },
+              {
+                "opponent": "AS Roma",
+                "atHome": false,
+                "scored": 2,
+                "conceded": 2,
+                "result": "D",
+                "date": "2026-09-19T16:00:00Z"
+              }
+            ],
+            "played": 6,
+            "wins": 3,
+            "draws": 3,
+            "losses": 0,
+            "scoredAvg": 2.83,
+            "concededAvg": 1.67,
+            "streak": "DWWWDD"
+          },
+          "split": {
+            "home": {
+              "played": 6,
+              "scoredAvg": 3.33,
+              "concededAvg": 1.5
+            },
+            "away": {
+              "played": 4,
+              "scoredAvg": 2.5,
+              "concededAvg": 1.75
+            }
+          },
+          "absences": []
+        }
+      },
+      "demo": false,
+      "generatedAt": "2026-12-15T08:05:35.693Z",
+      "settled": false,
+      "result": null,
+      "pnlUnits": null
+    },
+    {
+      "id": "2d1953b6e59e78fc4fa48b33501f0ed4:totals:under:2.5",
+      "fixtureId": "2d1953b6e59e78fc4fa48b33501f0ed4",
+      "league": "Serie A",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "kickoff": "2026-12-18T19:45:00Z",
+      "market": "totals",
+      "selection": "under",
+      "line": 2.5,
+      "description": "Menos de 2.5 golos",
+      "odds": 3,
+      "bookmaker": "betclic_fr",
+      "modelProb": 0.3725,
+      "fairProb": 0.3096,
+      "impliedProb": 0.3333,
+      "edge": 0.0629,
+      "ev": 0.1176,
+      "stake": 0.01266,
+      "confidence": 0.722,
+      "overround": 0.053,
+      "lambdas": {
+        "home": 1.47,
+        "away": 1.765
+      },
+      "factors": {
+        "home": [],
+        "away": []
+      },
+      "aiSummary": null,
+      "winCondition": {
+        "wins": "O jogo tem 2 ou menos golos no total.",
+        "loses": "O jogo tem 3 ou mais golos."
+      },
+      "narrative": [
+        "Em casa, o Lecce marca 0,67 e sofre 1,67 golos por jogo (3 jogos); fora, o Inter Milan marca 2,50 e sofre 1,75 (4 jogos).",
+        "Cruzando o ataque de cada equipa com a defesa da outra, ajustando a forca relativa e a vantagem de jogar em casa, o modelo espera 1,47 golos do Lecce e 1,77 do Inter Milan — 3,24 no total.",
+        "Daqui sai 37% de probabilidade para esta aposta. A Betclic paga 3.00, que implica 33%; retirada a margem da casa, o preco justo do mercado e 31%. A diferenca de 6.3 pontos percentuais e a vantagem — e a razao pela qual esta aposta aparece e as outras nao."
+      ],
+      "caveats": [
+        "Mesmo estando o modelo certo, esta aposta perde 63 vezes em cada 100. A vantagem so se nota ao fim de muitas apostas."
+      ],
+      "scorelines": [
+        {
+          "score": "1-1",
+          "home": 1,
+          "away": 1,
+          "p": 0.1154
+        },
+        {
+          "score": "1-2",
+          "home": 1,
+          "away": 2,
+          "p": 0.0901
+        },
+        {
+          "score": "2-1",
+          "home": 2,
+          "away": 1,
+          "p": 0.0751
+        },
+        {
+          "score": "2-2",
+          "home": 2,
+          "away": 2,
+          "p": 0.0662
+        },
+        {
+          "score": "0-2",
+          "home": 0,
+          "away": 2,
+          "p": 0.0613
+        }
+      ],
+      "goalsDistribution": [
+        {
+          "goals": 0,
+          "label": "0",
+          "p": 0.0526
+        },
+        {
+          "goals": 1,
+          "label": "1",
+          "p": 0.1007
+        },
+        {
+          "goals": 2,
+          "label": "2",
+          "p": 0.2192
+        },
+        {
+          "goals": 3,
+          "label": "3",
+          "p": 0.2221
+        },
+        {
+          "goals": 4,
+          "label": "4",
+          "p": 0.1796
+        },
+        {
+          "goals": 5,
+          "label": "5",
+          "p": 0.1162
+        },
+        {
+          "goals": 6,
+          "label": "6+",
+          "p": 0.1095
+        }
+      ],
+      "h2h": null,
+      "teams": {
+        "home": {
+          "name": "Lecce",
+          "elo": 1492,
+          "form": {
+            "games": [
+              {
+                "opponent": "Sassuolo",
+                "atHome": true,
+                "scored": 0,
+                "conceded": 1,
+                "result": "L",
+                "date": "2026-12-12T17:00:00Z"
+              },
+              {
+                "opponent": "Napoli",
+                "atHome": false,
+                "scored": 1,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-12-05T19:45:00Z"
+              },
+              {
+                "opponent": "Torino",
+                "atHome": false,
+                "scored": 1,
+                "conceded": 1,
+                "result": "D",
+                "date": "2026-11-07T14:00:00Z"
+              },
+              {
+                "opponent": "Genoa",
+                "atHome": true,
+                "scored": 1,
+                "conceded": 2,
+                "result": "L",
+                "date": "2026-11-01T17:00:00Z"
+              },
+              {
+                "opponent": "Udinese",
+                "atHome": false,
+                "scored": 3,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-10-18T10:30:00Z"
+              },
+              {
+                "opponent": "Bologna",
+                "atHome": true,
+                "scored": 1,
+                "conceded": 2,
+                "result": "L",
+                "date": "2026-10-11T13:00:00Z"
+              }
+            ],
+            "played": 6,
+            "wins": 2,
+            "draws": 1,
+            "losses": 3,
+            "scoredAvg": 1.17,
+            "concededAvg": 1,
+            "streak": "LWLDWL"
+          },
+          "split": {
+            "home": {
+              "played": 3,
+              "scoredAvg": 0.67,
+              "concededAvg": 1.67
+            },
+            "away": {
+              "played": 6,
+              "scoredAvg": 1.17,
+              "concededAvg": 0.83
+            }
+          },
+          "absences": []
+        },
+        "away": {
+          "name": "Inter Milan",
+          "elo": 1578,
+          "form": {
+            "games": [
+              {
+                "opponent": "Torino",
+                "atHome": true,
+                "scored": 3,
+                "conceded": 3,
+                "result": "D",
+                "date": "2026-12-13T14:00:00Z"
+              },
+              {
+                "opponent": "Frosinone",
+                "atHome": false,
+                "scored": 4,
+                "conceded": 4,
+                "result": "D",
+                "date": "2026-12-05T17:00:00Z"
+              },
+              {
+                "opponent": "Como",
+                "atHome": true,
+                "scored": 2,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-11-08T17:00:00Z"
+              },
+              {
+                "opponent": "Bologna",
+                "atHome": false,
+                "scored": 3,
+                "conceded": 1,
+                "result": "W",
+                "date": "2026-10-17T16:00:00Z"
+              },
+              {
+                "opponent": "Parma",
+                "atHome": true,
+                "scored": 3,
+                "conceded": 0,
+                "result": "W",
+                "date": "2026-10-10T16:00:00Z"
+              },
+              {
+                "opponent": "AS Roma",
+                "atHome": false,
+                "scored": 2,
+                "conceded": 2,
+                "result": "D",
+                "date": "2026-09-19T16:00:00Z"
+              }
+            ],
+            "played": 6,
+            "wins": 3,
+            "draws": 3,
+            "losses": 0,
+            "scoredAvg": 2.83,
+            "concededAvg": 1.67,
+            "streak": "DWWWDD"
+          },
+          "split": {
+            "home": {
+              "played": 6,
+              "scoredAvg": 3.33,
+              "concededAvg": 1.5
+            },
+            "away": {
+              "played": 4,
+              "scoredAvg": 2.5,
+              "concededAvg": 1.75
+            }
+          },
+          "absences": []
+        }
+      },
+      "demo": false,
+      "generatedAt": "2026-12-15T08:05:35.693Z",
       "settled": false,
       "result": null,
       "pnlUnits": null
